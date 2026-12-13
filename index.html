@@ -163,8 +163,42 @@ button.st{cursor:pointer}
 .hxl{grid-column:1/-1;font-size:12px;color:var(--mute);margin-top:2px}
 @media (max-width:480px){h1{font-size:24px}.hero{min-height:230px}}
 </style>
+<style id="skin">
+html{scroll-behavior:smooth}
+.wrap{max-width:1180px;padding-top:86px}
+#fnav{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;max-width:calc(100% - 20px);padding:6px 6px 6px 16px;background:var(--card);background:color-mix(in srgb,var(--card) 80%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 34px rgba(0,0,0,.35)}
+#fnav .br{font:700 16px Georgia,serif;color:var(--gold);white-space:nowrap;margin-right:6px}
+#fnav .lk{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+#fnav .lk::-webkit-scrollbar{display:none}
+#fnav a{color:var(--ink);padding:9px 14px;border-radius:999px;font-size:14px;white-space:nowrap;cursor:pointer;text-decoration:none;transition:background .2s}
+#fnav a:hover{background:var(--line)}
+#fnav a.cta{background:var(--gold);color:#1a1400;font-weight:700;flex:none}
+#fnav a.cta:hover{filter:brightness(1.1)}
+@media(max-width:560px){#fnav .br{display:none}#fnav{padding-left:6px}#fnav a{padding:9px 11px;font-size:13px}}
+.card,.hoft{border-radius:22px}
+.card{padding:22px}
+.stats{gap:14px}
+.stat{border-radius:20px;padding:20px 10px}
+.hero{border-radius:28px}
+#grid>*{border-radius:18px}
+button{border-radius:999px}
+.bar input,.bar select{border-radius:999px;padding-inline:14px}
+dialog{border-radius:22px}
+.stat,.hoft{transition:transform .25s,box-shadow .25s}
+.stat:hover,.hoft:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.kick{font:600 12px ui-monospace,Menlo,monospace;letter-spacing:.22em;color:var(--mute);margin:34px 4px 12px}
+#hof,#lu,#grid,#rules,#pr,.kick{scroll-margin-top:84px}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+#bigmark{padding:50px 0 24px;text-align:center;overflow:hidden}
+#bigmark .wm{font:800 clamp(30px,9vw,130px)/1 Georgia,serif;letter-spacing:-.02em;white-space:nowrap;background:linear-gradient(180deg,var(--gold),transparent 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#bigmark p{color:var(--mute);font-size:13px;margin:10px 0 0}
+</style>
+
 </head>
 <body>
+<nav id="fnav"><span class="br">Bounty Hunters</span><div class="lk"><a role="button" tabindex="0" data-go="top">Home</a><a role="button" tabindex="0" data-go="hof">Hall of Fame</a><a role="button" tabindex="0" data-go="grid">Roster</a><a role="button" tabindex="0" data-go="rules">Rules</a><a role="button" tabindex="0" data-go="pr">Proposals</a></div><a role="button" tabindex="0" class="cta" data-go="bases">Base layouts</a></nav>
 <div class="wrap">
 <div class="jump"><button id="jUp" title="Go to top" aria-label="Go to top" style="display:none">↑</button><button id="jDn" title="Go to bottom" aria-label="Go to bottom">↓</button></div>
   <div class="hero">
@@ -178,9 +212,11 @@ button.st{cursor:pointer}
   </div>
   <div style="margin:0 0 12px"><button class="pri" id="bBases" style="font-size:15px;padding:9px 16px">Base layouts · TH9–TH19</button></div>
   <div class="sub" style="color:var(--mute);margin-bottom:10px">Member report for <b id="mon"></b> · Last updated <b id="upd"></b></div>
+  <div class="kick">OVERVIEW</div>
   <div class="stats" id="stats"></div>
   <div class="card hof" id="hof"></div>
   <details class="card sec" id="lu" open><summary>War &amp; CWL status <span id="luSum"></span></summary><div id="luBody"></div></details>
+  <div class="kick" id="rosterlbl">ROSTER</div>
   <div class="bar">
     <input id="q" placeholder="Search member…">
     <select id="fr"><option value="">All roles</option><option>Leader</option><option>Co-Leader</option><option>Elder</option><option>Member</option></select>
@@ -210,7 +246,8 @@ button.st{cursor:pointer}
   </div>
   <div id="pubbar" class="hidden" style="background:var(--on);color:#fff;padding:8px 12px;border-radius:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px"><span id="pubmsg">Changes are not saved yet.</span><button id="bGo" style="background:#fff;color:#1d1b16;font-weight:700">Copy data</button></div>
   <div class="grid" id="grid"></div>
-  <div class="card rules" style="margin-top:14px"><b style="color:var(--gold)">Clan rules</b>
+  <div class="kick">CLAN RULES</div>
+  <div class="card rules" id="rules" style="margin-top:14px"><b style="color:var(--gold)">Clan rules</b>
 <p><b>War attacks:</b> If you can’t attack or will be offline, tell us in advance in the WhatsApp group or clan chat.</p>
 <p><b>Clan wars:</b> Ask Obito, Itachi, aakHilis or Naruto for permission before starting a war.</p>
 <p><b>CWL search:</b> Only Itachi or Obito can start the CWL search.</p>
@@ -234,7 +271,9 @@ button.st{cursor:pointer}
 <p>Each month, leadership rotates among the members who meet all of these requirements.</p>
 <h4>Kicking members</h4>
 <p>Only Obito can kick members. The exception: if a member behaves badly or is dangerous to the clan, any Co-Leader can kick them.</p></div>
+  <div class="kick">COMMUNITY</div>
   <details class="card sec" id="pr" open style="margin-top:14px"><summary>Community proposals <span id="prSum"></span></summary><div id="prBody"></div></details>
+<footer id="bigmark"><div class="wm">BOUNTY HUNTERS</div><p>Clan #2PRGQJPYJ · A place you can call home</p></footer>
 </div>
 
 <dialog id="dm"><form method="dialog" onsubmit="return false">
@@ -784,6 +823,24 @@ syncLoad();
 render();
 function chk(){canEdit=location.hash==="#edit";render()}
 window.addEventListener("hashchange",chk);chk();
+</script>
+<script id="skinjs">
+(function(){
+  const $=id=>document.getElementById(id);
+  function go(k){
+    if(k==="bases"){$("bBases").click();return}
+    if(k==="top"){window.scrollTo({top:0,behavior:"smooth"});return}
+    const t=k==="grid"?$("rosterlbl"):$(k);if(!t)return;
+    if(t.tagName==="DETAILS")t.open=true;
+    t.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  $("fnav").addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(a)go(a.dataset.go)});
+  $("fnav").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const a=e.target.closest("[data-go]");if(a){e.preventDefault();go(a.dataset.go)}}});
+  if("IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+    const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.04});
+    document.querySelectorAll(".hero,#stats,#hof,#lu,#grid,#rules,#pr,.kick").forEach(el=>{el.classList.add("rv");io.observe(el)});
+  }
+})();
 </script>
 </body>
 </html>
