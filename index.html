@@ -892,5 +892,47 @@ window.addEventListener("hashchange",chk);chk();
   heroRender();
 })();
 </script>
+<style>.soc{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}.soc a,.soc button{font-size:12px;padding:6px 12px;border-radius:99px}.soc a{border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+#socD input{width:100%;box-sizing:border-box;margin:4px 0 10px}#socD{width:min(360px,92vw)}</style>
+<script id="socialjs">
+(function(){
+  let SOC=null;
+  const F=[["facebook","Facebook"],["instagram","Instagram"],["x","X (Twitter)"]];
+  const key=n=>String(n).trim().toLowerCase();
+  const find=(list,n)=>list.find(v=>key(v)===key(n));
+  function html(m){
+    if(!SOC)return"";
+    const s=SOC[find(Object.keys(SOC),m.name)]||{};
+    let h=F.filter(f=>/^https:\/\//.test(s[f[0]]||"")).map(f=>'<a href="'+esc(s[f[0]])+'" target="_blank" rel="noopener noreferrer">'+f[1]+'</a>').join("");
+    const can=(PR.data&&find(PR.data.voters,m.name))||(edit&&PR.admin);
+    if(can)h+='<button class="sm" data-soc="'+esc(m.name)+'">'+(h?"Edit links":"Add my social links")+'</button>';
+    return h?'<div class="soc">'+h+'</div>':"";
+  }
+  const base=cardHtml;
+  cardHtml=function(x){return base.apply(this,arguments).replace(/<\/div>$/,()=>html(x)+'</div>')};
+  $("grid").addEventListener("click",e=>{
+    const b=e.target.closest("[data-soc]");if(!b)return;
+    const n=b.dataset.soc,voter=(PR.data&&find(PR.data.voters,n))||n,s=SOC[find(Object.keys(SOC),n)]||{},admin=edit&&PR.admin;
+    const d=document.createElement("dialog");d.id="socD";
+    d.innerHTML='<h3 style="margin:0 0 8px">'+esc(n)+'</h3>'
+      +F.map(f=>'<label>'+f[1]+'<input data-k="'+f[0]+'" placeholder="Username or profile link" value="'+esc(s[f[0]]||"")+'"></label>').join("")
+      +(admin?'':'<label>Your personal code<input id="socC" autocomplete="off" autocapitalize="characters" value="'+esc(PR.user===voter?PR.code:"")+'"></label>')
+      +'<p class="hint">Anyone who opens the site can see these links. Leave a box empty to remove it.</p><p id="socE" class="hint" role="alert"></p><div class="acts"><button class="pri" id="socS">Save links</button><button id="socX">Cancel</button></div>';
+    document.body.appendChild(d);d.showModal();
+    d.addEventListener("close",()=>d.remove());
+    d.querySelector("#socX").onclick=()=>d.close();
+    d.querySelector("#socS").onclick=async ev=>{
+      const links={};d.querySelectorAll("[data-k]").forEach(i=>links[i.dataset.k]=i.value);
+      ev.target.disabled=true;d.querySelector("#socE").textContent="Saving…";
+      try{
+        const body={action:"setSocials",name:voter,links};
+        if(admin)body.adminKey=PR.admin;else body.code=d.querySelector("#socC").value.trim();
+        SOC=(await prApi(body)).socials;d.close();render();
+      }catch(err){d.querySelector("#socE").textContent=err.message;ev.target.disabled=false}
+    };
+  });
+  prApi({action:"socials"}).then(j=>{if(j.socials){SOC=j.socials;render()}}).catch(()=>{});
+})();
+</script>
 </body>
 </html>
