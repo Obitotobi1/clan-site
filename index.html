@@ -208,7 +208,7 @@ button.st{cursor:pointer}
     <button class="edit hidden" id="bData">Backup / restore</button>
     <button class="edit hidden" id="bHide">Hide trust &amp; notes from group: off</button>
   </div>
-  <div id="pubbar" class="hidden" style="background:var(--on);color:#fff;padding:8px 12px;border-radius:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px"><span>Changes are on this device only. Copy the data and send it to the site owner to update the public page.</span><button id="bGo" style="background:#fff;color:#1d1b16;font-weight:700">Copy data</button></div>
+  <div id="pubbar" class="hidden" style="background:var(--on);color:#fff;padding:8px 12px;border-radius:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px"><span id="pubmsg">Changes are not saved yet.</span><button id="bGo" style="background:#fff;color:#1d1b16;font-weight:700">Copy data</button></div>
   <div class="grid" id="grid"></div>
   <div class="card rules" style="margin-top:14px"><b style="color:var(--gold)">Clan rules</b>
 <p><b>War attacks:</b> If you can’t attack or will be offline, tell us in advance in the WhatsApp group or clan chat.</p>
@@ -308,7 +308,7 @@ let S=seed,edit=false,pub=false,cur=null,dirty=false,canEdit=false,art=null,prev
 try{const p=JSON.parse(document.getElementById("data").textContent);if(p&&Array.isArray(p.members))S=p}catch(e){}
 norm();
 const $=id=>document.getElementById(id);
-function save(u){dirty=true;if(u!==false)S.updated=new Date().toISOString()}
+function save(u){dirty=true;if(u!==false)S.updated=new Date().toISOString();syncSoon()}
 function buildDoc(){
   const d=document;
   const head=[...d.head.children].filter(n=>n.matches('meta[charset],meta[name="viewport"],meta[name="claude:search"],title,style#css')).map(n=>n.outerHTML).join("\n");
@@ -394,7 +394,16 @@ $("grid").onclick=e=>{
     else{t.dataset.arm=1;t.textContent="Sure? Tap again"}
   }
 };
-$("bEdit").onclick=()=>{edit=!edit;render()};
+$("bEdit").onclick=async()=>{
+  if(edit){edit=false;render();syncNow();return}
+  if(!SYNC.ready){toast("Still loading the saved data. Wait a moment and try again.",true);return}
+  if(SYNC.error){toast(SYNC.error,true);return}
+  if(!PR.admin){
+    const k=await askKey();if(!k)return;
+    try{await prApi({action:"admin",op:"ping",adminKey:k});PR.admin=k}catch(e){toast(e.message,true);return}
+  }
+  edit=true;render();
+};
 $("bPub").onclick=()=>{preview=!preview;render()};
 $("bAdd").onclick=()=>openForm(null);
 $("bMonth").onclick=()=>{$("sm").value=S.month;$("dn").showModal()};
@@ -403,7 +412,7 @@ $("sc").onclick=()=>$("dn").close();
 $("bData").onclick=()=>{$("bx").value=JSON.stringify(S);$("bm").textContent="";$("dd").showModal()};
 $("bc").onclick=()=>$("dd").close();
 $("br").onclick=()=>{
-  try{const p=JSON.parse($("bx").value);if(!p||!Array.isArray(p.members))throw 0;S=p;norm();dirty=true;render();$("bm").textContent="Restored."}
+  try{const p=JSON.parse($("bx").value);if(!p||!Array.isArray(p.members))throw 0;S=p;norm();save();render();$("bm").textContent="Restored."}
   catch(e){$("bm").textContent="That text is not a valid backup."}
 };
 function th(){$("bTh").textContent=document.documentElement.dataset.theme==="light"?"Dark mode":"Light mode"}
@@ -727,6 +736,48 @@ document.addEventListener("click",e=>{
 });
 {const _r0=render;render=function(){_r0.apply(this,arguments);prRender()}}
 prLoad();
+const SYNC={ready:false,error:"",ver:"",timer:null,busy:false,again:false};
+function toast(m,bad){let t=$("toast");if(!t){t=document.createElement("div");t.id="toast";t.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);padding:10px 16px;border-radius:10px;font-weight:600;z-index:9999;max-width:90vw;box-shadow:0 4px 18px rgba(0,0,0,.4);color:#fff";document.body.appendChild(t)}t.textContent=m;t.style.background=bad?"#b3261e":"#2e7d32";t.style.display="block";clearTimeout(t._t);t._t=setTimeout(()=>{t.style.display="none"},bad?8000:2500)}
+function setBar(m){const e=$("pubmsg");if(e)e.textContent=m}
+function askKey(){return new Promise(res=>{
+  const d=document.createElement("dialog");
+  d.innerHTML='<form method="dialog"><h3 style="margin:0 0 8px">Leader key</h3><p class="hint" style="margin:0 0 8px">Enter your leader key to turn on edit mode. Your changes are saved for everyone.</p><input id="akIn" type="password" autocomplete="off" placeholder="Leader key"><div class="acts" style="margin-top:10px"><button class="pri">Unlock</button><button type="button" id="akX">Cancel</button></div></form>';
+  document.body.appendChild(d);
+  const fin=v=>{try{d.close()}catch(e){}d.remove();res(v)};
+  d.querySelector("form").onsubmit=e=>{e.preventDefault();fin(d.querySelector("#akIn").value.trim())};
+  d.querySelector("#akX").onclick=()=>fin("");
+  d.addEventListener("cancel",e=>{e.preventDefault();fin("")});
+  d.showModal();d.querySelector("#akIn").focus();
+})}
+async function syncLoad(){
+  try{
+    const r=await fetch(PR_API+"?roster=1&t="+Date.now(),{cache:"no-store"});
+    const j=await r.json();
+    if(!("roster" in j)){SYNC.error="The Google script has not been updated yet, so saving is not available."}
+    else if(j.error){SYNC.error="The saved roster could not be read. Open the Roster sheet and check it before editing."}
+    else if(j.roster&&Array.isArray(j.roster.members)){S=j.roster;norm()}
+    SYNC.ver=j.ver||"";
+  }catch(e){SYNC.error="Could not load the saved data. Check your internet and refresh before editing, so nothing is overwritten."}
+  SYNC.ready=true;render();
+}
+function syncSoon(){if(!PR.admin||!canEdit)return;clearTimeout(SYNC.timer);setBar("Saving...");SYNC.timer=setTimeout(syncNow,1200)}
+async function syncNow(){
+  clearTimeout(SYNC.timer);
+  if(!PR.admin||!dirty)return;
+  if(SYNC.busy){SYNC.again=true;return}
+  SYNC.busy=true;setBar("Saving...");
+  const snap=JSON.stringify(S);
+  try{
+    const r=await prApi({action:"saveRoster",adminKey:PR.admin,base:SYNC.ver,data:snap});
+    SYNC.ver=r.ver;
+    if(JSON.stringify(S)===snap){dirty=false;toast("Saved. Everyone can see it now.")}else SYNC.again=true;
+  }catch(e){SYNC.again=false;setBar("Not saved: "+e.message);toast("Not saved: "+e.message,true)}
+  SYNC.busy=false;
+  if(SYNC.again){SYNC.again=false;syncNow()}
+  render();
+}
+window.addEventListener("beforeunload",e=>{if(canEdit&&dirty&&PR.admin){e.preventDefault();e.returnValue=""}});
+syncLoad();
 
 render();
 function chk(){canEdit=location.hash==="#edit";render()}
