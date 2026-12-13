@@ -701,10 +701,12 @@ function prRender(){
   box.innerHTML=h;
   if($("prT"))$("prT").value=keepT;if($("prX"))$("prX").value=keepX;
 }
-async function prRun(fn){
+async function prRun(fn,skipLoad){
   if(PR.busy)return;PR.busy=true;PR.msg="";
-  try{await fn()}catch(e){PR.msg=e.message||"Something went wrong."}
-  PR.busy=false;await prLoad();
+  let ok=true;
+  try{await fn()}catch(e){ok=false;PR.msg=e.message||"Something went wrong."}
+  PR.busy=false;
+  if(skipLoad&&ok&&PR.data)prRender();else await prLoad();
 }
 document.addEventListener("click",e=>{
   const t=e.target.closest&&e.target.closest("#prBody button,#prBody [data-pt]");if(!t)return;
@@ -721,7 +723,7 @@ document.addEventListener("click",e=>{
   if(k==="out"){PR.user=null;PR.code=null;PR.compose=false;try{sessionStorage.removeItem("pr_auth")}catch(e){}prRender();return}
   if(k==="compose"){PR.compose=!PR.compose;prRender();return}
   if(k==="in"){const name=$("prName").value,code=$("prCode").value;
-    prRun(async()=>{const r=await prApi({action:"check",name,code});PR.user=r.name;PR.code=code;try{sessionStorage.setItem("pr_auth",JSON.stringify({name:r.name,code}))}catch(e){}});return}
+    prRun(async()=>{const r=await prApi({action:"check",name,code});PR.user=r.name;PR.code=code;try{sessionStorage.setItem("pr_auth",JSON.stringify({name:r.name,code}))}catch(e){}},true);return}
   if(k==="submit"){const title=$("prT").value,text=$("prX").value,days=$("prD").value;
     prRun(async()=>{await prApi({action:"propose",name:PR.user,code:PR.code,title,text,days});PR.compose=false;PR.tab="open";if($("prT"))$("prT").value="";if($("prX"))$("prX").value=""});return}
   if(k==="unlock"){const key=$("prAK").value;
