@@ -952,20 +952,32 @@ window.addEventListener("hashchange",chk);chk();
   const eb=document.createElement("button");eb.className="sm hidden";eb.id="bClan";eb.textContent="Edit clan info";hc.parentNode.appendChild(eb);
   function heroRender(){
     const c=S.clan||DEF;hd.textContent=c.desc;hc.textContent="";
-    (c.chips||[]).forEach(t=>{const sp=document.createElement("span");sp.textContent=t;hc.appendChild(sp);
-      const lg=/league/i.test(t)&&Object.keys(LGM).sort((a,b)=>b.length-a.length).find(k=>new RegExp("(^|[^a-z])"+k.replace(/\./g,"\\.")+"(?![0-9a-z])","i").test(t));
-      if(lg){sp.insertAdjacentHTML("beforeend",lgBadge(lg,26));sp.classList.add("lgchip")}});
+    const lgFind=t=>/league/i.test(t)&&Object.keys(LGM).sort((a,b)=>b.length-a.length).find(k=>new RegExp("(^|[^a-z])"+k.replace(/\./g,"\\.").replace(/ /g,"[\\s-]*")+"(?![0-9a-z])","i").test(t));
+    window.lgFind=lgFind;
+    const addChip=(t,lg)=>{const sp=document.createElement("span");sp.textContent=t;hc.appendChild(sp);
+      if(lg&&LGM[lg]){sp.insertAdjacentHTML("beforeend",lgBadge(lg,26));sp.classList.add("lgchip")}};
+    (c.chips||[]).forEach(t=>{
+      if(c.league&&/required\s*league/i.test(t))return;
+      addChip(t,lgFind(t))});
+    if(c.league&&LGM[c.league])addChip("Required League: "+c.league,c.league);
     eb.classList.toggle("hidden",!(edit&&canEdit));
   }
   const _r=render;render=function(){_r.apply(this,arguments);heroRender()};
   eb.onclick=()=>{
     const c=S.clan||DEF,d=document.createElement("dialog");
-    d.innerHTML='<form method="dialog"><h3 style="margin:0 0 8px">Edit clan info</h3><label style="display:block;margin-bottom:8px">Description / quote<textarea id="ciD" rows="3" style="width:100%"></textarea></label><label style="display:block">Tags (one per line)<textarea id="ciT" rows="6" style="width:100%"></textarea></label><div class="acts" style="margin-top:10px"><button class="pri">Save</button><button type="button" id="ciX">Cancel</button></div></form>';
+    d.innerHTML='<form method="dialog"><h3 style="margin:0 0 8px">Edit clan info</h3><label style="display:block;margin-bottom:8px">Description / quote<textarea id="ciD" rows="3" style="width:100%"></textarea></label><label style="display:block;margin-bottom:8px">Required league<span style="display:flex;align-items:center;gap:10px"><span id="ciLp" style="width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;flex:none"></span><select id="ciL" style="flex:1"></select></span></label><label style="display:block">Tags (one per line)<textarea id="ciT" rows="5" style="width:100%"></textarea></label><div class="acts" style="margin-top:10px"><button class="pri">Save</button><button type="button" id="ciX">Cancel</button></div></form>';
     document.body.appendChild(d);
-    d.querySelector("#ciD").value=c.desc;d.querySelector("#ciT").value=(c.chips||[]).join("\n");
+    d.querySelector("#ciD").value=c.desc;
+    const chips0=c.chips||[];let lg0=c.league||"";
+    if(!lg0){for(const t of chips0){const f=window.lgFind&&window.lgFind(t);if(f&&/required/i.test(t)){lg0=f;break}}}
+    const sel=d.querySelector("#ciL"),prev=d.querySelector("#ciLp");
+    sel.innerHTML='<option value="">No required league</option>'+LGF.map(f=>'<optgroup label="'+f[0]+'">'+LGL.filter(l=>l.fam===f[0]).map(l=>'<option>'+l.name+'</option>').join("")+'</optgroup>').join("")+'<optgroup label="Legend">'+LGL.filter(l=>l.fam==="Legend").map(l=>'<option>'+l.name+'</option>').join("")+'</optgroup>';
+    sel.value=lg0;
+    const pv=()=>{prev.innerHTML=sel.value?lgBadge(sel.value,40):""};sel.onchange=pv;pv();
+    d.querySelector("#ciT").value=chips0.filter(t=>!/required\s*league/i.test(t)).join("\n");
     const fin=()=>{try{d.close()}catch(e){}d.remove()};
     d.querySelector("form").onsubmit=e=>{e.preventDefault();
-      S.clan={desc:d.querySelector("#ciD").value.trim().slice(0,400),chips:d.querySelector("#ciT").value.split("\n").map(x=>x.trim()).filter(Boolean).slice(0,12)};
+      S.clan={desc:d.querySelector("#ciD").value.trim().slice(0,400),chips:d.querySelector("#ciT").value.split("\n").map(x=>x.trim()).filter(Boolean).slice(0,12),league:sel.value};
       save();fin();render()};
     d.querySelector("#ciX").onclick=fin;
     d.addEventListener("cancel",e=>{e.preventDefault();fin()});
