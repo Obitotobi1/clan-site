@@ -1,0 +1,754 @@
+{
+ "updated": "2026-12-15T11:51:45.630Z",
+ "clan": {
+  "name": "Bounty Hunters",
+  "tag": "#2PRGQJPYJ",
+  "level": 20,
+  "members": 42
+ },
+ "war": {
+  "state": "inWar",
+  "teamSize": 25,
+  "opponent": "DOSTİLER",
+  "endTime": "20261215T164148.000Z"
+ },
+ "players": [
+  {
+   "tag": "#G8YRVQ8UR",
+   "name": "Soumya 2008",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 198,
+   "donated": 2109,
+   "received": 3935,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 92,
+    "queen": 101,
+    "warden": 76,
+    "champion": 45,
+    "prince": 84,
+    "duke": 25
+   }
+  },
+  {
+   "tag": "#2PQR0YR8Q",
+   "name": "Itachi Uchiha",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 49,
+   "donated": 12518,
+   "received": 989,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 86,
+    "champion": 56,
+    "prince": 96,
+    "duke": 30
+   }
+  },
+  {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 42,
+   "donated": 9771,
+   "received": 1808,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 18
+   }
+  },
+  {
+   "tag": "#Q09URL09Q",
+   "name": "Pain Tendo",
+   "role": "Elder",
+   "th": 19,
+   "trophies": 39,
+   "donated": 943,
+   "received": 2740,
+   "league": "Electro League 33",
+   "heroes": {
+    "king": 60,
+    "queen": 75,
+    "warden": 53,
+    "champion": 20,
+    "prince": 51,
+    "duke": 18
+   }
+  },
+  {
+   "tag": "#8QGC2QCR",
+   "name": "Obito Uchiha",
+   "role": "Leader",
+   "th": 19,
+   "trophies": 0,
+   "donated": 1924,
+   "received": 891,
+   "league": "Electro League 32",
+   "heroes": {
+    "king": 75,
+    "queen": 81,
+    "warden": 55,
+    "champion": 21,
+    "prince": 55,
+    "duke": 7
+   }
+  },
+  {
+   "tag": "#Q009820CG",
+   "name": "ἶω ᵂᵒˡᶠ 亗",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 136,
+   "donated": 1303,
+   "received": 1759,
+   "league": "Electro League 31",
+   "heroes": {
+    "king": 98,
+    "queen": 100,
+    "warden": 75,
+    "champion": 46,
+    "prince": 61,
+    "duke": 17
+   }
+  },
+  {
+   "tag": "#2RLP9R8R0",
+   "name": "Naruto Uzumaki",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 43,
+   "donated": 675,
+   "received": 964,
+   "league": "Electro League 31",
+   "heroes": {
+    "king": 89,
+    "queen": 96,
+    "warden": 72,
+    "champion": 35,
+    "prince": 61,
+    "duke": 12
+   }
+  },
+  {
+   "tag": "#8JGLG88L9",
+   "name": "Ab Hi",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 27,
+   "donated": 536,
+   "received": 339,
+   "league": "Dragon League 28",
+   "heroes": {
+    "king": 70,
+    "queen": 57,
+    "warden": 24,
+    "champion": 20,
+    "prince": 35,
+    "duke": 9
+   }
+  },
+  {
+   "tag": "#9P9U2LUQC",
+   "name": "N0TIMEFORLOSERS",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 1230,
+   "received": 118,
+   "league": "Dragon League 28",
+   "heroes": {
+    "king": 73,
+    "queen": 78,
+    "warden": 58,
+    "champion": 37,
+    "prince": 55,
+    "duke": 10
+   }
+  },
+  {
+   "tag": "#2RUGCLRV9",
+   "name": "heikak",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 69,
+   "donated": 913,
+   "received": 652,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 84,
+    "queen": 96,
+    "warden": 64,
+    "champion": 35,
+    "prince": 65,
+    "duke": 22
+   }
+  },
+  {
+   "tag": "#GQ2U8UG08",
+   "name": "Dominic Toretto",
+   "role": "Elder",
+   "th": 18,
+   "trophies": 28,
+   "donated": 9,
+   "received": 4783,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 53,
+    "queen": 34,
+    "warden": 7,
+    "champion": 7,
+    "prince": 41,
+    "duke": 4
+   }
+  },
+  {
+   "tag": "#2UPJQLUQL",
+   "name": "matalu",
+   "role": "Co-Leader",
+   "th": 18,
+   "trophies": 0,
+   "donated": 1518,
+   "received": 1441,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 45,
+    "prince": 80,
+    "duke": 17
+   }
+  },
+  {
+   "tag": "#Y2VU2R0QQ",
+   "name": "Kakashi Hatake",
+   "role": "Elder",
+   "th": 18,
+   "trophies": 0,
+   "donated": 0,
+   "received": 316,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 60,
+    "queen": 62,
+    "warden": 45,
+    "champion": 13,
+    "prince": 43,
+    "duke": 5
+   }
+  },
+  {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 114,
+   "donated": 1004,
+   "received": 2942,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 48,
+    "prince": 77,
+    "duke": 4
+   }
+  },
+  {
+   "tag": "#QCY8YQGP8",
+   "name": "IRFANz",
+   "role": "Elder",
+   "th": 15,
+   "trophies": 93,
+   "donated": 0,
+   "received": 1115,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 81,
+    "queen": 85,
+    "warden": 60,
+    "champion": 30,
+    "prince": 50,
+    "duke": 1
+   }
+  },
+  {
+   "tag": "#QURLVQY8L",
+   "name": "SAYED 412",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 475,
+   "donated": 880,
+   "received": 961,
+   "league": "P.E.K.K.A League 24",
+   "heroes": {
+    "king": 85,
+    "queen": 83,
+    "warden": 61,
+    "champion": 34,
+    "prince": 56,
+    "duke": 11
+   }
+  },
+  {
+   "tag": "#Y22QYC9CL",
+   "name": "Lord Tachanka",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 482,
+   "donated": 135,
+   "received": 118,
+   "league": "P.E.K.K.A League 23",
+   "heroes": {
+    "king": 61,
+    "queen": 89,
+    "warden": 40,
+    "champion": 28,
+    "prince": 51,
+    "duke": 15
+   }
+  },
+  {
+   "tag": "#QURRVYL8U",
+   "name": "SONU YADAV | IW",
+   "role": "Member",
+   "th": 16,
+   "trophies": 47,
+   "donated": 175,
+   "received": 331,
+   "league": "P.E.K.K.A League 23",
+   "heroes": {
+    "king": 87,
+    "queen": 90,
+    "warden": 67,
+    "champion": 41,
+    "prince": 58,
+    "duke": 11
+   }
+  },
+  {
+   "tag": "#P0GGCQL0P",
+   "name": "ÏRŌN FÎ$T4555",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 172,
+   "donated": 1583,
+   "received": 1746,
+   "league": "P.E.K.K.A League 22",
+   "heroes": {
+    "king": 85,
+    "queen": 95,
+    "warden": 64,
+    "champion": 45,
+    "prince": 67,
+    "duke": 1
+   }
+  },
+  {
+   "tag": "#LUPY8RJGG",
+   "name": "Minato Namikaze",
+   "role": "Co-Leader",
+   "th": 16,
+   "trophies": 15,
+   "donated": 706,
+   "received": 2113,
+   "league": "P.E.K.K.A League 22",
+   "heroes": {
+    "king": 70,
+    "queen": 75,
+    "warden": 51,
+    "champion": 25,
+    "prince": 49,
+    "duke": 1
+   }
+  },
+  {
+   "tag": "#GRR0CG22V",
+   "name": "los mega",
+   "role": "Elder",
+   "th": 14,
+   "trophies": 20,
+   "donated": 99,
+   "received": 2896,
+   "league": "Witch League 18",
+   "heroes": {
+    "king": 74,
+    "queen": 74,
+    "warden": 47,
+    "champion": 14,
+    "prince": 48
+   }
+  },
+  {
+   "tag": "#2C92YCLYL",
+   "name": "HENBA ELANGBAM",
+   "role": "Member",
+   "th": 14,
+   "trophies": 346,
+   "donated": 125,
+   "received": 156,
+   "league": "Valkyrie League 14",
+   "heroes": {
+    "king": 76,
+    "queen": 82,
+    "warden": 51,
+    "champion": 30,
+    "prince": 51
+   }
+  },
+  {
+   "tag": "#G0G0U099L",
+   "name": "ïñdíãñ 2.0 | IW",
+   "role": "Member",
+   "th": 14,
+   "trophies": 0,
+   "donated": 0,
+   "received": 309,
+   "league": "Valkyrie League 14",
+   "heroes": {
+    "king": 72,
+    "queen": 77,
+    "warden": 51,
+    "champion": 27,
+    "prince": 36
+   }
+  },
+  {
+   "tag": "#G2R0PU99Y",
+   "name": "Boruto Uzumaki",
+   "role": "Elder",
+   "th": 13,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Wizard League 11",
+   "heroes": {
+    "king": 55,
+    "queen": 51,
+    "warden": 20,
+    "champion": 6,
+    "prince": 32
+   }
+  },
+  {
+   "tag": "#GCCU92Q20",
+   "name": "zayan",
+   "role": "Member",
+   "th": 10,
+   "trophies": 0,
+   "donated": 0,
+   "received": 330,
+   "league": "Barbarian League 6",
+   "heroes": {
+    "king": 30,
+    "queen": 27,
+    "prince": 11
+   }
+  },
+  {
+   "tag": "#G0QLJY220",
+   "name": "WØLF | IW",
+   "role": "Member",
+   "th": 13,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Unranked",
+   "heroes": {
+    "king": 52,
+    "queen": 64,
+    "warden": 33,
+    "champion": 17,
+    "prince": 26
+   }
+  },
+  {
+   "tag": "#G0QV9VRRQ",
+   "name": "ἶω ᵂᵒˡᶠ 亗 2.ø",
+   "role": "Member",
+   "th": 15,
+   "trophies": 0,
+   "donated": 32,
+   "received": 332,
+   "league": "Unranked",
+   "heroes": {
+    "king": 70,
+    "queen": 82,
+    "warden": 51,
+    "champion": 30,
+    "prince": 44,
+    "duke": 3
+   }
+  },
+  {
+   "tag": "#QVY92Q9YR",
+   "name": "IW | PRADEEP",
+   "role": "Member",
+   "th": 13,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Unranked",
+   "heroes": {
+    "king": 57,
+    "queen": 64,
+    "warden": 40,
+    "champion": 15,
+    "prince": 27
+   }
+  },
+  {
+   "tag": "#G0QR98LPU",
+   "name": "Amado",
+   "role": "Member",
+   "th": 11,
+   "trophies": 0,
+   "donated": 0,
+   "received": 67,
+   "league": "Unranked",
+   "heroes": {
+    "king": 27,
+    "queen": 18,
+    "warden": 9,
+    "prince": 5
+   }
+  },
+  {
+   "tag": "#Q2PRQ8UUL",
+   "name": "Tolendro",
+   "role": "Member",
+   "th": 9,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Unranked",
+   "heroes": {
+    "king": 15,
+    "queen": 18,
+    "prince": 7
+   }
+  },
+  {
+   "tag": "#LP89U9P0C",
+   "name": "Shisui Uchiha",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 0,
+   "donated": 40,
+   "received": 637,
+   "league": "Unranked",
+   "heroes": {
+    "king": 58,
+    "queen": 63,
+    "warden": 49,
+    "champion": 13,
+    "prince": 46,
+    "duke": 2
+   }
+  },
+  {
+   "tag": "#V90RVJL8",
+   "name": "Hinata Hyuga",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 39,
+   "received": 87,
+   "league": "Unranked",
+   "heroes": {
+    "king": 49,
+    "queen": 53,
+    "warden": 27,
+    "champion": 10,
+    "prince": 34,
+    "duke": 3
+   }
+  },
+  {
+   "tag": "#LU2C90LR0",
+   "name": "Nagato",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 42,
+   "received": 166,
+   "league": "Unranked",
+   "heroes": {
+    "king": 56,
+    "queen": 61,
+    "warden": 34,
+    "champion": 18,
+    "prince": 49,
+    "duke": 3
+   }
+  },
+  {
+   "tag": "#L9G8RY9GP",
+   "name": "Sumitnyol7",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 68,
+   "received": 88,
+   "league": "Unranked",
+   "heroes": {
+    "king": 51,
+    "queen": 82,
+    "warden": 49,
+    "champion": 34,
+    "prince": 47,
+    "duke": 7
+   }
+  },
+  {
+   "tag": "#Q90C8P00V",
+   "name": "Shikamaru Nara",
+   "role": "Elder",
+   "th": 13,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Unranked",
+   "heroes": {
+    "king": 50,
+    "queen": 59,
+    "warden": 23,
+    "champion": 12,
+    "prince": 45
+   }
+  },
+  {
+   "tag": "#289CQPC2Q",
+   "name": "vin - clawX",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 582,
+   "league": "Unranked",
+   "heroes": {
+    "king": 64,
+    "queen": 68,
+    "warden": 46,
+    "champion": 16,
+    "prince": 49,
+    "duke": 3
+   }
+  },
+  {
+   "tag": "#LGR0LRLRY",
+   "name": "IW | MADHAV",
+   "role": "Member",
+   "th": 15,
+   "trophies": 0,
+   "donated": 3,
+   "received": 551,
+   "league": "Unranked",
+   "heroes": {
+    "king": 63,
+    "queen": 75,
+    "warden": 58,
+    "champion": 28,
+    "prince": 41,
+    "duke": 7
+   }
+  },
+  {
+   "tag": "#Q92QCVRQR",
+   "name": "wasim",
+   "role": "Elder",
+   "th": 19,
+   "trophies": 0,
+   "donated": 2,
+   "received": 535,
+   "league": "Unranked",
+   "heroes": {
+    "king": 84,
+    "queen": 86,
+    "warden": 61,
+    "champion": 31,
+    "prince": 63,
+    "duke": 4
+   }
+  },
+  {
+   "tag": "#GCVVRVLJU",
+   "name": "THÉ DØG 2.0 |IW",
+   "role": "Member",
+   "th": 10,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Unranked",
+   "heroes": {
+    "king": 36,
+    "queen": 40,
+    "prince": 10
+   }
+  },
+  {
+   "tag": "#2LVYGLPVL",
+   "name": "Madara Uchiha",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 556,
+   "league": "Unranked",
+   "heroes": {
+    "king": 65,
+    "queen": 64,
+    "warden": 46,
+    "champion": 13,
+    "prince": 45,
+    "duke": 1
+   }
+  },
+  {
+   "tag": "#GP88J0RGJ",
+   "name": "THE LIØN | IW",
+   "role": "Member",
+   "th": 14,
+   "trophies": 0,
+   "donated": 87,
+   "received": 153,
+   "league": "Unranked",
+   "heroes": {
+    "king": 62,
+    "queen": 75,
+    "warden": 44,
+    "champion": 25,
+    "prince": 36
+   }
+  },
+  {
+   "tag": "#82RVJYCJ0",
+   "name": "DANI ALVE",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 0,
+   "donated": 77,
+   "received": 555,
+   "league": "Unranked",
+   "heroes": {
+    "king": 65,
+    "queen": 68,
+    "warden": 38,
+    "champion": 6,
+    "prince": 41,
+    "duke": 1
+   }
+  }
+ ]
+}
