@@ -1,0 +1,33 @@
+name: Sync clan data
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: clan-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch live data
+        env:
+          COC_EMAIL: ${{ secrets.COC_EMAIL }}
+          COC_PASSWORD: ${{ secrets.COC_PASSWORD }}
+        run: node scripts/sync.mjs
+      - name: Save if changed
+        run: |
+          git config user.name "clan-sync"
+          git config user.email "clan-sync@users.noreply.github.com"
+          git add data/clan.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update clan data"
+          git pull --rebase origin ${{ github.ref_name }}
+          git push
