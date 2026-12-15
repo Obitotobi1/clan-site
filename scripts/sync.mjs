@@ -16,40 +16,58 @@ async function portal(path, body) {
   let j = {}; try { j = await r.json(); } catch {}
   return { status: r.status, j };
 }
-const isIp = s => /^(\d{1,3}\.){3}\d{1,3}$/.test(s) || /^[0-9a-f:]+$/i.test(s) && s.includes(":");
-async function myIp(login) {
-  for (const f of ["ip", "ipAddress", "clientIp"]) if (login[f] && isIp(String(login[f]))) return String(login[f]);
-  for (const w of ["auth", "developer", "session"]) for (const f of ["ip", "ipAddress", "prevLoginIp"]) { const v = login[w]?.[f]; if (v && isIp(String(v))) return String(v); }
-  for (const u of ["https://checkip.amazonaws.com", "https://icanhazip.com", "https://api.ipify.org"]) {
+const isIp = s => /^(\d{1,3}\.){3}\d{1,3}$/.test(s) || (/^[0-9a-f:]+$/i.test(s) && s.includes(":"));
+const mask = ip => ip.replace(/\d+$/, "x");
+
+// This server's public IP, as seen from the internet (NOT the portal's "previous login" IP, which is a different machine).
+async function myIp() {
+  const urls = (process.env.IP_URLS || "https://checkip.amazonaws.com,https://api.ipify.org,https://icanhazip.com").split(",");
+  for (const u of urls) {
     try { const t = (await (await fetch(u, { signal: AbortSignal.timeout(5000) })).text()).trim(); if (isIp(t)) return t; } catch {}
   }
-  throw new Error("Could not work out this server's IP address.");
+  return "";
 }
 
-async function getKey() {
-  const login = await portal("/login", { email: EMAIL, password: PASSWORD });
-  if (login.status !== 200 || (login.j.status?.message && login.j.status.message !== "ok")) throw new Error("Developer login failed (HTTP " + login.status + "). Check the COC_EMAIL and COC_PASSWORD secrets.");
-  const ip = await myIp(login.j);
-  console.log("Server IP:", ip.replace(/\d+$/, "x"));
+let LOGGED_IN = false;
+async function login() {
+  if (LOGGED_IN) return;
+  const r = await portal("/login", { email: EMAIL, password: PASSWORD });
+  if (r.status !== 200 || (r.j.status?.message && r.j.status.message !== "ok")) throw new Error("Developer login failed (HTTP " + r.status + "). Check the COC_EMAIL and COC_PASSWORD secrets.");
+  LOGGED_IN = true;
+}
+
+// Make sure there is exactly one key of ours, allowed for this IP.
+async function getKey(ip) {
+  await login();
   const list = (await portal("/apikey/list", {})).j.keys || [];
   const ours = list.filter(k => k.name === KEY_NAME);
-  const good = ours.find(k => (k.cidrRanges || []).some(c => c === ip || c === ip + "/32"));
+  const good = ip && ours.find(k => (k.cidrRanges || []).some(c => c === ip || c === ip + "/32"));
   for (const k of ours) if (k !== good) await portal("/apikey/revoke", { id: k.id });
   if (good) return good.key;
-  let used = list.length - ours.filter(k => k !== good).length;
+  const used = list.length - ours.filter(k => k !== good).length;
   if (used >= MAX_KEYS) throw new Error("The developer account already has " + used + " keys of its own. Delete some at developer.clashofclans.com.");
-  const c = await portal("/apikey/create", { name: KEY_NAME, description: "Bounty Hunters clan site sync", cidrRanges: [ip], scopes: ["clash"] });
+  const c = await portal("/apikey/create", { name: KEY_NAME, description: "Bounty Hunters clan site sync", cidrRanges: [ip || "203.0.113.1"], scopes: ["clash"] });
   if (!c.j.key?.key) throw new Error("Could not create an API key: " + (c.j.status?.message || "HTTP " + c.status));
   return c.j.key.key;
 }
 
-let KEY = "";
+let KEY = "", healed = 0;
 async function coc(path) {
   for (let t = 0; t < 3; t++) {
     const r = await fetch(API + path, { headers: { Authorization: "Bearer " + KEY, Accept: "application/json" } });
     if (r.ok) return r.json();
+    const text = await r.text();
+    // The key was made for a different IP than the one Supercell sees: read the real IP from the error and re-create the key.
+    const m = r.status === 403 && /invalidIp/.test(text) && text.match(/from IP ([0-9a-f.:]+)/i);
+    if (m && healed < 2) {
+      healed++;
+      console.log("Key was for the wrong IP. Re-creating it for", mask(m[1]));
+      KEY = await getKey(m[1]);
+      console.log("::add-mask::" + KEY);
+      t = -1; continue;
+    }
     if (r.status === 429 || r.status >= 500) { await new Promise(s => setTimeout(s, 2000 * (t + 1))); continue; }
-    throw new Error(path.split("?")[0] + " -> HTTP " + r.status + " " + (await r.text()).slice(0, 160));
+    throw new Error(path.split("?")[0] + " -> HTTP " + r.status + " " + text.slice(0, 160));
   }
   throw new Error(path + " failed after retries");
 }
@@ -57,7 +75,9 @@ const enc = t => "%23" + t.replace("#", "");
 const ROLE = { leader: "Leader", coLeader: "Co-Leader", admin: "Elder", member: "Member" };
 const HERO = { "Barbarian King": "king", "Archer Queen": "queen", "Minion Prince": "prince", "Grand Warden": "warden", "Royal Champion": "champion", "Dragon Duke": "duke" };
 
-KEY = await getKey();
+const ip0 = await myIp();
+console.log("Server IP:", ip0 ? mask(ip0) : "(unknown, will be read from the first error)");
+KEY = await getKey(ip0);
 console.log("::add-mask::" + KEY);
 const clan = await coc("/clans/" + enc(CLAN));
 const players = [];
