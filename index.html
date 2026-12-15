@@ -289,6 +289,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .name .nm,[data-theme=light] .name .nm,[data-theme=dark] .name .nm{background:linear-gradient(180deg,#ffffff 20%,#d8e6ff 52%,#9db8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #2b2166) drop-shadow(0 0 8px rgba(140,160,255,.5))}
 .chips span.lgchip{display:inline-flex;align-items:center;gap:8px;padding-right:12px}
 </style>
+<style id="v11">
+:root[data-theme="light"]{--bg:#1f1b30;--card:#292340;--ink:#ebe7f6;--mute:#aca4c4;--line:#40375d;--gold:#e2b64a;--on:#e2b64a;--off:#392f57;--hd:#241d3b;--r-co:#b4a8ee;--r-el:#eeaa6c;--r-me:#7fd3c0}
+:root[data-theme="light"] .name .nm{filter:drop-shadow(0 2px 0 #2c2370) drop-shadow(0 0 3px rgba(140,150,230,.3))}
+:root[data-theme="light"] .card{box-shadow:none}
+</style>
 </head>
 <body>
 <nav id="fnav"><span class="br">Bounty Hunters</span><div class="lk"><a role="button" tabindex="0" data-go="top">Home</a><a role="button" tabindex="0" data-go="hof">Hall of Fame</a><a role="button" tabindex="0" data-go="grid">Roster</a><a role="button" tabindex="0" data-go="rules">Rules</a><a role="button" tabindex="0" data-go="pr">Proposals</a></div><a role="button" tabindex="0" class="cta" data-go="bases">Base layouts</a></nav>
@@ -316,14 +321,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     <select id="so">
       <option value="rank">Sort: Clan rank</option><option value="role">Sort: Role</option><option value="name">Sort: Name</option>
       <option value="trust">Sort: Trust</option><option value="activity">Sort: Activity</option><option value="attack">Sort: Attack</option>
-      <option value="defense">Sort: Defense</option><option value="donated">Sort: Donated</option><option value="league">Sort: League</option><option value="th">Sort: Town Hall</option>
+      <option value="defense">Sort: Defense</option><option value="donated">Sort: Donated</option><option value="league">Sort: League</option><option value="th">Sort: Town Hall</option><option value="verified">Sort: Blue tick first</option>
     </select>
   </div>
   <div class="chipbar" id="chipbar">
     <button class="fc" data-f="na">Needs Attention<i></i></button>
     <button class="fc" data-f="away">Away 1w+<i></i></button>
     <button class="fc" data-f="don">Top Donators<i></i></button>
-    <button class="fc" data-f="cwl">CWL Ready<i></i></button>
     <button class="fc sm hidden" id="fclr">Clear</button>
   </div>
   <div class="legend" id="legend"><span><i style="background:var(--on)"></i>Top 5 donator</span><span class="lg-trust"><i style="background:var(--ok)"></i>100% trust</span><span class="lg-trust"><span style="color:var(--ok)" id="lgS"></span>High trust</span><span><span style="color:#ff7a1a" id="lgF"></span>Strong attacker</span></div>
@@ -341,29 +345,31 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   <div class="grid" id="grid"></div>
   <div class="kick">CLAN RULES</div>
   <div class="card rules" id="rules" style="margin-top:14px"><b style="color:var(--gold)">Clan rules</b>
-<p><b>War attacks:</b> Notify the WhatsApp group or clan chat in advance if you will be offline or cannot attack.</p>
-<p><b>Clan wars:</b> Ask Obito, Itachi, aakHilis, or Naruto for permission before starting a war.</p>
-<p><b>CWL search:</b> Only Itachi or Obito may start the CWL search.</p>
-<p><b>CWL bonuses:</b> Only Naruto Uzumaki, Obito Uchiha, or Itachi Uchiha may distribute CWL bonuses.</p>
+<p><b>War attacks:</b> Tell the WhatsApp group or clan chat in advance if you will be offline or can’t attack.</p>
+<p><b>Clan wars:</b> Ask the Leader or a Blue tick Co-Leader before starting a war.</p>
+<p><b>CWL search:</b> Only Itachi or Obito may start it.</p>
+<p><b>CWL bonuses:</b> Only Naruto Uzumaki, Obito Uchiha or Itachi Uchiha may give them out.</p>
 <h4>How Trust Increases</h4>
-<p>Trust increases (up to +10 per month) by:</p>
-<ul><li>Chatting regularly in the WhatsApp group and clan chat.</li><li>Donating and supporting clan members.</li><li>Trust boosts: Making a proposal (+2 trust) or voting Yes/No (+1 trust).</li></ul>
+<p>Up to +10 per month by:</p>
+<ul><li>Chatting regularly in the WhatsApp group and clan chat.</li><li>Donating and supporting clan members.</li><li>Making a proposal (+2) or voting Yes/No (+1).</li></ul>
 <h4>How Behaviour Is Decided</h4>
-<p>Your actions determine your behaviour rating. It drops if you:</p>
-<ul><li>Start a war, start a CWL search, or give CWL bonuses without permission.</li><li>Miss war attacks or go offline without advance notice.</li><li>Lose patience or use rude language.</li></ul>
+<p>Behaviour drops if you:</p>
+<ul><li>Start a war, start the CWL search or give CWL bonuses without permission.</li><li>Miss war attacks or go offline without notice.</li><li>Lose patience or use rude language.</li></ul>
 <h4>Elder</h4>
-<p>Granted to members who meet all of the following:</p>
-<ul><li>Activity: Normal or higher (Normal, High, or Very Active).</li><li>War: At least 1 war attack.</li><li>Tenure: At least 1 week in the clan.</li></ul>
+<p>You need all of these:</p>
+<ul><li>Activity Normal or higher.</li><li>At least 1 war attack.</li><li>At least 1 week in the clan.</li></ul>
 <h4>Co-Leader</h4>
-<p>Granted to members who meet all of the following:</p>
-<ul><li>Joined the clan’s WhatsApp group.</li><li>Town Hall 13 or higher.</li><li>Behaviour rated Good or better.</li><li>Minimum 30% trust (applies to new candidates only; previously 10%).</li></ul>
-<h4>Verified Co-Leader (Blue Tick)</h4>
-<ul><li>Can vouch for and promote anyone (including new joins) to Elder, bypassing standard Elder requirements.</li><li>Can promote anyone to Co-Leader (standard Co-Leader requirements still apply).</li><li>Can start Normal Wars.</li></ul>
+<p>You need all of these:</p>
+<ul><li>In the clan’s WhatsApp group.</li><li>Town Hall 13 or higher.</li><li>Behaviour Good or better.</li><li>Trust 30% or higher (new candidates only; it was 10%).</li></ul>
+<h4>Blue Tick Co-Leader</h4>
+<p>To get a Blue tick: Trust 70%+, Behaviour Good, Attack Good, Activity Normal or higher.</p>
+<p>A Blue tick Co-Leader can:</p>
+<ul><li>Promote anyone, including new joins, to Elder, skipping the Elder requirements.</li><li>Promote anyone to Co-Leader (the Co-Leader requirements still apply).</li><li>Start normal wars.</li></ul>
 <h4>Leadership</h4>
-<p>Rotates monthly among members who meet all of the following:</p>
-<ul><li>Trust: 98% or higher.</li><li>Behaviour: Good or better.</li><li>Activity: Normal or higher (Normal, High, or Very Active).</li><li>Attack &amp; Defense: Both rated Good or better.</li><li>Town Hall: 18 or higher.</li><li>Tenure: At least 6 months in the clan.</li><li>Proposals: At least 2 proposals (exempt for founding members: Obito Uchiha, Itachi Uchiha, Pain Tendo and Naruto Uzumaki).</li></ul>
+<p>Rotates monthly among members who have all of these:</p>
+<ul><li>A Blue tick.</li><li>Trust 98%+, Behaviour Good or better, and Attack and Defense both Good or better.</li><li>Activity Normal or higher.</li><li>Town Hall 18 or higher.</li><li>At least 6 months in the clan.</li><li>At least 2 proposals (not needed for founders: Obito Uchiha, Itachi Uchiha, Pain Tendo, Naruto Uzumaki).</li></ul>
 <h4>Kicking Members</h4>
-<p>Only Obito can kick members. Exception: Any Co-Leader may kick a member who behaves badly or poses a danger to the clan.</p>
+<p>Only Obito can kick members. Any Co-Leader may also kick a member who behaves badly or endangers the clan.</p>
 </div>
   <div class="kick">COMMUNITY</div>
   <details class="card sec" id="pr" open style="margin-top:14px"><summary>Community proposals <span id="prSum"></span></summary><div id="prBody"></div></details>
@@ -489,7 +495,7 @@ function render(){
   $("fclr").classList.toggle("hidden",!FIL.size);
   const q=$("q").value.toLowerCase(),fr=$("fr").value,so=$("so").value;
   let L=m.filter(x=>x.name.toLowerCase().includes(q)&&(!fr||x.role===fr)&&[...FIL].every(k=>k==="don"?dn(x):FP[k](x)));
-  L.sort((a,b)=>so==="name"?a.name.localeCompare(b.name):so==="role"?RO[a.role]-RO[b.role]||(a.rank||0)-(b.rank||0):so==="rank"?(a.rank||999)-(b.rank||999):so==="league"?lgScore(b.league)-lgScore(a.league):b[so]-a[so]);
+  L.sort((a,b)=>so==="name"?a.name.localeCompare(b.name):so==="role"?RO[a.role]-RO[b.role]||(a.rank||0)-(b.rank||0):so==="rank"?(a.rank||999)-(b.rank||999):so==="league"?lgScore(b.league)-lgScore(a.league):so==="verified"?(+!!b.verified-+!!a.verified)||(a.rank||999)-(b.rank||999):b[so]-a[so]);
   if(FIL.has("don")&&so==="rank")L.sort((a,b)=>b.donated-a.donated);
   const d5=new Set([...m].filter(x=>x.donated>0).sort((a,b)=>b.donated-a.donated).slice(0,5).map(x=>x.id));
   const cw=new Set();
@@ -1111,11 +1117,18 @@ window.addEventListener("hashchange",chk);chk();
     return sum;
   }
   const eff=m=>m.trust>=90?m.trust:Math.min(90,m.trust+bonus(m));
+  const tk=()=>{document.querySelectorAll("#rules p,#rules li,#rules h4").forEach(el=>{
+    if(el.querySelector(".vt")||!/blue[- ]?tick/i.test(el.textContent))return;
+    el.innerHTML=el.innerHTML.replace(/(blue[- ]?tick)/gi,'$1<img class="vt" src="'+IC.tick+'" alt="" style="width:16px;height:16px;margin-left:3px">')})};
   const r0=render;
   render=function(){
     const base=S.members.map(m=>[m,m.trust]);
     S.members.forEach(m=>m.trust=eff(m));
-    try{r0.apply(this,arguments)}finally{base.forEach(b=>b[0].trust=b[1])}
+    try{r0.apply(this,arguments)}finally{base.forEach(b=>b[0].trust=b[1])};tk();
+    document.querySelectorAll("#hof .hr>span").forEach(sp=>{
+      if(sp.querySelector(".vt"))return;
+      const nm=key(sp.textContent.replace(/^\S+\s/,"")),m=S.members.find(y=>y.verified&&y.role==="Co-Leader"&&key(y.name)===nm);
+      if(m)sp.insertAdjacentHTML("beforeend",'<img class="vt" src="'+IC.tick+'" alt="Verified" title="Verified Co-Leader" style="width:15px;height:15px;margin-left:4px">')})
   };
   const of0=openForm;let opened=null;
   openForm=function(x){of0.apply(this,arguments);if(x){opened=eff(x);$("ftr").value=opened}};
