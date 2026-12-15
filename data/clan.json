@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:10:02.374Z",
+ "updated": "2026-12-15T13:44:10.133Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -13,6 +13,24 @@
   "endTime": "20261215T164148.000Z"
  },
  "players": [
+  {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 271,
+   "donated": 9963,
+   "received": 1808,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 18
+   }
+  },
   {
    "tag": "#G8YRVQ8UR",
    "name": "Soumya 2008",
@@ -29,24 +47,6 @@
     "champion": 45,
     "prince": 84,
     "duke": 25
-   }
-  },
-  {
-   "tag": "#2PR8L0LL8",
-   "name": "aakhilis",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 162,
-   "donated": 9844,
-   "received": 1808,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 85,
-    "champion": 52,
-    "prince": 64,
-    "duke": 18
    }
   },
   {
@@ -144,7 +144,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 27,
+   "trophies": 43,
    "donated": 536,
    "received": 339,
    "league": "Dragon League 28",
@@ -200,7 +200,7 @@
    "th": 18,
    "trophies": 28,
    "donated": 9,
-   "received": 4783,
+   "received": 4902,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -252,7 +252,7 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 114,
+   "trophies": 133,
    "donated": 1004,
    "received": 2942,
    "league": "Titan League 25",
@@ -324,7 +324,7 @@
    "name": "SONU YADAV | IW",
    "role": "Member",
    "th": 16,
-   "trophies": 47,
+   "trophies": 87,
    "donated": 175,
    "received": 331,
    "league": "P.E.K.K.A League 23",
