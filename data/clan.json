@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:51:45.630Z",
+ "updated": "2026-12-15T13:10:02.374Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -20,7 +20,7 @@
    "th": 19,
    "trophies": 198,
    "donated": 2109,
-   "received": 3935,
+   "received": 4008,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -29,6 +29,24 @@
     "champion": 45,
     "prince": 84,
     "duke": 25
+   }
+  },
+  {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 162,
+   "donated": 9844,
+   "received": 1808,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 18
    }
   },
   {
@@ -47,24 +65,6 @@
     "champion": 56,
     "prince": 96,
     "duke": 30
-   }
-  },
-  {
-   "tag": "#2PR8L0LL8",
-   "name": "aakhilis",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 42,
-   "donated": 9771,
-   "received": 1808,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 85,
-    "champion": 52,
-    "prince": 64,
-    "duke": 18
    }
   },
   {
@@ -91,7 +91,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 1924,
+   "donated": 2037,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -131,7 +131,7 @@
    "received": 964,
    "league": "Electro League 31",
    "heroes": {
-    "king": 89,
+    "king": 90,
     "queen": 96,
     "warden": 72,
     "champion": 35,
@@ -153,7 +153,7 @@
     "queen": 57,
     "warden": 24,
     "champion": 20,
-    "prince": 35,
+    "prince": 36,
     "duke": 9
    }
   },
@@ -270,7 +270,7 @@
    "name": "IRFANz",
    "role": "Elder",
    "th": 15,
-   "trophies": 93,
+   "trophies": 103,
    "donated": 0,
    "received": 1115,
    "league": "Titan League 25",
@@ -582,7 +582,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 42,
-   "received": 166,
+   "received": 279,
    "league": "Unranked",
    "heroes": {
     "king": 56,
