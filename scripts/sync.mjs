@@ -1,5 +1,6 @@
-// Bounty Hunters: pulls live clan data from Supercell's official API and saves data/clan.json
-import { writeFileSync, mkdirSync } from "node:fs";
+// Bounty Hunters: pulls live clan data from Supercell's official API and saves data/clan.json,
+// plus an upgrade feed (data/upgrades.json) made by comparing this run with the last one (data/items.json).
+import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
 
 const PORTAL = process.env.COC_PORTAL || "https://developer.clashofclans.com/api";
 const API = process.env.COC_API || "https://api.clashofclans.com/v1";
@@ -75,15 +76,53 @@ const enc = t => "%23" + t.replace("#", "");
 const ROLE = { leader: "Leader", coLeader: "Co-Leader", admin: "Elder", member: "Member" };
 const HERO = { "Barbarian King": "king", "Archer Queen": "queen", "Minion Prince": "prince", "Grand Warden": "warden", "Royal Champion": "champion", "Dragon Duke": "duke" };
 
+
+// ==DIFF-START==
+// What counts as an "item": heroes, hero equipment, troops (incl. siege and pets) and spells, in both villages.
+// Super troops are not items (they only copy a normal troop); they are tracked separately as "boosts".
+function collectItems(p) {
+  const items = {};
+  const add = (cat, list) => {
+    for (const x of list || []) {
+      if (!x || typeof x.level !== "number" || !x.name) continue;
+      items[(x.village === "builderBase" ? "bb" : "home") + "|" + cat + "|" + x.name] = x.level;
+    }
+  };
+  add("hero", p.heroes);
+  add("equip", p.heroEquipment);
+  add("troop", (p.troops || []).filter(t => !t.superTroopIsActive));
+  add("spell", p.spells);
+  return items;
+}
+const collectBoosts = p => (p.troops || []).filter(t => t.superTroopIsActive && t.name).map(t => t.name).sort();
+
+// Compare one player's last snapshot with the new one. Returns a list of changes.
+function diffPlayer(prev, cur, prevBoosts, curBoosts) {
+  const ev = [];
+  for (const k in cur) {
+    const [v, cat, ...rest] = k.split("|");
+    const item = rest.join("|");
+    if (!(k in prev)) ev.push({ c: cat, v, i: item, k: "new", l: cur[k] });
+    else if (cur[k] > prev[k]) ev.push({ c: cat, v, i: item, k: "up", f: prev[k], l: cur[k] });
+  }
+  for (const b of curBoosts) if (!prevBoosts.includes(b)) ev.push({ c: "boost", v: "home", i: b, k: "boost" });
+  // A huge list at once means the data format changed, not real upgrades: treat it as a new baseline.
+  return ev.length > 30 ? [] : ev;
+}
+// ==DIFF-END==
+function readJson(path) { try { return JSON.parse(readFileSync(path, "utf8")); } catch { return null; } }
+const DAY = 86400000, FEED_DAYS = 21, FEED_MAX = 400;
+
 const ip0 = await myIp();
 console.log("Server IP:", ip0 ? mask(ip0) : "(unknown, will be read from the first error)");
 KEY = await getKey(ip0);
 console.log("::add-mask::" + KEY);
 const clan = await coc("/clans/" + enc(CLAN));
-const players = [];
+const players = [], snaps = {};
 for (const m of clan.memberList || []) {
   let p = {};
   try { p = await coc("/players/" + enc(m.tag)); } catch (e) { console.warn("Skipped", m.tag, e.message); }
+  if (p.tag) snaps[m.tag] = { name: m.name, items: collectItems(p), boosts: collectBoosts(p) };
   const heroes = {};
   for (const h of p.heroes || []) if (HERO[h.name] && (!h.village || h.village === "home")) heroes[HERO[h.name]] = h.level;
   players.push({
@@ -95,5 +134,30 @@ for (const m of clan.memberList || []) {
 let war = null;
 try { const w = await coc("/clans/" + enc(CLAN) + "/currentwar"); if (w.state && w.state !== "notInWar") war = { state: w.state, teamSize: w.teamSize, opponent: w.opponent?.name || "", endTime: w.endTime || "" }; } catch {}
 mkdirSync("data", { recursive: true });
+
+// ---- upgrade feed ----
+const now = new Date().toISOString();
+const prevSnap = readJson("data/items.json");
+const prevFeed = readJson("data/upgrades.json");
+const events = [];
+if (prevSnap && prevSnap.players) {
+  for (const tag in snaps) {
+    const old = prevSnap.players[tag];
+    if (!old || !old.items || !Object.keys(snaps[tag].items).length) continue;   // new member or failed fetch: baseline only
+    for (const e of diffPlayer(old.items, snaps[tag].items, old.boosts || [], snaps[tag].boosts)) events.push({ t: now, tag, n: snaps[tag].name, ...e });
+  }
+}
+// keep the old snapshot for anyone whose data could not be fetched this time
+const keep = {};
+for (const m of clan.memberList || []) {
+  const v = snaps[m.tag] && Object.keys(snaps[m.tag].items).length ? snaps[m.tag] : (prevSnap?.players?.[m.tag] || snaps[m.tag]);
+  if (v) keep[m.tag] = v;
+}
+const cut = Date.now() - FEED_DAYS * DAY;
+const feed = events.concat((prevFeed?.events || []).filter(e => Date.parse(e.t) >= cut)).slice(0, FEED_MAX);
+writeFileSync("data/upgrades.json", JSON.stringify({ updated: now, events: feed }, null, 0).replace(/\},\{"t"/g, "},\n{\"t\""));
+writeFileSync("data/items.json", "{\"updated\":\"" + now + "\",\"players\":{\n" + Object.keys(keep).map(t => JSON.stringify(t) + ":" + JSON.stringify(keep[t])).join(",\n") + "\n}}\n");
+console.log("Upgrades found this run: " + events.length + (prevSnap ? "" : " (first run: baseline saved, nothing to compare yet)"));
+
 writeFileSync("data/clan.json", JSON.stringify({ updated: new Date().toISOString(), clan: { name: clan.name, tag: clan.tag, level: clan.clanLevel, members: clan.members }, war, players }, null, 1));
 console.log("Saved " + players.length + " members.");
