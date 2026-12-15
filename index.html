@@ -294,6 +294,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 :root[data-theme="light"] .name .nm{filter:drop-shadow(0 2px 0 #2c2370) drop-shadow(0 0 3px rgba(140,150,230,.3))}
 :root[data-theme="light"] .card{box-shadow:none}
 </style>
+<style id="upgcss">
+#upg{scroll-margin-top:84px}
+#upg .uf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;align-items:center}
+#upg .uf select{padding:5px 8px;font-size:13px;max-width:100%}
+#upg .ud{font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:12px 0 2px}
+#upg .uev{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px dashed var(--line)}
+#upg .ud+.uev{border-top:0}
+#upg .ulv{flex:none;min-width:36px;height:28px;padding:0 6px;border-radius:8px;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:var(--gold)}
+#upg .ulv.new{color:var(--ok)}#upg .ulv.boost{color:#4aa3ff}
+#upg .ulv svg{display:block}
+#upg .utx{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.35;padding-top:3px}
+#upg .utx .ct{font-size:12px;margin-left:4px}
+#upg .ubb{font-size:10px;font-weight:700;padding:1px 6px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin-left:4px;white-space:nowrap}
+#upg .utm{flex:none;font-size:12px;color:var(--mute);padding-top:5px;white-space:nowrap}
+#upg .umore{display:block;margin:10px auto 0}
+@media(max-width:480px){#upg .uev{flex-wrap:wrap}#upg .utm{padding-left:46px;padding-top:0;width:100%}#upg .utx{flex-basis:calc(100% - 50px)}}
+</style>
 </head>
 <body>
 <nav id="fnav"><span class="br">Bounty Hunters</span><div class="lk"><a role="button" tabindex="0" data-go="top">Home</a><a role="button" tabindex="0" data-go="hof">Hall of Fame</a><a role="button" tabindex="0" data-go="grid">Roster</a><a role="button" tabindex="0" data-go="rules">Rules</a><a role="button" tabindex="0" data-go="pr">Proposals</a></div><a role="button" tabindex="0" class="cta" data-go="bases">Base layouts</a></nav>
@@ -314,6 +331,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   <div class="stats" id="stats"></div>
   <details class="card sec" id="lu" open><summary><span id="luHead">War status</span> <span id="luSum"></span></summary><div id="luBody"></div></details>
   <div class="card hof" id="hof"></div>
+  <details class="card sec" id="upg" open><summary>Recent upgrades <span id="upgSum"></span></summary><div id="upgBody"></div></details>
   <div class="kick" id="rosterlbl">ROSTER</div>
   <div class="bar">
     <input id="q" placeholder="Search member…">
@@ -452,7 +470,7 @@ function buildDoc(){
   const d=document;
   const head=[...d.head.children].filter(n=>n.matches('meta[charset],meta[name="viewport"],meta[name="claude:search"],title,style#css')).map(n=>n.outerHTML).join("\n");
   const w=d.querySelector(".wrap").cloneNode(true);
-  w.querySelector("#grid").innerHTML="";w.querySelector("#stats").innerHTML="";w.querySelector("#mon").textContent="";["#upd","#hof","#luBody","#luSum","#lgS","#lgF","#prBody","#prSum","#baseBody"].forEach(s=>{const e=w.querySelector(s);if(e)e.textContent=""});
+  w.querySelector("#grid").innerHTML="";w.querySelector("#stats").innerHTML="";w.querySelector("#mon").textContent="";["#upd","#hof","#luBody","#luSum","#lgS","#lgF","#prBody","#prSum","#baseBody","#upgBody","#upgSum"].forEach(s=>{const e=w.querySelector(s);if(e)e.textContent=""});
   const dl=[...d.querySelectorAll("dialog")].map(n=>{const c=n.cloneNode(true);c.removeAttribute("open");return c.outerHTML}).join("\n");
   const data=JSON.stringify(S).replace(/</g,"\\u003c");
   return '<!DOCTYPE html>\n<html lang="en"><head>'+head+'</head><body>'+w.outerHTML+dl+'<script type="application/json" id="data">'+data+'<\/script><script id="app">'+document.getElementById("app").textContent+'<\/script></body></html>';
@@ -1268,6 +1286,68 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
     if(!D||!Array.isArray(D.players))return;
     LIVE=D;MAP={};D.players.forEach(p=>MAP[normTag(p.tag)]=p);render();
   }).catch(()=>{});
+})();
+</script>
+<script id="upgjs">
+(function(){
+  const IST="Asia/Kolkata";
+  let EV=null,LOADED=false,F={cat:"all",who:""},SHOW=15;
+  const CATS=[["all","All"],["hero","Heroes"],["troop","Troops & spells"],["equip","Equipment"],["boost","Boosts"]];
+  const grp=c=>c==="spell"?"troop":c;
+  const ICO={
+    lock:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>',
+    up:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6"/></svg>'
+  };
+  const nameOf=e=>{const m=(S.members||[]).find(x=>x.tag&&normTag(x.tag)===normTag(e.tag));return m?m.name:e.n};
+  const day=t=>new Date(t).toLocaleDateString("en-CA",{timeZone:IST});
+  const dayLabel=t=>{const d=day(t),n=Date.now();if(d===day(n))return "Today";if(d===day(n-864e5))return "Yesterday";return new Date(t).toLocaleDateString("en-GB",{timeZone:IST,day:"numeric",month:"short"})};
+  const ago=t=>{const m=Math.max(0,Math.round((Date.now()-Date.parse(t))/60000));return m<2?"just now":m<90?m+" min ago":m<2880?Math.round(m/60)+" hours ago":Math.round(m/1440)+" days ago"};
+  const full=t=>"Spotted by the sync on "+new Date(t).toLocaleString("en-IN",{timeZone:IST,day:"numeric",month:"short",hour:"numeric",minute:"2-digit",hour12:true})+" IST. The game does not give the exact time of an upgrade, so it can be up to about 35 minutes earlier."; 
+  function row(e){
+    const bb=e.v==="bb"?'<span class="ubb">Builder Base</span>':"";
+    const who='<b>'+esc(nameOf(e))+'</b>',it='<b>'+esc(e.i)+'</b>';
+    let chip,txt;
+    if(e.k==="up"){chip='<span class="ulv">'+esc(e.l)+'</span>';txt=who+' upgraded '+it+bb+(e.f!=null?'<span class="ct">'+esc(e.f)+' → '+esc(e.l)+'</span>':'')}
+    else if(e.k==="new"){chip='<span class="ulv new" title="Unlocked">'+ICO.lock+'</span>';txt=who+' unlocked '+it+bb}
+    else{chip='<span class="ulv boost" title="Super troop boost">'+ICO.up+'</span>';txt=who+' boosted '+it}
+    return '<div class="uev">'+chip+'<span class="utx">'+txt+'</span><span class="utm" title="'+esc(full(e.t))+'">'+ago(e.t)+'</span></div>';
+  }
+  function draw(){
+    const box=document.getElementById("upgBody");if(!box||!LOADED)return;
+    if(box.contains(document.activeElement)&&document.activeElement.tagName==="SELECT")return;
+    const sum=document.getElementById("upgSum");
+    if(!EV||!EV.length){
+      sum.textContent="";
+      box.innerHTML='<div class="empty" style="padding:18px">'+(EV?'No upgrades recorded yet. They appear here after the game data sync notices them (it checks every 30 minutes).':'The upgrade feed starts after the next game data sync.')+'</div>';return;
+    }
+    const wk=EV.filter(e=>Date.now()-Date.parse(e.t)<7*864e5).length;
+    sum.textContent=wk+" in the last 7 days";
+    const people=[...new Set(EV.map(e=>nameOf(e)))].sort((a,b)=>a.localeCompare(b));
+    const list=EV.filter(e=>(F.cat==="all"||(F.cat==="boost"?e.k==="boost":e.k!=="boost"&&grp(e.c)===F.cat))&&(!F.who||nameOf(e)===F.who));
+    let h='<div class="uf">'+CATS.map(c=>'<button class="fc'+(F.cat===c[0]?' on':'')+'" data-uc="'+c[0]+'">'+c[1]+'</button>').join("")
+      +'<select data-uw aria-label="Member"><option value="">All members</option>'+people.map(p=>'<option'+(p===F.who?' selected':'')+'>'+esc(p)+'</option>').join("")+'</select></div>';
+    if(!list.length)h+='<div class="empty" style="padding:14px">Nothing matches this filter.</div>';
+    else{
+      let last="";
+      list.slice(0,SHOW).forEach(e=>{const d=day(e.t);if(d!==last){last=d;h+='<div class="ud">'+dayLabel(e.t)+'</div>'}h+=row(e)});
+      if(list.length>SHOW)h+='<button class="sm umore" data-um>Show '+Math.min(15,list.length-SHOW)+' more</button>';
+    }
+    h+='<div class="hint">Updated from the game every 30 minutes. Times show when the sync noticed the change.</div>';
+    box.innerHTML=h;
+  }
+  const g=document.getElementById("upg");
+  g.addEventListener("click",e=>{
+    const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.uc){F.cat=b.dataset.uc;SHOW=15;draw()}
+    else if("um" in b.dataset){SHOW+=15;draw()}
+  });
+  g.addEventListener("change",e=>{if("uw" in e.target.dataset){F.who=e.target.value;SHOW=15;draw()}});
+  const r1=render;
+  render=function(){r1.apply(this,arguments);draw()};
+  setInterval(draw,60000);
+  fetch("data/upgrades.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(D=>{
+    EV=D&&Array.isArray(D.events)?D.events:null;LOADED=true;draw();
+  }).catch(()=>{LOADED=true;draw()});
 })();
 </script>
 </body>
