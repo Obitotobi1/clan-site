@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:01:31.949Z",
+ "updated": "2026-12-16T17:31:03.818Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -7,7 +7,7 @@
   "members": 42
  },
  "war": {
-  "state": "preparation",
+  "state": "inWar",
   "teamSize": 25,
   "opponent": "M 7 HAN",
   "endTime": "20261217T170846.000Z"
@@ -20,7 +20,7 @@
    "th": 19,
    "trophies": 452,
    "donated": 10168,
-   "received": 2195,
+   "received": 2200,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -58,8 +58,8 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 109,
-   "donated": 12523,
+   "trophies": 163,
+   "donated": 12528,
    "received": 989,
    "league": "Legend League III",
    "heroes": {
@@ -70,8 +70,8 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T17:31:03.807Z",
+   "seen": true
   },
   {
    "tag": "#Q09URL09Q",
@@ -190,7 +190,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-16T17:01:31.938Z",
+   "active": "2026-12-16T17:31:03.807Z",
    "seen": true
   },
   {
