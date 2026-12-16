@@ -1606,30 +1606,5 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
   else addEventListener("resize",function(){size()});
 })();
 </script>
-<!-- BUGHUNT-START -->
-<script id="bughunt">
-/* Bug Hunt event: when you open "Show details" on Madara Uchiha's card, the Trust, Activity, Behaviour, Attack and Defense rows are missing
-   (members see this only outside edit mode). To remove it: set ON=false, or delete everything from BUGHUNT-START to BUGHUNT-END. */
-(function(){
-  var ON=true;if(!ON)return;
-  var HIDE=["Trust","Activity","Behaviour","Attack","Defense"];
-  function plant(){
-    if(typeof canEdit!=="undefined"&&canEdit)return;
-    var cs=document.querySelectorAll("#grid .card");
-    for(var i=0;i<cs.length;i++){
-      if(cs[i].textContent.indexOf("Madara Uchiha")<0)continue;
-      var rows=cs[i].querySelectorAll(".more .row");
-      for(var j=0;j<rows.length;j++){
-        var l=rows[j].querySelector("label");
-        if(l&&HIDE.indexOf(l.textContent.trim())>-1)rows[j].style.display="none";
-      }
-    }
-  }
-  var r0=render;render=function(){r0.apply(this,arguments);plant()};
-  var g=document.getElementById("grid");if(g&&window.MutationObserver)new MutationObserver(plant).observe(g,{childList:true,subtree:true});
-  plant();
-})();
-</script>
-<!-- BUGHUNT-END -->
 </body>
 </html>
