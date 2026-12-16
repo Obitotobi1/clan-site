@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:10:24.867Z",
+ "updated": "2026-12-16T06:03:57.775Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -18,7 +18,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 297,
+   "trophies": 391,
    "donated": 10153,
    "received": 1957,
    "league": "Legend League III",
@@ -29,7 +29,9 @@
     "champion": 52,
     "prince": 64,
     "duke": 18
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#G8YRVQ8UR",
@@ -47,7 +49,9 @@
     "champion": 45,
     "prince": 84,
     "duke": 25
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#2PQR0YR8Q",
@@ -65,7 +69,9 @@
     "champion": 56,
     "prince": 96,
     "duke": 30
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Q09URL09Q",
@@ -83,7 +89,9 @@
     "champion": 20,
     "prince": 51,
     "duke": 18
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#8QGC2QCR",
@@ -101,7 +109,9 @@
     "champion": 21,
     "prince": 55,
     "duke": 7
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Q009820CG",
@@ -119,14 +129,16 @@
     "champion": 46,
     "prince": 61,
     "duke": 17
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#2RLP9R8R0",
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 106,
+   "trophies": 151,
    "donated": 675,
    "received": 964,
    "league": "Electro League 31",
@@ -137,7 +149,9 @@
     "champion": 35,
     "prince": 61,
     "duke": 12
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#8JGLG88L9",
@@ -155,7 +169,9 @@
     "champion": 20,
     "prince": 36,
     "duke": 9
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#9P9U2LUQC",
@@ -173,7 +189,9 @@
     "champion": 37,
     "prince": 55,
     "duke": 10
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#2RUGCLRV9",
@@ -191,7 +209,9 @@
     "champion": 35,
     "prince": 65,
     "duke": 22
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#GQ2U8UG08",
@@ -209,7 +229,9 @@
     "champion": 7,
     "prince": 41,
     "duke": 4
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#2UPJQLUQL",
@@ -227,7 +249,9 @@
     "champion": 45,
     "prince": 80,
     "duke": 17
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Y2VU2R0QQ",
@@ -245,7 +269,9 @@
     "champion": 13,
     "prince": 43,
     "duke": 5
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#QCY8YQGP8",
@@ -263,7 +289,9 @@
     "champion": 30,
     "prince": 50,
     "duke": 1
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#P2202G89R",
@@ -281,7 +309,9 @@
     "champion": 48,
     "prince": 77,
     "duke": 4
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#QURLVQY8L",
@@ -299,7 +329,9 @@
     "champion": 34,
     "prince": 56,
     "duke": 11
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Y22QYC9CL",
@@ -317,7 +349,9 @@
     "champion": 28,
     "prince": 51,
     "duke": 15
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#QURRVYL8U",
@@ -335,7 +369,9 @@
     "champion": 41,
     "prince": 58,
     "duke": 11
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#P0GGCQL0P",
@@ -353,7 +389,9 @@
     "champion": 45,
     "prince": 67,
     "duke": 1
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#LUPY8RJGG",
@@ -371,7 +409,9 @@
     "champion": 25,
     "prince": 49,
     "duke": 1
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#GRR0CG22V",
@@ -388,7 +428,9 @@
     "warden": 47,
     "champion": 14,
     "prince": 48
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#2C92YCLYL",
@@ -405,7 +447,9 @@
     "warden": 51,
     "champion": 30,
     "prince": 51
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#G0G0U099L",
@@ -422,7 +466,9 @@
     "warden": 51,
     "champion": 27,
     "prince": 36
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#G2R0PU99Y",
@@ -439,7 +485,9 @@
     "warden": 20,
     "champion": 6,
     "prince": 32
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#GCCU92Q20",
@@ -454,7 +502,9 @@
     "king": 30,
     "queen": 27,
     "prince": 11
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#G0QLJY220",
@@ -471,7 +521,9 @@
     "warden": 33,
     "champion": 17,
     "prince": 26
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#G0QV9VRRQ",
@@ -489,7 +541,9 @@
     "champion": 30,
     "prince": 44,
     "duke": 3
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#QVY92Q9YR",
@@ -506,7 +560,9 @@
     "warden": 40,
     "champion": 15,
     "prince": 27
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#G0QR98LPU",
@@ -522,7 +578,9 @@
     "queen": 18,
     "warden": 9,
     "prince": 6
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Q2PRQ8UUL",
@@ -537,7 +595,9 @@
     "king": 15,
     "queen": 18,
     "prince": 7
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#LP89U9P0C",
@@ -555,7 +615,9 @@
     "champion": 13,
     "prince": 46,
     "duke": 2
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#V90RVJL8",
@@ -573,7 +635,9 @@
     "champion": 10,
     "prince": 34,
     "duke": 3
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#LU2C90LR0",
@@ -591,7 +655,9 @@
     "champion": 18,
     "prince": 49,
     "duke": 3
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#L9G8RY9GP",
@@ -609,7 +675,9 @@
     "champion": 34,
     "prince": 47,
     "duke": 7
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Q90C8P00V",
@@ -626,7 +694,9 @@
     "warden": 23,
     "champion": 12,
     "prince": 45
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#289CQPC2Q",
@@ -644,7 +714,9 @@
     "champion": 16,
     "prince": 49,
     "duke": 3
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#LGR0LRLRY",
@@ -662,7 +734,9 @@
     "champion": 28,
     "prince": 41,
     "duke": 7
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#Q92QCVRQR",
@@ -680,7 +754,9 @@
     "champion": 31,
     "prince": 63,
     "duke": 4
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#GCVVRVLJU",
@@ -695,7 +771,9 @@
     "king": 36,
     "queen": 40,
     "prince": 10
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#2LVYGLPVL",
@@ -713,7 +791,9 @@
     "champion": 13,
     "prince": 45,
     "duke": 1
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#GP88J0RGJ",
@@ -730,7 +810,9 @@
     "warden": 44,
     "champion": 25,
     "prince": 36
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   },
   {
    "tag": "#82RVJYCJ0",
@@ -748,7 +830,9 @@
     "champion": 6,
     "prince": 41,
     "duke": 1
-   }
+   },
+   "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
   }
  ]
 }
