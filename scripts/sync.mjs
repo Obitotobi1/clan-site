@@ -113,16 +113,32 @@ function diffPlayer(prev, cur, prevBoosts, curBoosts) {
 function readJson(path) { try { return JSON.parse(readFileSync(path, "utf8")); } catch { return null; } }
 const DAY = 86400000, FEED_DAYS = 21, FEED_MAX = 400;
 
+// ---- activity tracking: the game API has no "last seen", so we note when a player's own stats last changed ----
+// Only things a player does themselves count (attacks, donating, war stars, upgrades). Trophies, defences and donations
+// RECEIVED are ignored because they change while the player is offline.
+function hashStr(t) { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h; }
+function activityParts(p, m, items) {
+  const ach = (p.achievements || []).filter(a => a.name !== "Unbreakable").reduce((n, a) => n + (a.value || 0), 0);
+  return [m.donations ?? 0, p.attackWins ?? 0, p.warStars ?? 0, p.expLevel ?? 0, p.builderBaseTrophies ?? p.versusTrophies ?? 0, ach, hashStr(JSON.stringify(items || {}))];
+}
+function activityChanged(prev, cur) {
+  for (let i = 0; i < cur.length; i++) {
+    if (i === 0 && cur[0] < prev[0]) continue;      // donations reset at the start of a season
+    if (cur[i] !== prev[i]) return true;
+  }
+  return false;
+}
+
 const ip0 = await myIp();
 console.log("Server IP:", ip0 ? mask(ip0) : "(unknown, will be read from the first error)");
 KEY = await getKey(ip0);
 console.log("::add-mask::" + KEY);
 const clan = await coc("/clans/" + enc(CLAN));
-const players = [], snaps = {};
+const players = [], snaps = {}, parts = {};
 for (const m of clan.memberList || []) {
   let p = {};
   try { p = await coc("/players/" + enc(m.tag)); } catch (e) { console.warn("Skipped", m.tag, e.message); }
-  if (p.tag) snaps[m.tag] = { name: m.name, items: collectItems(p), boosts: collectBoosts(p) };
+  if (p.tag) { snaps[m.tag] = { name: m.name, items: collectItems(p), boosts: collectBoosts(p) }; parts[m.tag] = activityParts(p, m, snaps[m.tag].items); }
   const heroes = {};
   for (const h of p.heroes || []) if (HERO[h.name] && (!h.village || h.village === "home")) heroes[HERO[h.name]] = h.level;
   players.push({
@@ -138,6 +154,17 @@ mkdirSync("data", { recursive: true });
 // ---- upgrade feed ----
 const now = new Date().toISOString();
 const prevSnap = readJson("data/items.json");
+const prevAct = readJson("data/activity.json") || {};
+const act = {};
+for (const m of clan.memberList || []) {
+  const o = prevAct[m.tag], c = parts[m.tag];
+  if (!c) { if (o) act[m.tag] = o; continue; }                                   // fetch failed: keep what we knew
+  if (!o || !Array.isArray(o.c)) act[m.tag] = { c, at: now, seen: false };       // first time we see them: baseline
+  else if (activityChanged(o.c, c)) act[m.tag] = { c, at: now, seen: true };
+  else act[m.tag] = { c, at: o.at, seen: !!o.seen };
+}
+for (const pl of players) { const a = act[pl.tag]; if (a) { pl.active = a.at; pl.seen = a.seen; } }
+writeFileSync("data/activity.json", "{\n" + Object.keys(act).map(t => JSON.stringify(t) + ":" + JSON.stringify(act[t])).join(",\n") + "\n}\n");
 const prevFeed = readJson("data/upgrades.json");
 const events = [];
 if (prevSnap && prevSnap.players) {
