@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:01:28.290Z",
+ "updated": "2026-12-16T12:31:23.634Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -38,7 +38,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 303,
+   "trophies": 317,
    "donated": 2144,
    "received": 4186,
    "league": "Legend League III",
@@ -206,12 +206,12 @@
     "king": 84,
     "queen": 96,
     "warden": 64,
-    "champion": 35,
+    "champion": 36,
     "prince": 65,
     "duke": 22
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T12:31:23.624Z",
+   "seen": true
   },
   {
    "tag": "#GQ2U8UG08",
@@ -370,8 +370,8 @@
     "prince": 58,
     "duke": 11
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T12:31:23.624Z",
+   "seen": true
   },
   {
    "tag": "#P0GGCQL0P",
