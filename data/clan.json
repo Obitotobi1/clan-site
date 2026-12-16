@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:03:57.775Z",
+ "updated": "2026-12-16T06:15:08.024Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -179,7 +179,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1230,
+   "donated": 1283,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -190,8 +190,8 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T06:15:08.014Z",
+   "seen": true
   },
   {
    "tag": "#2RUGCLRV9",
@@ -280,7 +280,7 @@
    "th": 15,
    "trophies": 225,
    "donated": 0,
-   "received": 1115,
+   "received": 1168,
    "league": "Titan League 25",
    "heroes": {
     "king": 81,
