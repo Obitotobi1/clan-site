@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:31:13.571Z",
+ "updated": "2026-12-16T15:01:35.947Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -30,7 +30,7 @@
     "prince": 64,
     "duke": 18
    },
-   "active": "2026-12-16T14:01:29.414Z",
+   "active": "2026-12-16T15:01:35.933Z",
    "seen": true
   },
   {
@@ -38,9 +38,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 331,
-   "donated": 2144,
-   "received": 4260,
+   "trophies": 371,
+   "donated": 2197,
+   "received": 4302,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -50,7 +50,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-16T14:01:29.414Z",
+   "active": "2026-12-16T15:01:35.933Z",
    "seen": true
   },
   {
@@ -159,7 +159,7 @@
    "role": "Elder",
    "th": 16,
    "trophies": 112,
-   "donated": 536,
+   "donated": 589,
    "received": 339,
    "league": "Dragon League 28",
    "heroes": {
@@ -170,8 +170,8 @@
     "prince": 36,
     "duke": 9
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T15:01:35.933Z",
+   "seen": true
   },
   {
    "tag": "#9P9U2LUQC",
@@ -179,7 +179,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1283,
+   "donated": 1323,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -190,7 +190,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-16T06:15:08.014Z",
+   "active": "2026-12-16T15:01:35.933Z",
    "seen": true
   },
   {
@@ -278,9 +278,9 @@
    "name": "IRFANz",
    "role": "Elder",
    "th": 15,
-   "trophies": 341,
+   "trophies": 371,
    "donated": 0,
-   "received": 1221,
+   "received": 1327,
    "league": "Titan League 25",
    "heroes": {
     "king": 81,
@@ -290,7 +290,7 @@
     "prince": 50,
     "duke": 1
    },
-   "active": "2026-12-16T10:01:27.988Z",
+   "active": "2026-12-16T15:01:35.933Z",
    "seen": true
   },
   {
@@ -359,7 +359,7 @@
    "role": "Member",
    "th": 16,
    "trophies": 134,
-   "donated": 175,
+   "donated": 177,
    "received": 331,
    "league": "P.E.K.K.A League 23",
    "heroes": {
@@ -370,7 +370,7 @@
     "prince": 58,
     "duke": 11
    },
-   "active": "2026-12-16T12:31:23.624Z",
+   "active": "2026-12-16T15:01:35.933Z",
    "seen": true
   },
   {
