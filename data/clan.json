@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:01:29.422Z",
+ "updated": "2026-12-16T14:31:13.571Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -40,7 +40,7 @@
    "th": 19,
    "trophies": 331,
    "donated": 2144,
-   "received": 4186,
+   "received": 4260,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -99,7 +99,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 2487,
+   "donated": 2561,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -110,7 +110,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-16T14:01:29.414Z",
+   "active": "2026-12-16T14:31:13.556Z",
    "seen": true
   },
   {
@@ -198,7 +198,7 @@
    "name": "heikak",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 150,
+   "trophies": 180,
    "donated": 916,
    "received": 652,
    "league": "Titan League 27",
