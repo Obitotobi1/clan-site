@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:34:36.829Z",
+ "updated": "2026-12-16T05:10:24.867Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -7,10 +7,10 @@
   "members": 42
  },
  "war": {
-  "state": "inWar",
+  "state": "preparation",
   "teamSize": 25,
-  "opponent": "DOSTİLER",
-  "endTime": "20261215T164148.000Z"
+  "opponent": "M 7 HAN",
+  "endTime": "20261217T170846.000Z"
  },
  "players": [
   {
@@ -18,9 +18,9 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 271,
-   "donated": 9963,
-   "received": 1897,
+   "trophies": 297,
+   "donated": 10153,
+   "received": 1957,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -36,9 +36,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 198,
+   "trophies": 253,
    "donated": 2109,
-   "received": 4008,
+   "received": 4067,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -54,8 +54,8 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 63,
-   "donated": 12518,
+   "trophies": 92,
+   "donated": 12523,
    "received": 989,
    "league": "Legend League III",
    "heroes": {
@@ -72,7 +72,7 @@
    "name": "Pain Tendo",
    "role": "Elder",
    "th": 19,
-   "trophies": 39,
+   "trophies": 49,
    "donated": 943,
    "received": 2740,
    "league": "Electro League 33",
@@ -91,7 +91,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 2037,
+   "donated": 2092,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -108,7 +108,7 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 149,
+   "trophies": 196,
    "donated": 1303,
    "received": 1759,
    "league": "Electro League 31",
@@ -144,7 +144,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 43,
+   "trophies": 112,
    "donated": 536,
    "received": 339,
    "league": "Dragon League 28",
@@ -180,8 +180,8 @@
    "name": "heikak",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 69,
-   "donated": 913,
+   "trophies": 150,
+   "donated": 916,
    "received": 652,
    "league": "Titan League 27",
    "heroes": {
@@ -200,7 +200,7 @@
    "th": 18,
    "trophies": 28,
    "donated": 9,
-   "received": 4902,
+   "received": 5076,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -248,29 +248,11 @@
    }
   },
   {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 133,
-   "donated": 1004,
-   "received": 2942,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 48,
-    "prince": 77,
-    "duke": 4
-   }
-  },
-  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Elder",
    "th": 15,
-   "trophies": 103,
+   "trophies": 225,
    "donated": 0,
    "received": 1115,
    "league": "Titan League 25",
@@ -284,12 +266,30 @@
    }
   },
   {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 173,
+   "donated": 1004,
+   "received": 2942,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 48,
+    "prince": 77,
+    "duke": 4
+   }
+  },
+  {
    "tag": "#QURLVQY8L",
    "name": "SAYED 412",
    "role": "Co-Leader",
    "th": 17,
    "trophies": 489,
-   "donated": 880,
+   "donated": 920,
    "received": 961,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -324,7 +324,7 @@
    "name": "SONU YADAV | IW",
    "role": "Member",
    "th": 16,
-   "trophies": 87,
+   "trophies": 116,
    "donated": 175,
    "received": 331,
    "league": "P.E.K.K.A League 23",
@@ -360,7 +360,7 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 16,
-   "trophies": 15,
+   "trophies": 34,
    "donated": 706,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
@@ -395,7 +395,7 @@
    "name": "HENBA ELANGBAM",
    "role": "Member",
    "th": 14,
-   "trophies": 346,
+   "trophies": 386,
    "donated": 125,
    "received": 156,
    "league": "Valkyrie League 14",
@@ -521,7 +521,7 @@
     "king": 27,
     "queen": 18,
     "warden": 9,
-    "prince": 5
+    "prince": 6
    }
   },
   {
