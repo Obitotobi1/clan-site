@@ -326,12 +326,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     </div>
   </div>
   <div style="margin:0 0 12px"><button class="pri" id="bBases" style="font-size:15px;padding:9px 16px">Base layouts · TH9–TH19</button></div>
-  <div class="sub" style="color:var(--mute);margin-bottom:10px">Member report for <b id="mon"></b> · Last updated <b id="upd"></b></div>
+  <details class="card sec" id="upg" open style="margin-top:4px"><summary>Recent upgrades <span id="upgSum"></span></summary><div id="upgBody"></div></details>
   <div class="kick">OVERVIEW</div>
   <div class="stats" id="stats"></div>
   <details class="card sec" id="lu" open><summary><span id="luHead">War status</span> <span id="luSum"></span></summary><div id="luBody"></div></details>
   <div class="card hof" id="hof"></div>
-  <details class="card sec" id="upg" open><summary>Recent upgrades <span id="upgSum"></span></summary><div id="upgBody"></div></details>
   <div class="kick" id="rosterlbl">ROSTER</div>
   <div class="bar">
     <input id="q" placeholder="Search member…">
@@ -391,6 +390,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 </div>
   <div class="kick">COMMUNITY</div>
   <details class="card sec" id="pr" open style="margin-top:14px"><summary>Community proposals <span id="prSum"></span></summary><div id="prBody"></div></details>
+  <div class="sub" style="color:var(--mute);margin:26px 0 0;text-align:center;font-size:13px">Member report for <b id="mon"></b> · Last updated <b id="upd"></b></div>
 <footer id="bigmark"><div class="wm">BOUNTY HUNTERS</div><p>Clan #2PRGQJPYJ · A place you can call home</p></footer>
 </div>
 
@@ -1322,17 +1322,10 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
     }
     const wk=EV.filter(e=>Date.now()-Date.parse(e.t)<7*864e5).length;
     sum.textContent=wk+" in the last 7 days";
-    const people=[...new Set(EV.map(e=>nameOf(e)))].sort((a,b)=>a.localeCompare(b));
-    const list=EV.filter(e=>(F.cat==="all"||(F.cat==="boost"?e.k==="boost":e.k!=="boost"&&grp(e.c)===F.cat))&&(!F.who||nameOf(e)===F.who));
-    let h='<div class="uf">'+CATS.map(c=>'<button class="fc'+(F.cat===c[0]?' on':'')+'" data-uc="'+c[0]+'">'+c[1]+'</button>').join("")
-      +'<select data-uw aria-label="Member"><option value="">All members</option>'+people.map(p=>'<option'+(p===F.who?' selected':'')+'>'+esc(p)+'</option>').join("")+'</select></div>';
-    if(!list.length)h+='<div class="empty" style="padding:14px">Nothing matches this filter.</div>';
-    else{
-      let last="";
-      list.slice(0,SHOW).forEach(e=>{const d=day(e.t);if(d!==last){last=d;h+='<div class="ud">'+dayLabel(e.t)+'</div>'}h+=row(e)});
-      if(list.length>SHOW)h+='<button class="sm umore" data-um>Show '+Math.min(15,list.length-SHOW)+' more</button>';
-    }
-    h+='<div class="hint">Updated from the game every 30 minutes. Times show when the sync noticed the change.</div>';
+    const list=EV.slice(0,5);
+    let h="";
+    list.forEach(e=>{h+=row(e)});
+    h+='<div class="hint">Latest 5 upgrades, updated from the game every 30 minutes.</div>';
     box.innerHTML=h;
   }
   const g=document.getElementById("upg");
