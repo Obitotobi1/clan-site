@@ -296,6 +296,18 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 </style>
 <style id="upgcss">
 #upg{scroll-margin-top:84px}
+#upg.upbar{display:flex;align-items:center;gap:12px;padding:8px 12px;overflow:hidden}
+#upg .upl{flex:none;font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+#upg .upw{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+#upg .upt{display:flex;width:max-content;animation:upgmv 40s linear infinite}
+#upg .upw:hover .upt{animation-play-state:paused}
+#upg .ui{display:inline-flex;align-items:center;gap:7px;padding-right:34px;white-space:nowrap;font-size:14px}
+#upg .ui .ulv{min-width:26px;height:22px;font-size:12px;border-radius:6px}
+#upg .ui .utm{padding:0;font-size:12px}
+#upg .upe{color:var(--mute);font-size:13px;white-space:normal}
+@keyframes upgmv{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#upg .upt{animation:none}#upg .upw{overflow-x:auto}}
+@media(max-width:480px){#upg.upbar{gap:8px;padding:7px 10px}#upg .upl{font-size:10px;max-width:64px;line-height:1.2}}
 #upg .uf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;align-items:center}
 #upg .uf select{padding:5px 8px;font-size:13px;max-width:100%}
 #upg .ud{font:600 11px ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:12px 0 2px}
@@ -326,7 +338,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     </div>
   </div>
   <div style="margin:0 0 12px"><button class="pri" id="bBases" style="font-size:15px;padding:9px 16px">Base layouts · TH9–TH19</button></div>
-  <details class="card sec" id="upg" open style="margin-top:4px"><summary>Recent upgrades <span id="upgSum"></span></summary><div id="upgBody"></div></details>
+  <div class="card upbar" id="upg" style="margin-top:4px"><span class="upl">Recent upgrades<span id="upgSum" hidden></span></span><div class="upw"><div id="upgBody" class="upt"></div></div></div>
   <div class="kick">OVERVIEW</div>
   <div class="stats" id="stats"></div>
   <details class="card sec" id="lu" open><summary><span id="luHead">War status</span> <span id="luSum"></span></summary><div id="luBody"></div></details>
@@ -1318,15 +1330,20 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
     const sum=document.getElementById("upgSum");
     if(!EV||!EV.length){
       sum.textContent="";
-      box.innerHTML='<div class="empty" style="padding:18px">'+(EV?'No upgrades recorded yet. They appear here after the game data sync notices them (it checks every 30 minutes).':'The upgrade feed starts after the next game data sync.')+'</div>';return;
+      box.dataset.k="";box.style.animation="none";box.innerHTML='<div class="upe">'+(EV?'No upgrades yet. They appear after the next game data sync.':'The upgrade feed starts after the next game data sync.')+'</div>';return;
     }
-    const wk=EV.filter(e=>Date.now()-Date.parse(e.t)<7*864e5).length;
-    sum.textContent=wk+" in the last 7 days";
-    const list=EV.slice(0,5);
-    let h="";
-    list.forEach(e=>{h+=row(e)});
-    h+='<div class="hint">Latest 5 upgrades, updated from the game every 30 minutes.</div>';
-    box.innerHTML=h;
+    const items=EV.slice(0,5).map(e=>{
+      const bb=e.v==="bb"?'<span class="ubb">Builder Base</span>':"";
+      const who='<b>'+esc(nameOf(e))+'</b>',it='<b>'+esc(e.i)+'</b>';
+      let chip,txt;
+      if(e.k==="up"){chip='<span class="ulv">'+esc(e.l)+'</span>';txt=who+' upgraded '+it+bb}
+      else if(e.k==="new"){chip='<span class="ulv new">'+ICO.lock+'</span>';txt=who+' unlocked '+it+bb}
+      else{chip='<span class="ulv boost">'+ICO.up+'</span>';txt=who+' boosted '+it}
+      return '<span class="ui" title="'+esc(full(e.t))+'">'+chip+'<span>'+txt+'</span><span class="utm">'+ago(e.t)+'</span></span>';
+    }).join("");
+    const key=EV.slice(0,5).map(e=>e.t+e.i).join("|");
+    if(box.dataset.k===key){const L=EV.slice(0,5);box.querySelectorAll(".ui").forEach((el,i)=>{const t=el.querySelector(".utm");if(t)t.textContent=ago(L[i%5].t)});return}
+    box.dataset.k=key;box.style.animation="";box.innerHTML=items+items;
   }
   const g=document.getElementById("upg");
   g.addEventListener("click",e=>{
