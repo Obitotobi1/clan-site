@@ -324,8 +324,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 #upg .umore{display:block;margin:10px auto 0}
 @media(max-width:480px){#upg .uev{flex-wrap:wrap}#upg .utm{padding-left:46px;padding-top:0;width:100%}#upg .utx{flex-basis:calc(100% - 50px)}}
 </style>
+<style id="embcss">
+#embers{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+#emberGlow{position:fixed;left:0;right:0;bottom:0;height:38vh;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 85% 100% at 50% 100%,rgba(255,110,30,.16),rgba(255,160,40,.06) 45%,transparent 75%)}
+html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow{opacity:.35}
+@media print{#embers,#emberGlow{display:none}}
+</style>
 </head>
 <body>
+<canvas id="embers" aria-hidden="true"></canvas><div id="emberGlow" aria-hidden="true"></div>
 <nav id="fnav"><span class="br">Bounty Hunters</span><div class="lk"><a role="button" tabindex="0" data-go="top">Home</a><a role="button" tabindex="0" data-go="hof">Hall of Fame</a><a role="button" tabindex="0" data-go="grid">Roster</a><a role="button" tabindex="0" data-go="rules">Rules</a><a role="button" tabindex="0" data-go="pr">Proposals</a></div><a role="button" tabindex="0" class="cta" data-go="bases">Base layouts</a></nav>
 <div class="wrap">
 <div class="jump"><button id="jUp" title="Go to top" aria-label="Go to top" style="display:none">↑</button><button id="jDn" title="Go to bottom" aria-label="Go to bottom">↓</button></div>
@@ -1382,6 +1389,50 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
   fetch("data/upgrades.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(D=>{
     EV=D&&Array.isArray(D.events)?D.events:null;LOADED=true;draw();
   }).catch(()=>{LOADED=true;draw()});
+})();
+</script>
+<script id="embjs">
+/* Rising embers: a light decorative layer. Pauses when the tab is hidden, off for "reduce motion", thins out on slow phones. */
+(function(){
+  var cv=document.getElementById("embers");if(!cv)return;
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches){cv.remove();var g=document.getElementById("emberGlow");if(g)g.remove();return}
+  var ctx=cv.getContext("2d");if(!ctx){cv.remove();return}
+  var W=0,H=0,dpr=1,P=[],raf=0,last=0,acc=0,frames=0,thinned=false;
+  function target(){return Math.round((innerWidth<700?22:46)*(thinned?.5:1))}
+  function size(){dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0)}
+  function spark(fresh){
+    return{x:Math.random()*W,y:fresh?Math.random()*H:H+8+Math.random()*50,r:.7+Math.random()*1.9,
+      vy:16+Math.random()*34,amp:5+Math.random()*18,fr:.4+Math.random()*1.1,ph:Math.random()*6.283,
+      hue:18+Math.random()*30,tw:1.5+Math.random()*3,tp:Math.random()*6.283,t:0}
+  }
+  function fill(){var n=target();while(P.length<n)P.push(spark(true));if(P.length>n)P.length=n}
+  function frame(ts){
+    raf=requestAnimationFrame(frame);
+    var dt=Math.min(.05,(ts-(last||ts))/1000);last=ts;
+    frames++;acc+=dt;
+    if(frames===90&&acc/frames>.034&&!thinned){thinned=true;fill()}
+    ctx.clearRect(0,0,W,H);
+    ctx.globalCompositeOperation="lighter";
+    for(var i=0;i<P.length;i++){
+      var p=P[i];p.t+=dt;p.y-=p.vy*dt;
+      var x=p.x+Math.sin(p.ph+p.t*p.fr)*p.amp;
+      if(p.y<-12){P[i]=spark(false);continue}
+      var up=1-p.y/H;                                    /* 0 at the bottom, 1 at the top */
+      var a=Math.min(1,(1-up)*3)*Math.min(1,(1-up)*1.6+.15);
+      a*=.55+.45*Math.sin(p.tp+p.t*p.tw);
+      if(a<=0.01)continue;
+      ctx.globalAlpha=a*.16;ctx.fillStyle="hsl("+p.hue+",100%,55%)";
+      ctx.beginPath();ctx.arc(x,p.y,p.r*4,0,6.283);ctx.fill();            /* soft glow */
+      ctx.globalAlpha=Math.min(1,a*.95);ctx.fillStyle="hsl("+(p.hue+8)+",100%,"+(62+up*20)+"%)";
+      ctx.beginPath();ctx.arc(x,p.y,p.r,0,6.283);ctx.fill();              /* hot core */
+    }
+    ctx.globalAlpha=1;ctx.globalCompositeOperation="source-over";
+  }
+  function start(){if(!raf&&!document.hidden){last=0;raf=requestAnimationFrame(frame)}}
+  function stop(){if(raf){cancelAnimationFrame(raf);raf=0}}
+  size();fill();start();
+  document.addEventListener("visibilitychange",function(){document.hidden?stop():start()});
+  var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){size();fill()},150)});
 })();
 </script>
 </body>
