@@ -300,15 +300,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 #upg{scroll-margin-top:84px}
 #upg.upbar{display:flex;align-items:center;gap:12px;padding:8px 12px;overflow:hidden}
 #upg .upl{flex:none;font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
-#upg .upw{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
-#upg .upt{display:flex;width:max-content;animation:upgmv 40s linear infinite}
-#upg .upw:hover .upt{animation-play-state:paused}
+#upg .upw{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;touch-action:pan-x pan-y;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+#upg .upw::-webkit-scrollbar{display:none}
+#upg .upt{display:flex;width:max-content}
 #upg .ui{display:inline-flex;align-items:center;gap:7px;padding-right:34px;white-space:nowrap;font-size:14px}
 #upg .ui .ulv{min-width:26px;height:22px;font-size:12px;border-radius:6px}
 #upg .ui .utm{padding:0;font-size:12px}
 #upg .upe{color:var(--mute);font-size:13px;white-space:normal}
-@keyframes upgmv{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){#upg .upt{animation:none}#upg .upw{overflow-x:auto}}
 @media(max-width:480px){#upg.upbar{gap:8px;padding:7px 10px}#upg .upl{font-size:10px;max-width:64px;line-height:1.2}}
 #upg .uf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px;align-items:center}
 #upg .uf select{padding:5px 8px;font-size:13px;max-width:100%}
@@ -1332,7 +1330,7 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
     const sum=document.getElementById("upgSum");
     if(!EV||!EV.length){
       sum.textContent="";
-      box.dataset.k="";box.style.animation="none";box.innerHTML='<div class="upe">'+(EV?'No upgrades yet. They appear after the next game data sync.':'The upgrade feed starts after the next game data sync.')+'</div>';return;
+      box.dataset.k="";box.innerHTML='<div class="upe">'+(EV?'No upgrades yet. They appear after the next game data sync.':'The upgrade feed starts after the next game data sync.')+'</div>';return;
     }
     const items=EV.slice(0,5).map(e=>{
       const bb=e.v==="bb"?'<span class="ubb">Builder Base</span>':"";
@@ -1345,7 +1343,7 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
     }).join("");
     const key=EV.slice(0,5).map(e=>e.t+e.i).join("|");
     if(box.dataset.k===key){const L=EV.slice(0,5);box.querySelectorAll(".ui").forEach((el,i)=>{const t=el.querySelector(".utm");if(t)t.textContent=ago(L[i%5].t)});return}
-    box.dataset.k=key;box.style.animation="";box.innerHTML=items+items;
+    box.dataset.k=key;box.innerHTML=items+items;
   }
   const g=document.getElementById("upg");
   g.addEventListener("click",e=>{
@@ -1356,6 +1354,26 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
   g.addEventListener("change",e=>{if("uw" in e.target.dataset){F.who=e.target.value;SHOW=15;draw()}});
   const r1=render;
   render=function(){r1.apply(this,arguments);draw()};
+  (function(){
+    const w=document.querySelector("#upg .upw");if(!w)return;
+    const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+    let pos=0,last=0,hold=0;
+    const stop=()=>{hold=Date.now()+3500};
+    ["pointerdown","touchstart","wheel","mouseenter","focusin"].forEach(ev=>w.addEventListener(ev,stop,{passive:true}));
+    w.addEventListener("mouseleave",stop);
+    function loop(t){
+      const half=w.scrollWidth/2,dt=Math.min(64,t-(last||t));last=t;
+      if(half>w.clientWidth&&w.querySelector(".ui")){
+        if(Math.abs(w.scrollLeft-pos)>2)pos=w.scrollLeft;
+        if(!rm&&Date.now()>hold&&!document.hidden)pos+=dt*0.035;
+        if(pos>=half)pos-=half;
+        if(pos<=0&&hold>Date.now()&&w.scrollLeft<=0)pos=half;
+        if(Math.abs(w.scrollLeft-pos)>0.5)w.scrollLeft=pos;
+      }
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  })();
   setInterval(draw,60000);
   fetch("data/upgrades.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(D=>{
     EV=D&&Array.isArray(D.events)?D.events:null;LOADED=true;draw();
