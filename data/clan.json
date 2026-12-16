@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:31:05.976Z",
+ "updated": "2026-12-16T11:01:29.589Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -344,21 +344,21 @@
    "league": "P.E.K.K.A League 23",
    "heroes": {
     "king": 61,
-    "queen": 89,
+    "queen": 90,
     "warden": 40,
     "champion": 28,
     "prince": 51,
     "duke": 15
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T11:01:29.572Z",
+   "seen": true
   },
   {
    "tag": "#QURRVYL8U",
    "name": "SONU YADAV | IW",
    "role": "Member",
    "th": 16,
-   "trophies": 116,
+   "trophies": 134,
    "donated": 175,
    "received": 331,
    "league": "P.E.K.K.A League 23",
