@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:01:30.333Z",
+ "updated": "2026-12-16T13:31:06.413Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -18,9 +18,9 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 391,
+   "trophies": 423,
    "donated": 10168,
-   "received": 1957,
+   "received": 2076,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -30,7 +30,7 @@
     "prince": 64,
     "duke": 18
    },
-   "active": "2026-12-16T12:01:28.280Z",
+   "active": "2026-12-16T13:31:06.401Z",
    "seen": true
   },
   {
@@ -58,7 +58,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 92,
+   "trophies": 109,
    "donated": 12523,
    "received": 989,
    "league": "Legend League III",
@@ -99,7 +99,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 2249,
+   "donated": 2368,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -110,7 +110,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-16T09:31:07.040Z",
+   "active": "2026-12-16T13:31:06.401Z",
    "seen": true
   },
   {
@@ -230,8 +230,8 @@
     "prince": 41,
     "duke": 4
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T13:31:06.401Z",
+   "seen": true
   },
   {
    "tag": "#2UPJQLUQL",
@@ -390,8 +390,8 @@
     "prince": 67,
     "duke": 1
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-16T13:31:06.401Z",
+   "seen": true
   },
   {
    "tag": "#LUPY8RJGG",
@@ -418,7 +418,7 @@
    "name": "los mega",
    "role": "Elder",
    "th": 14,
-   "trophies": 20,
+   "trophies": 40,
    "donated": 99,
    "received": 2896,
    "league": "Witch League 18",
