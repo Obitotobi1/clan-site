@@ -330,6 +330,31 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow{opacity:.35}
 @media print{#embers,#emberGlow{display:none}}
 </style>
+<style id="evcss">
+#ev{margin:12px 0 4px;padding:14px 16px}
+#ev .evtop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+#ev .evlbl{font:700 12px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+#ev .evi{padding:10px 0;border-top:1px dashed var(--line)}
+#ev .evi:first-of-type{border-top:0;padding-top:2px}
+#ev .evh{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px}
+#ev .evt{font-size:17px}
+#ev .evb{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.08em;padding:3px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+#ev .evb.live{color:#6fcf7f}#ev .evb.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:6px;animation:evp 1.4s ease-in-out infinite}
+#ev .evb.upcoming{color:var(--gold)}#ev .evb.ended{color:var(--mute)}
+@keyframes evp{50%{opacity:.25}}
+#ev .evm{color:var(--mute);font-size:13px;margin-top:3px}
+#ev .evd{margin:6px 0 0;line-height:1.5;font-size:14.5px}
+#ev .evw{margin-top:8px;font-size:14.5px}
+#ev .evw b{color:var(--gold)}
+#ev details.evold{margin-top:6px}#ev details.evold>summary{cursor:pointer;color:var(--mute);font-size:13px;padding:6px 0}
+#ev .evf{display:grid;gap:8px;padding:12px 0;border-top:1px dashed var(--line)}
+#ev .evf label{display:grid;gap:3px;font-size:12px;color:var(--mute)}
+#ev .evf input,#ev .evf select,#ev .evf textarea{font:inherit;font-size:14px;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);width:100%;box-sizing:border-box}
+#ev .evf textarea{min-height:70px;resize:vertical}
+#ev .evg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:520px){#ev .evg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#ev .evb.live::before{animation:none}}
+</style>
 </head>
 <body>
 <canvas id="embers" aria-hidden="true"></canvas><div id="emberGlow" aria-hidden="true"></div>
@@ -347,6 +372,7 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
   </div>
   <div style="margin:0 0 12px"><button class="pri" id="bBases" style="font-size:15px;padding:9px 16px">Base layouts · TH9–TH19</button></div>
   <div class="card upbar" id="upg" style="margin-top:4px"><span class="upl">Recent upgrades<span id="upgSum" hidden></span></span><div class="upw"><div id="upgBody" class="upt"></div></div></div>
+  <div class="card ev" id="ev" style="display:none"><div id="evBody"></div></div>
   <div class="kick">OVERVIEW</div>
   <div class="stats" id="stats"></div>
   <details class="card sec" id="lu" open><summary><span id="luHead">War status</span> <span id="luSum"></span></summary><div id="luBody"></div></details>
@@ -490,7 +516,7 @@ function buildDoc(){
   const d=document;
   const head=[...d.head.children].filter(n=>n.matches('meta[charset],meta[name="viewport"],meta[name="claude:search"],title,style#css')).map(n=>n.outerHTML).join("\n");
   const w=d.querySelector(".wrap").cloneNode(true);
-  w.querySelector("#grid").innerHTML="";w.querySelector("#stats").innerHTML="";w.querySelector("#mon").textContent="";["#upd","#hof","#luBody","#luSum","#lgS","#lgF","#prBody","#prSum","#baseBody","#upgBody","#upgSum"].forEach(s=>{const e=w.querySelector(s);if(e)e.textContent=""});
+  w.querySelector("#grid").innerHTML="";w.querySelector("#stats").innerHTML="";w.querySelector("#mon").textContent="";["#upd","#hof","#luBody","#luSum","#lgS","#lgF","#prBody","#prSum","#baseBody","#upgBody","#upgSum","#evBody"].forEach(s=>{const e=w.querySelector(s);if(e)e.textContent=""});
   const dl=[...d.querySelectorAll("dialog")].map(n=>{const c=n.cloneNode(true);c.removeAttribute("open");return c.outerHTML}).join("\n");
   const data=JSON.stringify(S).replace(/</g,"\\u003c");
   return '<!DOCTYPE html>\n<html lang="en"><head>'+head+'</head><body>'+w.outerHTML+dl+'<script type="application/json" id="data">'+data+'<\/script><script id="app">'+document.getElementById("app").textContent+'<\/script></body></html>';
@@ -1435,5 +1461,68 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
   var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){size();fill()},150)});
 })();
 </script>
+<script id="evjs">
+(function(){
+  const SEED=[{id:"bughunt1",title:"Bug Hunt Challenge",when:"Wed 16 Dec, 4:00 PM IST",start:"2026-12-16T16:00:00+05:30",status:"upcoming",prize:"Google Gift Card",desc:"A very small bug is hidden somewhere on this website. Explore the site, find it, take a clear screenshot and send it in the WhatsApp group. The first person to send it wins. Founding members can't take part.",winner:"",winnerName:""}];
+  const box=document.getElementById("ev"),body=document.getElementById("evBody");
+  if(!box||!body)return;
+  const E=t=>esc(t==null?"":t);
+  function list(){if(!Array.isArray(S.events))S.events=JSON.parse(JSON.stringify(SEED));return S.events}
+  function st(e){return e.status==="upcoming"&&e.start&&Date.now()>=Date.parse(e.start)?"live":(e.status||"upcoming")}
+  function wname(e){if(e.winner){const m=S.members.find(x=>String(x.id)===String(e.winner));if(m)return m.name}return e.winnerName||""}
+  function inn(e){if(st(e)!=="upcoming"||!e.start)return"";const m=Math.round((Date.parse(e.start)-Date.now())/6e4);if(m<=0||isNaN(m))return"";return m<60?" · starts in "+m+" min":m<1440?" · starts in "+Math.round(m/60)+" h":""}
+  const LAB={live:"LIVE",upcoming:"UPCOMING",ended:"ENDED"};
+  function view(e){
+    const s=st(e),w=wname(e);
+    return '<div class="evi"><div class="evh"><span class="evb '+s+'">'+LAB[s]+'</span><b class="evt">'+E(e.title)+'</b></div>'
+     +'<div class="evm">'+(e.when?E(e.when):"")+inn(e)+(e.prize?(e.when?" · ":"")+"Prize: "+E(e.prize):"")+'</div>'
+     +(e.desc?'<p class="evd">'+E(e.desc).replace(/\n/g,"<br>")+'</p>':'')
+     +(s==="ended"?'<div class="evw">'+(w?'🏆 Winner: <b>'+E(w)+'</b>':'Winner not announced yet.')+'</div>':'')+'</div>';
+  }
+  function form(e,i){
+    const mo='<option value="">— nobody yet —</option>'+S.members.map(m=>'<option value="'+m.id+'"'+(String(m.id)===String(e.winner)?' selected':'')+'>'+E(m.name)+'</option>').join("");
+    const f=(k,l,ph)=>'<label>'+l+'<input data-i="'+i+'" data-f="'+k+'" value="'+E(e[k])+'" placeholder="'+(ph||"")+'" maxlength="120"></label>';
+    return '<div class="evf"><div class="evg">'+f("title","Title","Event title")+f("when","When (shown to members)","Wed 16 Dec, 4:00 PM IST")+'</div>'
+     +'<div class="evg"><label>Status<select data-i="'+i+'" data-f="status"><option value="upcoming"'+(e.status==="upcoming"?" selected":"")+'>Upcoming (turns Live at start time)</option><option value="live"'+(e.status==="live"?" selected":"")+'>Live</option><option value="ended"'+(e.status==="ended"?" selected":"")+'>Ended</option></select></label>'+f("prize","Prize","Google Gift Card")+'</div>'
+     +'<label>Description<textarea data-i="'+i+'" data-f="desc" maxlength="600">'+E(e.desc)+'</textarea></label>'
+     +'<div class="evg"><label>Winner (clan member)<select data-i="'+i+'" data-f="winner">'+mo+'</select></label>'+f("winnerName","…or winner name (if not in the roster)","")+'</div>'
+     +'<div><button class="sm" data-evdel="'+i+'">Delete this event</button></div></div>';
+  }
+  function draw(){
+    const ev=list();
+    if(!ev.length&&!edit){box.style.display="none";return}
+    box.style.display="";
+    let h='<div class="evtop"><span class="evlbl">Events</span>'+(edit?'<button class="pri sm" data-evadd="1">+ Add event</button>':'')+'</div>';
+    if(edit){h+=ev.map(form).join("")||'<div class="hint">No events yet.</div>'}
+    else{
+      const o={live:0,upcoming:1,ended:2},ix=ev.map((e,i)=>i).sort((a,b)=>o[st(ev[a])]-o[st(ev[b])]||b-a);
+      const act=ix.filter(i=>st(ev[i])!=="ended"),old=ix.filter(i=>st(ev[i])==="ended");
+      h+=act.map(i=>view(ev[i])).join("");
+      if(old.length)h+='<details class="evold"'+(act.length?'':' open')+'><summary>Past events ('+old.length+')</summary>'+old.map(i=>view(ev[i])).join("")+'</details>';
+    }
+    body.innerHTML=h;
+  }
+  body.addEventListener("input",e=>{const t=e.target,i=t.dataset.i,f=t.dataset.f;if(i==null||!f||t.tagName==="SELECT")return;list()[+i][f]=t.value;save()});
+  body.addEventListener("change",e=>{const t=e.target,i=t.dataset.i,f=t.dataset.f;if(i==null||!f||t.tagName!=="SELECT")return;const ev=list()[+i];ev[f]=t.value;save();draw()});
+  body.addEventListener("click",e=>{
+    const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.evadd){list().push({id:Date.now().toString(36),title:"New event",when:"",start:"",status:"upcoming",prize:"",desc:"",winner:"",winnerName:""});save();draw();return}
+    if(b.dataset.evdel!=null){if(!confirm("Delete this event?"))return;list().splice(+b.dataset.evdel,1);save();draw()}
+  });
+  const r1=render;render=function(){r1.apply(this,arguments);draw()};
+  draw();
+  setInterval(()=>{if(!edit)draw()},60000);
+})();
+</script>
+<!-- BUGHUNT-START -->
+<script id="bughunt">
+/* Bug Hunt event: plants ONE tiny typo in the footer. To remove it: set ON=false, or delete everything from BUGHUNT-START to BUGHUNT-END. */
+(function(){
+  var ON=true;if(!ON)return;
+  var p=document.querySelector("#bigmark p");
+  if(p&&p.textContent.indexOf("call home")>-1)p.textContent=p.textContent.replace("call home","cal home");
+})();
+</script>
+<!-- BUGHUNT-END -->
 </body>
 </html>
