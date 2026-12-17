@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:01:18.774Z",
+ "updated": "2026-12-17T14:31:02.045Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-17T17:08:46Z",
   "stars": 57,
   "ostars": 75,
-  "at": "2026-12-17T14:01:18.757Z",
+  "at": "2026-12-17T14:31:02.030Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -318,7 +318,7 @@
    "th": 19,
    "trophies": 665,
    "donated": 2405,
-   "received": 4712,
+   "received": 4764,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -588,7 +588,7 @@
     "prince": 50,
     "duke": 1
    },
-   "active": "2026-12-17T05:18:58.797Z",
+   "active": "2026-12-17T14:31:02.031Z",
    "seen": true
   },
   {
@@ -596,9 +596,9 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 192,
+   "trophies": 260,
    "donated": 1107,
-   "received": 3118,
+   "received": 3206,
    "league": "Titan League 25",
    "heroes": {
     "king": 95,
@@ -608,7 +608,7 @@
     "prince": 77,
     "duke": 4
    },
-   "active": "2026-12-17T05:01:14.109Z",
+   "active": "2026-12-17T14:31:02.031Z",
    "seen": true
   },
   {
@@ -637,7 +637,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 1,
+   "donated": 53,
    "received": 0,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -648,8 +648,8 @@
     "prince": 69,
     "duke": 16
    },
-   "active": "2026-12-17T13:01:17.141Z",
-   "seen": false
+   "active": "2026-12-17T14:31:02.031Z",
+   "seen": true
   },
   {
    "tag": "#Y22QYC9CL",
@@ -696,7 +696,7 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 16,
-   "trophies": 336,
+   "trophies": 376,
    "donated": 758,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
@@ -716,8 +716,8 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 236,
-   "donated": 1613,
+   "trophies": 316,
+   "donated": 1701,
    "received": 1746,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -728,7 +728,7 @@
     "prince": 67,
     "duke": 1
    },
-   "active": "2026-12-17T05:01:14.109Z",
+   "active": "2026-12-17T14:31:02.031Z",
    "seen": true
   },
   {
