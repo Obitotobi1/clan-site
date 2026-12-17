@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:31:01.180Z",
+ "updated": "2026-12-17T11:01:14.403Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-15T18:08:46Z",
   "start": "2026-12-16T17:08:46Z",
   "end": "2026-12-17T17:08:46Z",
-  "stars": 54,
+  "stars": 57,
   "ostars": 75,
-  "at": "2026-12-17T10:31:01.168Z",
+  "at": "2026-12-17T11:01:14.388Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -79,7 +79,16 @@
     "tag": "#8QGC2QCR",
     "name": "Obito Uchiha",
     "pos": 6,
-    "a": []
+    "a": [
+     [
+      1,
+      76
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RUGCLRV9",
@@ -237,7 +246,16 @@
     "tag": "#LU2C90LR0",
     "name": "Nagato",
     "pos": 21,
-    "a": []
+    "a": [
+     [
+      1,
+      98
+     ],
+     [
+      2,
+      81
+     ]
+    ]
    },
    {
     "tag": "#QCY8YQGP8",
@@ -291,7 +309,7 @@
    "th": 19,
    "trophies": 598,
    "donated": 2237,
-   "received": 4648,
+   "received": 4653,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -381,7 +399,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-17T10:01:14.917Z",
+   "active": "2026-12-17T11:01:14.389Z",
    "seen": true
   },
   {
@@ -661,7 +679,7 @@
     "prince": 49,
     "duke": 1
    },
-   "active": "2026-12-17T10:28:21.954Z",
+   "active": "2026-12-17T11:01:14.389Z",
    "seen": true
   },
   {
@@ -916,7 +934,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 47,
+   "donated": 52,
    "received": 279,
    "league": "Unranked",
    "heroes": {
@@ -927,7 +945,7 @@
     "prince": 49,
     "duke": 3
    },
-   "active": "2026-12-17T08:01:21.330Z",
+   "active": "2026-12-17T11:01:14.389Z",
    "seen": true
   },
   {
@@ -966,7 +984,7 @@
     "champion": 12,
     "prince": 45
    },
-   "active": "2026-12-16T15:31:10.583Z",
+   "active": "2026-12-17T11:01:14.389Z",
    "seen": true
   },
   {
