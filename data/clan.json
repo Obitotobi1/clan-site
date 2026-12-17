@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:31:10.864Z",
+ "updated": "2026-12-17T05:01:14.121Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-15T18:08:46Z",
   "start": "2026-12-16T17:08:46Z",
   "end": "2026-12-17T17:08:46Z",
-  "stars": 22,
+  "stars": 36,
   "ostars": 75,
-  "at": "2026-12-17T04:31:10.854Z",
+  "at": "2026-12-17T05:01:14.108Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -99,7 +99,12 @@
     "tag": "#Q009820CG",
     "name": "ἶω ᵂᵒˡᶠ 亗",
     "pos": 10,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#QURLVQY8L",
@@ -132,7 +137,16 @@
     "tag": "#P2202G89R",
     "name": "Iron fist",
     "pos": 14,
-    "a": []
+    "a": [
+     [
+      2,
+      99
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Y22QYC9CL",
@@ -177,7 +191,16 @@
     "tag": "#P0GGCQL0P",
     "name": "ÏRŌN FÎ$T4555",
     "pos": 20,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LU2C90LR0",
@@ -247,7 +270,7 @@
    "th": 19,
    "trophies": 410,
    "donated": 2197,
-   "received": 4422,
+   "received": 4466,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -265,7 +288,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 277,
+   "trophies": 305,
    "donated": 12616,
    "received": 989,
    "league": "Legend League III",
@@ -326,18 +349,18 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 216,
-   "donated": 1303,
-   "received": 1759,
+   "donated": 1435,
+   "received": 1839,
    "league": "Electro League 31",
    "heroes": {
-    "king": 98,
+    "king": 99,
     "queen": 100,
     "warden": 75,
     "champion": 46,
     "prince": 61,
     "duke": 17
    },
-   "active": "2026-12-17T04:31:10.855Z",
+   "active": "2026-12-17T05:01:14.109Z",
    "seen": true
   },
   {
@@ -487,7 +510,7 @@
    "th": 15,
    "trophies": 411,
    "donated": 0,
-   "received": 1327,
+   "received": 1380,
    "league": "Titan League 25",
    "heroes": {
     "king": 81,
@@ -506,8 +529,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 192,
-   "donated": 1004,
-   "received": 2942,
+   "donated": 1107,
+   "received": 3082,
    "league": "Titan League 25",
    "heroes": {
     "king": 95,
@@ -517,8 +540,8 @@
     "prince": 77,
     "duke": 4
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-17T05:01:14.109Z",
+   "seen": true
   },
   {
    "tag": "#QURLVQY8L",
@@ -581,32 +604,12 @@
    "seen": true
   },
   {
-   "tag": "#P0GGCQL0P",
-   "name": "ÏRŌN FÎ$T4555",
-   "role": "Elder",
-   "th": 16,
-   "trophies": 236,
-   "donated": 1583,
-   "received": 1746,
-   "league": "P.E.K.K.A League 22",
-   "heroes": {
-    "king": 85,
-    "queen": 95,
-    "warden": 64,
-    "champion": 45,
-    "prince": 67,
-    "duke": 1
-   },
-   "active": "2026-12-16T13:31:06.401Z",
-   "seen": true
-  },
-  {
    "tag": "#LUPY8RJGG",
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 16,
-   "trophies": 200,
-   "donated": 706,
+   "trophies": 336,
+   "donated": 758,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -617,7 +620,27 @@
     "prince": 49,
     "duke": 1
    },
-   "active": "2026-12-17T02:31:06.784Z",
+   "active": "2026-12-17T05:01:14.109Z",
+   "seen": true
+  },
+  {
+   "tag": "#P0GGCQL0P",
+   "name": "ÏRŌN FÎ$T4555",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 236,
+   "donated": 1613,
+   "received": 1746,
+   "league": "P.E.K.K.A League 22",
+   "heroes": {
+    "king": 85,
+    "queen": 95,
+    "warden": 64,
+    "champion": 45,
+    "prince": 67,
+    "duke": 1
+   },
+   "active": "2026-12-17T05:01:14.109Z",
    "seen": true
   },
   {
