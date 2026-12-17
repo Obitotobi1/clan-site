@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T12:31:04.390Z",
+ "updated": "2026-12-17T13:01:17.151Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 42
+  "members": 43
  },
  "war": {
   "state": "inWar",
@@ -16,7 +16,7 @@
   "end": "2026-12-17T17:08:46Z",
   "stars": 57,
   "ostars": 75,
-  "at": "2026-12-17T12:31:04.376Z",
+  "at": "2026-12-17T13:01:17.140Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -312,7 +312,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 625,
+   "trophies": 665,
    "donated": 2405,
    "received": 4712,
    "league": "Legend League III",
@@ -324,7 +324,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T12:31:04.376Z",
+   "active": "2026-12-17T13:01:17.141Z",
    "seen": true
   },
   {
@@ -332,7 +332,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 452,
+   "trophies": 471,
    "donated": 10415,
    "received": 2324,
    "league": "Legend League III",
@@ -414,7 +414,7 @@
    "th": 17,
    "trophies": 469,
    "donated": 1483,
-   "received": 2050,
+   "received": 2051,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -628,6 +628,26 @@
    "seen": true
   },
   {
+   "tag": "#9Q0RQ90P9",
+   "name": "KARAN",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 1,
+   "received": 0,
+   "league": "P.E.K.K.A League 24",
+   "heroes": {
+    "king": 81,
+    "queen": 77,
+    "warden": 54,
+    "champion": 46,
+    "prince": 69,
+    "duke": 16
+   },
+   "active": "2026-12-17T13:01:17.141Z",
+   "seen": false
+  },
+  {
    "tag": "#Y22QYC9CL",
    "name": "Lord Tachanka",
    "role": "Elder",
@@ -788,7 +808,7 @@
    "name": "zayan",
    "role": "Member",
    "th": 10,
-   "trophies": 39,
+   "trophies": 153,
    "donated": 0,
    "received": 330,
    "league": "Barbarian League 6",
@@ -797,7 +817,7 @@
     "queen": 27,
     "prince": 11
    },
-   "active": "2026-12-17T12:31:04.376Z",
+   "active": "2026-12-17T13:01:17.141Z",
    "seen": true
   },
   {
