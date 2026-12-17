@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:01:18.019Z",
+ "updated": "2026-12-17T04:31:10.864Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -8,6 +8,213 @@
  },
  "war": {
   "state": "inWar",
+  "size": 25,
+  "per": 2,
+  "opp": "M 7 HAN",
+  "prep": "2026-12-15T18:08:46Z",
+  "start": "2026-12-16T17:08:46Z",
+  "end": "2026-12-17T17:08:46Z",
+  "stars": 22,
+  "ostars": 75,
+  "at": "2026-12-17T04:31:10.854Z",
+  "members": [
+   {
+    "tag": "#2PQR0YR8Q",
+    "name": "Itachi Uchiha",
+    "pos": 1,
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
+   },
+   {
+    "tag": "#2PR8L0LL8",
+    "name": "aakhilis",
+    "pos": 2,
+    "a": []
+   },
+   {
+    "tag": "#2RLP9R8R0",
+    "name": "Naruto Uzumaki",
+    "pos": 3,
+    "a": []
+   },
+   {
+    "tag": "#Q09URL09Q",
+    "name": "Pain Tendo",
+    "pos": 4,
+    "a": []
+   },
+   {
+    "tag": "#G8YRVQ8UR",
+    "name": "Soumya 2008",
+    "pos": 5,
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
+   },
+   {
+    "tag": "#8QGC2QCR",
+    "name": "Obito Uchiha",
+    "pos": 6,
+    "a": []
+   },
+   {
+    "tag": "#2RUGCLRV9",
+    "name": "heikak",
+    "pos": 7,
+    "a": []
+   },
+   {
+    "tag": "#Q92QCVRQR",
+    "name": "wasim",
+    "pos": 8,
+    "a": []
+   },
+   {
+    "tag": "#2UPJQLUQL",
+    "name": "matalu",
+    "pos": 9,
+    "a": [
+     [
+      2,
+      98
+     ],
+     [
+      3,
+      100
+     ]
+    ]
+   },
+   {
+    "tag": "#Q009820CG",
+    "name": "ἶω ᵂᵒˡᶠ 亗",
+    "pos": 10,
+    "a": []
+   },
+   {
+    "tag": "#QURLVQY8L",
+    "name": "SAYED 412",
+    "pos": 11,
+    "a": []
+   },
+   {
+    "tag": "#9P9U2LUQC",
+    "name": "N0TIMEFORLOSERS",
+    "pos": 12,
+    "a": [
+     [
+      1,
+      72
+     ],
+     [
+      2,
+      69
+     ]
+    ]
+   },
+   {
+    "tag": "#Y2VU2R0QQ",
+    "name": "Kakashi Hatake",
+    "pos": 13,
+    "a": []
+   },
+   {
+    "tag": "#P2202G89R",
+    "name": "Iron fist",
+    "pos": 14,
+    "a": []
+   },
+   {
+    "tag": "#Y22QYC9CL",
+    "name": "Lord Tachanka",
+    "pos": 15,
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      1,
+      73
+     ]
+    ]
+   },
+   {
+    "tag": "#GQ2U8UG08",
+    "name": "Dominic Toretto",
+    "pos": 16,
+    "a": []
+   },
+   {
+    "tag": "#QURRVYL8U",
+    "name": "SONU YADAV | IW",
+    "pos": 17,
+    "a": []
+   },
+   {
+    "tag": "#8JGLG88L9",
+    "name": "Ab Hi",
+    "pos": 18,
+    "a": []
+   },
+   {
+    "tag": "#289CQPC2Q",
+    "name": "vin - clawX",
+    "pos": 19,
+    "a": []
+   },
+   {
+    "tag": "#P0GGCQL0P",
+    "name": "ÏRŌN FÎ$T4555",
+    "pos": 20,
+    "a": []
+   },
+   {
+    "tag": "#LU2C90LR0",
+    "name": "Nagato",
+    "pos": 21,
+    "a": []
+   },
+   {
+    "tag": "#QCY8YQGP8",
+    "name": "IRFANz",
+    "pos": 22,
+    "a": []
+   },
+   {
+    "tag": "#LUPY8RJGG",
+    "name": "Minato Namikaze",
+    "pos": 23,
+    "a": [
+     [
+      2,
+      57
+     ]
+    ]
+   },
+   {
+    "tag": "#2C92YCLYL",
+    "name": "HENBA ELANGBAM",
+    "pos": 24,
+    "a": []
+   },
+   {
+    "tag": "#GRR0CG22V",
+    "name": "los mega",
+    "pos": 25,
+    "a": []
+   }
+  ],
   "teamSize": 25,
   "opponent": "M 7 HAN",
   "endTime": "20261217T170846.000Z"
@@ -50,7 +257,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T04:01:18.005Z",
+   "active": "2026-12-17T04:31:10.855Z",
    "seen": true
   },
   {
@@ -130,8 +337,8 @@
     "prince": 61,
     "duke": 17
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-17T04:31:10.855Z",
+   "seen": true
   },
   {
    "tag": "#2RLP9R8R0",
@@ -290,7 +497,7 @@
     "prince": 50,
     "duke": 1
    },
-   "active": "2026-12-17T04:01:18.005Z",
+   "active": "2026-12-17T04:31:10.855Z",
    "seen": true
   },
   {
