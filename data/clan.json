@@ -1,12 +1,178 @@
 {
- "updated": "2026-12-17T17:31:10.140Z",
+ "updated": "2026-12-17T18:01:19.787Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
   "members": 45
  },
- "war": null,
+ "war": {
+  "state": "preparation",
+  "size": 25,
+  "per": 2,
+  "opp": "МАФИЯ",
+  "prep": "2026-12-17T17:31:26Z",
+  "start": "2026-12-18T16:31:26Z",
+  "end": "2026-12-19T16:31:26Z",
+  "stars": 0,
+  "ostars": 0,
+  "at": "2026-12-17T18:01:19.772Z",
+  "members": [
+   {
+    "tag": "#2PQR0YR8Q",
+    "name": "Itachi Uchiha",
+    "pos": 1,
+    "a": []
+   },
+   {
+    "tag": "#2PR8L0LL8",
+    "name": "aakhilis",
+    "pos": 2,
+    "a": []
+   },
+   {
+    "tag": "#2RLP9R8R0",
+    "name": "Naruto Uzumaki",
+    "pos": 3,
+    "a": []
+   },
+   {
+    "tag": "#Q09URL09Q",
+    "name": "Pain Tendo",
+    "pos": 4,
+    "a": []
+   },
+   {
+    "tag": "#G8YRVQ8UR",
+    "name": "Soumya 2008",
+    "pos": 5,
+    "a": []
+   },
+   {
+    "tag": "#8QGC2QCR",
+    "name": "Obito Uchiha",
+    "pos": 6,
+    "a": []
+   },
+   {
+    "tag": "#2RUGCLRV9",
+    "name": "heikak",
+    "pos": 7,
+    "a": []
+   },
+   {
+    "tag": "#Q92QCVRQR",
+    "name": "wasim",
+    "pos": 8,
+    "a": []
+   },
+   {
+    "tag": "#2UPJQLUQL",
+    "name": "matalu",
+    "pos": 9,
+    "a": []
+   },
+   {
+    "tag": "#9Q0RQ90P9",
+    "name": "KARAN",
+    "pos": 10,
+    "a": []
+   },
+   {
+    "tag": "#QURLVQY8L",
+    "name": "SAYED 412",
+    "pos": 11,
+    "a": []
+   },
+   {
+    "tag": "#9P9U2LUQC",
+    "name": "N0TIMEFORLOSERS",
+    "pos": 12,
+    "a": []
+   },
+   {
+    "tag": "#Y2VU2R0QQ",
+    "name": "Kakashi Hatake",
+    "pos": 13,
+    "a": []
+   },
+   {
+    "tag": "#P2202G89R",
+    "name": "Iron fist",
+    "pos": 14,
+    "a": []
+   },
+   {
+    "tag": "#Y22QYC9CL",
+    "name": "Lord Tachanka",
+    "pos": 15,
+    "a": []
+   },
+   {
+    "tag": "#GQ2U8UG08",
+    "name": "Dominic Toretto",
+    "pos": 16,
+    "a": []
+   },
+   {
+    "tag": "#V90RVJL8",
+    "name": "Hinata Hyuga",
+    "pos": 17,
+    "a": []
+   },
+   {
+    "tag": "#8JGLG88L9",
+    "name": "Ab Hi",
+    "pos": 18,
+    "a": []
+   },
+   {
+    "tag": "#289CQPC2Q",
+    "name": "vin - clawX",
+    "pos": 19,
+    "a": []
+   },
+   {
+    "tag": "#LU2C90LR0",
+    "name": "Nagato",
+    "pos": 20,
+    "a": []
+   },
+   {
+    "tag": "#QCY8YQGP8",
+    "name": "IRFANz",
+    "pos": 21,
+    "a": []
+   },
+   {
+    "tag": "#LUPY8RJGG",
+    "name": "Minato Namikaze",
+    "pos": 22,
+    "a": []
+   },
+   {
+    "tag": "#QVVJCVYVC",
+    "name": "Tʜɘ Dʌʀĸ Hʋŋtɘʀ",
+    "pos": 23,
+    "a": []
+   },
+   {
+    "tag": "#2C92YCLYL",
+    "name": "HENBA ELANGBAM",
+    "pos": 24,
+    "a": []
+   },
+   {
+    "tag": "#Q90C8P00V",
+    "name": "Shikamaru Nara",
+    "pos": 25,
+    "a": []
+   }
+  ],
+  "teamSize": 25,
+  "opponent": "МАФИЯ",
+  "endTime": "20261219T163126.000Z"
+ },
  "players": [
   {
    "tag": "#G8YRVQ8UR",
@@ -185,7 +351,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-17T16:53:18.950Z",
+   "active": "2026-12-17T18:01:19.772Z",
    "seen": true
   },
   {
@@ -482,7 +648,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-17T12:31:04.376Z",
+   "active": "2026-12-17T18:01:19.772Z",
    "seen": true
   },
   {
@@ -615,8 +781,8 @@
     "prince": 42,
     "duke": 10
    },
-   "active": "2026-12-17T17:31:10.123Z",
-   "seen": false
+   "active": "2026-12-17T18:01:19.772Z",
+   "seen": true
   },
   {
    "tag": "#G0QR98LPU",
