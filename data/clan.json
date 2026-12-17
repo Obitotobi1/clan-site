@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:01:14.121Z",
+ "updated": "2026-12-17T05:18:58.811Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-15T18:08:46Z",
   "start": "2026-12-16T17:08:46Z",
   "end": "2026-12-17T17:08:46Z",
-  "stars": 36,
+  "stars": 38,
   "ostars": 75,
-  "at": "2026-12-17T05:01:14.108Z",
+  "at": "2026-12-17T05:18:58.797Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -212,7 +212,12 @@
     "tag": "#QCY8YQGP8",
     "name": "IRFANz",
     "pos": 22,
-    "a": []
+    "a": [
+     [
+      2,
+      84
+     ]
+    ]
    },
    {
     "tag": "#LUPY8RJGG",
@@ -270,7 +275,7 @@
    "th": 19,
    "trophies": 410,
    "donated": 2197,
-   "received": 4466,
+   "received": 4496,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -329,7 +334,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 2665,
+   "donated": 2768,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -340,7 +345,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-17T03:01:37.485Z",
+   "active": "2026-12-17T05:18:58.797Z",
    "seen": true
   },
   {
@@ -350,7 +355,7 @@
    "th": 17,
    "trophies": 216,
    "donated": 1435,
-   "received": 1839,
+   "received": 1876,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -386,7 +391,7 @@
   {
    "tag": "#8JGLG88L9",
    "name": "Ab Hi",
-   "role": "Elder",
+   "role": "Member",
    "th": 16,
    "trophies": 127,
    "donated": 589,
@@ -446,7 +451,7 @@
   {
    "tag": "#GQ2U8UG08",
    "name": "Dominic Toretto",
-   "role": "Elder",
+   "role": "Member",
    "th": 18,
    "trophies": 28,
    "donated": 9,
@@ -506,7 +511,7 @@
   {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
-   "role": "Elder",
+   "role": "Member",
    "th": 15,
    "trophies": 411,
    "donated": 0,
@@ -520,7 +525,7 @@
     "prince": 50,
     "duke": 1
    },
-   "active": "2026-12-17T04:31:10.855Z",
+   "active": "2026-12-17T05:18:58.797Z",
    "seen": true
   },
   {
@@ -530,7 +535,7 @@
    "th": 17,
    "trophies": 192,
    "donated": 1107,
-   "received": 3082,
+   "received": 3118,
    "league": "Titan League 25",
    "heroes": {
     "king": 95,
@@ -626,7 +631,7 @@
   {
    "tag": "#P0GGCQL0P",
    "name": "ÏRŌN FÎ$T4555",
-   "role": "Elder",
+   "role": "Member",
    "th": 16,
    "trophies": 236,
    "donated": 1613,
@@ -646,7 +651,7 @@
   {
    "tag": "#GRR0CG22V",
    "name": "los mega",
-   "role": "Elder",
+   "role": "Member",
    "th": 14,
    "trophies": 40,
    "donated": 99,
@@ -703,7 +708,7 @@
   {
    "tag": "#G2R0PU99Y",
    "name": "Boruto Uzumaki",
-   "role": "Elder",
+   "role": "Member",
    "th": 13,
    "trophies": 0,
    "donated": 0,
@@ -832,7 +837,7 @@
   {
    "tag": "#LP89U9P0C",
    "name": "Shisui Uchiha",
-   "role": "Elder",
+   "role": "Member",
    "th": 16,
    "trophies": 0,
    "donated": 40,
@@ -892,7 +897,7 @@
   {
    "tag": "#L9G8RY9GP",
    "name": "Sumitnyol7",
-   "role": "Elder",
+   "role": "Member",
    "th": 17,
    "trophies": 0,
    "donated": 68,
@@ -971,7 +976,7 @@
   {
    "tag": "#Q92QCVRQR",
    "name": "wasim",
-   "role": "Elder",
+   "role": "Member",
    "th": 19,
    "trophies": 0,
    "donated": 2,
@@ -1047,7 +1052,7 @@
   {
    "tag": "#82RVJYCJ0",
    "name": "DANI ALVE",
-   "role": "Elder",
+   "role": "Member",
    "th": 16,
    "trophies": 0,
    "donated": 77,
