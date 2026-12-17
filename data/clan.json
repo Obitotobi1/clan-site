@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T18:31:03.254Z",
+ "updated": "2026-12-17T19:01:14.461Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 45
+  "members": 46
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-17T18:31:03.239Z",
+  "at": "2026-12-17T19:01:14.446Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -491,7 +491,7 @@
     "prince": 56,
     "duke": 11
    },
-   "active": "2026-12-17T16:01:31.291Z",
+   "active": "2026-12-17T19:01:14.446Z",
    "seen": true
   },
   {
@@ -762,6 +762,26 @@
     "prince": 27
    },
    "active": "2026-12-16T06:03:57.761Z",
+   "seen": false
+  },
+  {
+   "tag": "#L2Y2UVPYG",
+   "name": "ASurAn",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Unranked",
+   "heroes": {
+    "king": 88,
+    "queen": 95,
+    "warden": 60,
+    "champion": 38,
+    "prince": 54,
+    "duke": 3
+   },
+   "active": "2026-12-17T19:01:14.446Z",
    "seen": false
   },
   {
