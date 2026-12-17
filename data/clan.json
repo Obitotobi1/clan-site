@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:01:39.712Z",
+ "updated": "2026-12-17T15:31:04.755Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-17T17:08:46Z",
   "stars": 57,
   "ostars": 75,
-  "at": "2026-12-17T15:01:39.700Z",
+  "at": "2026-12-17T15:31:04.740Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -302,6 +302,10 @@
      [
       3,
       100
+     ],
+     [
+      2,
+      84
      ]
     ]
    }
@@ -316,9 +320,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 665,
+   "trophies": 679,
    "donated": 2405,
-   "received": 4771,
+   "received": 4825,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -328,7 +332,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T13:01:17.141Z",
+   "active": "2026-12-17T15:31:04.740Z",
    "seen": true
   },
   {
@@ -397,7 +401,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3066,
+   "donated": 3120,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -408,7 +412,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-17T14:01:18.758Z",
+   "active": "2026-12-17T15:31:04.740Z",
    "seen": true
   },
   {
@@ -688,7 +692,7 @@
     "prince": 58,
     "duke": 11
    },
-   "active": "2026-12-17T15:01:39.701Z",
+   "active": "2026-12-17T15:31:04.740Z",
    "seen": true
   },
   {
@@ -735,8 +739,8 @@
    "tag": "#GRR0CG22V",
    "name": "los mega",
    "role": "Member",
-   "th": 14,
-   "trophies": 137,
+   "th": 15,
+   "trophies": 300,
    "donated": 99,
    "received": 2973,
    "league": "Witch League 18",
@@ -747,7 +751,7 @@
     "champion": 14,
     "prince": 48
    },
-   "active": "2026-12-17T10:28:21.954Z",
+   "active": "2026-12-17T15:31:04.740Z",
    "seen": true
   },
   {
