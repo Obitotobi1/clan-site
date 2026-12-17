@@ -147,9 +147,43 @@ for (const m of clan.memberList || []) {
     league: (p.leagueTier || m.leagueTier || p.league || m.league || {}).name || "", heroes
   });
 }
+// ---- war: live lineup + attacks used, and a small history so we can count missed attacks ----
+function cocTime(t) { const m = /^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)/.exec(t || ""); return m ? `${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}Z` : ""; }
 let war = null;
-try { const w = await coc("/clans/" + enc(CLAN) + "/currentwar"); if (w.state && w.state !== "notInWar") war = { state: w.state, teamSize: w.teamSize, opponent: w.opponent?.name || "", endTime: w.endTime || "" }; } catch {}
+try {
+  const w = await coc("/clans/" + enc(CLAN) + "/currentwar");
+  if (w.state && w.state !== "notInWar") {
+    const mem = (w.clan?.members || []).map(x => ({ tag: x.tag, name: x.name, pos: x.mapPosition, a: (x.attacks || []).map(a => [a.stars, Math.round(a.destructionPercentage)]) })).sort((a, b) => a.pos - b.pos);
+    war = {
+      state: w.state, size: w.teamSize, per: w.attacksPerMember || 2, opp: w.opponent?.name || "",
+      prep: cocTime(w.preparationStartTime), start: cocTime(w.startTime), end: cocTime(w.endTime),
+      stars: w.clan?.stars ?? 0, ostars: w.opponent?.stars ?? 0, at: new Date().toISOString(), members: mem,
+      teamSize: w.teamSize, opponent: w.opponent?.name || "", endTime: w.endTime || ""
+    };
+  }
+} catch {}
 mkdirSync("data", { recursive: true });
+{
+  const wl = readJson("data/warlog.json") || { cur: null, wars: [] };
+  if (!Array.isArray(wl.wars)) wl.wars = [];
+  const snap = () => ({ key: war.end, end: war.end, opp: war.opp, size: war.size, per: war.per, m: Object.fromEntries(war.members.map(x => [x.tag, x.a.length])) });
+  // ok=true only when we saw the war in its "ended" state, so the last attacks are certainly included
+  function finalizeWar(c, ok) {
+    if (!c) return;
+    const i = wl.wars.findIndex(x => x.key === c.key);
+    if (i >= 0) { if (ok && !wl.wars[i].ok) wl.wars[i] = { ...c, ok: true }; return; }
+    wl.wars.unshift({ ...c, ok });
+    wl.wars.length = Math.min(wl.wars.length, 20);
+  }
+  if (war && war.state === "inWar") { if (wl.cur && wl.cur.key !== war.end) finalizeWar(wl.cur, false); wl.cur = snap(); }
+  else if (war && war.state === "warEnded") { if (wl.cur && wl.cur.key !== war.end) finalizeWar(wl.cur, false); finalizeWar(snap(), true); wl.cur = null; }
+  else if (wl.cur) { finalizeWar(wl.cur, false); wl.cur = null; }
+  writeFileSync("data/warlog.json", JSON.stringify(wl));
+  // missed attacks over the last 10 fully-recorded wars (only members who were in the war lineup count)
+  const st = {};
+  for (const w of wl.wars.filter(x => x.ok).slice(0, 10)) for (const [tag, used] of Object.entries(w.m)) { const o = st[tag] || (st[tag] = { n: 0, a: 0, u: 0 }); o.n++; o.a += w.per; o.u += used; }
+  for (const pl of players) { const o = st[pl.tag]; if (o) { pl.wn = o.n; pl.wa = o.a; pl.wm = o.a - o.u; } }
+}
 
 // ---- upgrade feed ----
 const now = new Date().toISOString();
