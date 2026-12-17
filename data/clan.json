@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:01:23.808Z",
+ "updated": "2026-12-17T12:31:04.390Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-17T17:08:46Z",
   "stars": 57,
   "ostars": 75,
-  "at": "2026-12-17T12:01:23.794Z",
+  "at": "2026-12-17T12:31:04.376Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -283,7 +283,12 @@
     "tag": "#2C92YCLYL",
     "name": "HENBA ELANGBAM",
     "pos": 24,
-    "a": []
+    "a": [
+     [
+      1,
+      71
+     ]
+    ]
    },
    {
     "tag": "#GRR0CG22V",
@@ -308,8 +313,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 625,
-   "donated": 2237,
-   "received": 4677,
+   "donated": 2405,
+   "received": 4712,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -319,7 +324,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T11:31:05.762Z",
+   "active": "2026-12-17T12:31:04.376Z",
    "seen": true
   },
   {
@@ -328,8 +333,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 452,
-   "donated": 10380,
-   "received": 2289,
+   "donated": 10415,
+   "received": 2324,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -339,7 +344,7 @@
     "prince": 64,
     "duke": 18
    },
-   "active": "2026-12-17T07:01:18.575Z",
+   "active": "2026-12-17T12:31:04.376Z",
    "seen": true
   },
   {
@@ -407,9 +412,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 335,
+   "trophies": 469,
    "donated": 1483,
-   "received": 1965,
+   "received": 2050,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -419,7 +424,7 @@
     "prince": 61,
     "duke": 17
    },
-   "active": "2026-12-17T12:01:23.794Z",
+   "active": "2026-12-17T12:31:04.376Z",
    "seen": true
   },
   {
@@ -727,8 +732,8 @@
    "role": "Elder",
    "th": 14,
    "trophies": 426,
-   "donated": 125,
-   "received": 234,
+   "donated": 155,
+   "received": 312,
    "league": "Valkyrie League 14",
    "heroes": {
     "king": 76,
@@ -737,7 +742,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-17T09:31:00.707Z",
+   "active": "2026-12-17T12:31:04.376Z",
    "seen": true
   },
   {
@@ -792,7 +797,7 @@
     "queen": 27,
     "prince": 11
    },
-   "active": "2026-12-17T06:31:05.703Z",
+   "active": "2026-12-17T12:31:04.376Z",
    "seen": true
   },
   {
