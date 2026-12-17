@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:01:14.461Z",
+ "updated": "2026-12-17T19:31:06.067Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-17T19:01:14.446Z",
+  "at": "2026-12-17T19:31:06.056Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -219,7 +219,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 356,
+   "trophies": 428,
    "donated": 13205,
    "received": 1041,
    "league": "Legend League III",
@@ -231,7 +231,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-17T16:53:18.950Z",
+   "active": "2026-12-17T19:31:06.057Z",
    "seen": true
   },
   {
@@ -239,7 +239,7 @@
    "name": "Pain Tendo",
    "role": "Elder",
    "th": 19,
-   "trophies": 89,
+   "trophies": 129,
    "donated": 995,
    "received": 3049,
    "league": "Electro League 33",
@@ -251,7 +251,7 @@
     "prince": 51,
     "duke": 18
    },
-   "active": "2026-12-17T16:53:18.950Z",
+   "active": "2026-12-17T19:31:06.057Z",
    "seen": true
   },
   {
@@ -491,7 +491,7 @@
     "prince": 56,
     "duke": 11
    },
-   "active": "2026-12-17T19:01:14.446Z",
+   "active": "2026-12-17T19:31:06.057Z",
    "seen": true
   },
   {
@@ -781,8 +781,8 @@
     "prince": 54,
     "duke": 3
    },
-   "active": "2026-12-17T19:01:14.446Z",
-   "seen": false
+   "active": "2026-12-17T19:31:06.057Z",
+   "seen": true
   },
   {
    "tag": "#P8CGQGYL8",
