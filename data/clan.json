@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:31:02.700Z",
+ "updated": "2026-12-17T09:01:19.967Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-15T18:08:46Z",
   "start": "2026-12-16T17:08:46Z",
   "end": "2026-12-17T17:08:46Z",
-  "stars": 53,
+  "stars": 54,
   "ostars": 75,
-  "at": "2026-12-17T08:31:02.687Z",
+  "at": "2026-12-17T09:01:19.953Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -122,6 +122,10 @@
     "name": "ἶω ᵂᵒˡᶠ 亗",
     "pos": 10,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -286,8 +290,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 570,
-   "donated": 2197,
-   "received": 4570,
+   "donated": 2237,
+   "received": 4594,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -297,7 +301,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T08:31:02.688Z",
+   "active": "2026-12-17T09:01:19.954Z",
    "seen": true
   },
   {
@@ -386,8 +390,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 227,
-   "donated": 1435,
-   "received": 1877,
+   "donated": 1459,
+   "received": 1962,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -397,7 +401,7 @@
     "prince": 61,
     "duke": 17
    },
-   "active": "2026-12-17T05:01:14.109Z",
+   "active": "2026-12-17T09:01:19.954Z",
    "seen": true
   },
   {
@@ -426,7 +430,7 @@
    "role": "Member",
    "th": 16,
    "trophies": 127,
-   "donated": 589,
+   "donated": 634,
    "received": 339,
    "league": "Dragon League 28",
    "heroes": {
@@ -437,7 +441,7 @@
     "prince": 36,
     "duke": 9
    },
-   "active": "2026-12-17T07:01:18.575Z",
+   "active": "2026-12-17T09:01:19.954Z",
    "seen": true
   },
   {
@@ -859,11 +863,11 @@
    "received": 0,
    "league": "Unranked",
    "heroes": {
-    "king": 15,
+    "king": 16,
     "queen": 18,
-    "prince": 7
+    "prince": 8
    },
-   "active": "2026-12-16T07:48:19.410Z",
+   "active": "2026-12-17T09:01:19.954Z",
    "seen": true
   },
   {
