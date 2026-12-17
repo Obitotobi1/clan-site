@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:01:15.805Z",
+ "updated": "2026-12-17T06:31:05.716Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-15T18:08:46Z",
   "start": "2026-12-16T17:08:46Z",
   "end": "2026-12-17T17:08:46Z",
-  "stars": 38,
+  "stars": 48,
   "ostars": 75,
-  "at": "2026-12-17T06:01:15.793Z",
+  "at": "2026-12-17T06:31:05.702Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -37,7 +37,16 @@
     "tag": "#2PR8L0LL8",
     "name": "aakhilis",
     "pos": 2,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RLP9R8R0",
@@ -59,6 +68,10 @@
      [
       3,
       100
+     ],
+     [
+      1,
+      93
      ]
     ]
    },
@@ -179,7 +192,12 @@
     "tag": "#8JGLG88L9",
     "name": "Ab Hi",
     "pos": 18,
-    "a": []
+    "a": [
+     [
+      1,
+      91
+     ]
+    ]
    },
    {
     "tag": "#289CQPC2Q",
@@ -240,7 +258,12 @@
     "tag": "#GRR0CG22V",
     "name": "los mega",
     "pos": 25,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    }
   ],
   "teamSize": 25,
@@ -254,8 +277,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 452,
-   "donated": 10168,
-   "received": 2200,
+   "donated": 10184,
+   "received": 2289,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -265,7 +288,7 @@
     "prince": 64,
     "duke": 18
    },
-   "active": "2026-12-16T15:01:35.933Z",
+   "active": "2026-12-17T06:31:05.703Z",
    "seen": true
   },
   {
@@ -275,7 +298,7 @@
    "th": 19,
    "trophies": 410,
    "donated": 2197,
-   "received": 4496,
+   "received": 4511,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -285,7 +308,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T04:31:10.855Z",
+   "active": "2026-12-17T06:31:05.703Z",
    "seen": true
   },
   {
@@ -334,7 +357,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 2768,
+   "donated": 2857,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -345,7 +368,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-17T05:18:58.797Z",
+   "active": "2026-12-17T06:31:05.703Z",
    "seen": true
   },
   {
@@ -355,7 +378,7 @@
    "th": 17,
    "trophies": 216,
    "donated": 1435,
-   "received": 1876,
+   "received": 1877,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -405,7 +428,7 @@
     "prince": 36,
     "duke": 9
    },
-   "active": "2026-12-17T03:29:27.000Z",
+   "active": "2026-12-17T06:31:05.703Z",
    "seen": true
   },
   {
@@ -664,7 +687,7 @@
     "champion": 14,
     "prince": 48
    },
-   "active": "2026-12-16T09:31:07.040Z",
+   "active": "2026-12-17T06:31:05.703Z",
    "seen": true
   },
   {
@@ -683,7 +706,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-16T16:17:35.397Z",
+   "active": "2026-12-17T06:31:05.703Z",
    "seen": true
   },
   {
@@ -738,8 +761,8 @@
     "queen": 27,
     "prince": 11
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-17T06:31:05.703Z",
+   "seen": true
   },
   {
    "tag": "#G0QLJY220",
