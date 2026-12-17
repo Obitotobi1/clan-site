@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:31:05.741Z",
+ "updated": "2026-12-17T16:53:18.968Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-17T17:08:46Z",
   "stars": 75,
   "ostars": 75,
-  "at": "2026-12-17T16:31:05.724Z",
+  "at": "2026-12-17T16:53:18.949Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -405,9 +405,9 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 316,
-   "donated": 13111,
-   "received": 989,
+   "trophies": 356,
+   "donated": 13205,
+   "received": 1041,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -417,7 +417,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-17T16:31:05.725Z",
+   "active": "2026-12-17T16:53:18.950Z",
    "seen": true
   },
   {
@@ -426,8 +426,8 @@
    "role": "Elder",
    "th": 19,
    "trophies": 89,
-   "donated": 943,
-   "received": 2955,
+   "donated": 995,
+   "received": 3049,
    "league": "Electro League 33",
    "heroes": {
     "king": 60,
@@ -437,7 +437,7 @@
     "prince": 51,
     "duke": 18
    },
-   "active": "2026-12-17T16:31:05.725Z",
+   "active": "2026-12-17T16:53:18.950Z",
    "seen": true
   },
   {
@@ -485,7 +485,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 151,
+   "trophies": 164,
    "donated": 691,
    "received": 1150,
    "league": "Electro League 31",
@@ -537,7 +537,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-17T15:01:39.701Z",
+   "active": "2026-12-17T16:53:18.950Z",
    "seen": true
   },
   {
@@ -739,6 +739,25 @@
    },
    "active": "2026-12-17T16:01:31.291Z",
    "seen": true
+  },
+  {
+   "tag": "#QVVJCVYVC",
+   "name": "Tʜɘ Dʌʀĸ Hʋŋtɘʀ",
+   "role": "Member",
+   "th": 17,
+   "trophies": 64,
+   "donated": 0,
+   "received": 0,
+   "league": "P.E.K.K.A League 23",
+   "heroes": {
+    "king": 46,
+    "queen": 54,
+    "warden": 23,
+    "champion": 18,
+    "prince": 43
+   },
+   "active": "2026-12-17T16:53:18.950Z",
+   "seen": false
   },
   {
    "tag": "#LUPY8RJGG",
@@ -1179,26 +1198,6 @@
     "prince": 36
    },
    "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
-  },
-  {
-   "tag": "#GRVJYRR82",
-   "name": "tamilvel",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 77,
-    "queen": 82,
-    "warden": 50,
-    "champion": 34,
-    "prince": 50,
-    "duke": 11
-   },
-   "active": "2026-12-17T16:31:05.725Z",
    "seen": false
   },
   {
