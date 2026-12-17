@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:31:00.721Z",
+ "updated": "2026-12-17T10:01:14.930Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-17T17:08:46Z",
   "stars": 54,
   "ostars": 75,
-  "at": "2026-12-17T09:31:00.707Z",
+  "at": "2026-12-17T10:01:14.916Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -291,7 +291,7 @@
    "th": 19,
    "trophies": 598,
    "donated": 2237,
-   "received": 4594,
+   "received": 4648,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -370,7 +370,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 2911,
+   "donated": 3045,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -381,7 +381,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-17T08:01:21.330Z",
+   "active": "2026-12-17T10:01:14.917Z",
    "seen": true
   },
   {
@@ -391,7 +391,7 @@
    "th": 17,
    "trophies": 227,
    "donated": 1459,
-   "received": 1963,
+   "received": 1965,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -710,7 +710,7 @@
    "th": 14,
    "trophies": 426,
    "donated": 125,
-   "received": 156,
+   "received": 234,
    "league": "Valkyrie League 14",
    "heroes": {
     "king": 76,
