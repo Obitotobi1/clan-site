@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:01:27.759Z",
+ "updated": "2026-12-18T02:31:06.100Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-18T02:01:27.748Z",
+  "at": "2026-12-18T02:31:06.085Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -260,7 +260,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3150,
+   "donated": 3185,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -271,7 +271,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-17T17:31:10.123Z",
+   "active": "2026-12-18T02:31:06.085Z",
    "seen": true
   },
   {
@@ -281,7 +281,7 @@
    "th": 17,
    "trophies": 563,
    "donated": 1489,
-   "received": 2194,
+   "received": 2229,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
