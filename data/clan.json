@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T18:01:08.355Z",
+ "updated": "2026-12-18T18:31:11.128Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 48
+  "members": 49
  },
  "war": {
   "state": "inWar",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 5,
   "ostars": 21,
-  "at": "2026-12-18T18:01:08.342Z",
+  "at": "2026-12-18T18:31:11.113Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -405,6 +405,26 @@
    "seen": true
   },
   {
+   "tag": "#P082Q990G",
+   "name": "MR RAFI",
+   "role": "Member",
+   "th": 17,
+   "trophies": 183,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 94,
+    "queen": 98,
+    "warden": 75,
+    "champion": 45,
+    "prince": 50,
+    "duke": 11
+   },
+   "active": "2026-12-18T18:31:11.113Z",
+   "seen": false
+  },
+  {
    "tag": "#LRVP28U2Y",
    "name": "mr. warrior",
    "role": "Member",
@@ -461,7 +481,7 @@
     "prince": 80,
     "duke": 17
    },
-   "active": "2026-12-18T06:31:04.341Z",
+   "active": "2026-12-18T18:31:11.113Z",
    "seen": true
   },
   {
@@ -628,7 +648,7 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 409,
+   "trophies": 430,
    "donated": 1701,
    "received": 1746,
    "league": "P.E.K.K.A League 22",
@@ -668,7 +688,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 300,
+   "trophies": 367,
    "donated": 99,
    "received": 2973,
    "league": "Witch League 18",
@@ -679,7 +699,7 @@
     "champion": 14,
     "prince": 48
    },
-   "active": "2026-12-17T15:31:04.740Z",
+   "active": "2026-12-18T18:31:11.113Z",
    "seen": true
   },
   {
