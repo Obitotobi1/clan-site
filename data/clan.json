@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:31:06.151Z",
+ "updated": "2026-12-18T05:01:11.913Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-18T04:31:06.133Z",
+  "at": "2026-12-18T05:01:11.898Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -559,7 +559,7 @@
    "name": "Tʜɘ Dʌʀĸ Hʋŋtɘʀ",
    "role": "Member",
    "th": 17,
-   "trophies": 64,
+   "trophies": 95,
    "donated": 0,
    "received": 30,
    "league": "P.E.K.K.A League 23",
@@ -570,7 +570,27 @@
     "champion": 18,
     "prince": 43
    },
-   "active": "2026-12-18T04:31:06.133Z",
+   "active": "2026-12-18T05:01:11.899Z",
+   "seen": true
+  },
+  {
+   "tag": "#P0GGCQL0P",
+   "name": "ÏRŌN FÎ$T4555",
+   "role": "Member",
+   "th": 16,
+   "trophies": 409,
+   "donated": 1701,
+   "received": 1746,
+   "league": "P.E.K.K.A League 22",
+   "heroes": {
+    "king": 85,
+    "queen": 95,
+    "warden": 64,
+    "champion": 45,
+    "prince": 67,
+    "duke": 1
+   },
+   "active": "2026-12-18T05:01:11.899Z",
    "seen": true
   },
   {
@@ -591,26 +611,6 @@
     "duke": 1
    },
    "active": "2026-12-17T20:01:11.857Z",
-   "seen": true
-  },
-  {
-   "tag": "#P0GGCQL0P",
-   "name": "ÏRŌN FÎ$T4555",
-   "role": "Member",
-   "th": 16,
-   "trophies": 337,
-   "donated": 1701,
-   "received": 1746,
-   "league": "P.E.K.K.A League 22",
-   "heroes": {
-    "king": 85,
-    "queen": 95,
-    "warden": 64,
-    "champion": 45,
-    "prince": 67,
-    "duke": 1
-   },
-   "active": "2026-12-17T14:31:02.031Z",
    "seen": true
   },
   {
@@ -648,7 +648,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-18T04:31:06.133Z",
+   "active": "2026-12-18T05:01:11.899Z",
    "seen": true
   },
   {
