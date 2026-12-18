@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:01:21.541Z",
+ "updated": "2026-12-18T19:31:03.184Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
   "stars": 8,
-  "ostars": 21,
-  "at": "2026-12-18T19:01:21.528Z",
+  "ostars": 23,
+  "at": "2026-12-18T19:31:03.173Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -233,8 +233,8 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 456,
-   "donated": 13615,
+   "trophies": 523,
+   "donated": 13713,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -245,7 +245,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-18T19:01:21.529Z",
+   "active": "2026-12-18T19:31:03.174Z",
    "seen": true
   },
   {
@@ -455,7 +455,7 @@
    "th": 18,
    "trophies": 28,
    "donated": 9,
-   "received": 5314,
+   "received": 5399,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -465,7 +465,7 @@
     "prince": 41,
     "duke": 4
    },
-   "active": "2026-12-18T19:01:21.529Z",
+   "active": "2026-12-18T19:31:03.174Z",
    "seen": true
   },
   {
@@ -574,7 +574,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 53,
+   "donated": 98,
    "received": 0,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -585,7 +585,7 @@
     "prince": 69,
     "duke": 16
    },
-   "active": "2026-12-17T14:31:02.031Z",
+   "active": "2026-12-18T19:31:03.174Z",
    "seen": true
   },
   {
@@ -605,7 +605,7 @@
     "prince": 51,
     "duke": 15
    },
-   "active": "2026-12-18T19:01:21.529Z",
+   "active": "2026-12-18T19:31:03.174Z",
    "seen": true
   },
   {
@@ -845,7 +845,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 0,
-   "received": 174,
+   "received": 232,
    "league": "Unranked",
    "heroes": {
     "king": 88,
@@ -855,7 +855,7 @@
     "prince": 54,
     "duke": 3
    },
-   "active": "2026-12-18T19:01:21.529Z",
+   "active": "2026-12-18T19:31:03.174Z",
    "seen": true
   },
   {
@@ -1106,8 +1106,8 @@
     "prince": 45,
     "duke": 1
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-18T19:31:03.174Z",
+   "seen": true
   },
   {
    "tag": "#GP88J0RGJ",
