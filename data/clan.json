@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:01:19.547Z",
+ "updated": "2026-12-18T16:31:14.948Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-18T16:01:19.534Z",
+  "at": "2026-12-18T16:31:14.935Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -199,9 +199,9 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 631,
+   "trophies": 644,
    "donated": 10658,
-   "received": 2488,
+   "received": 2582,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -220,7 +220,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 456,
-   "donated": 13254,
+   "donated": 13348,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -231,7 +231,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-18T05:31:08.710Z",
+   "active": "2026-12-18T16:31:14.936Z",
    "seen": true
   },
   {
@@ -391,7 +391,7 @@
     "prince": 65,
     "duke": 23
    },
-   "active": "2026-12-18T16:01:19.535Z",
+   "active": "2026-12-18T16:31:14.936Z",
    "seen": true
   },
   {
