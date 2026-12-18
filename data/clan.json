@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T13:01:20.308Z",
+ "updated": "2026-12-18T13:31:10.929Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 47
+  "members": 48
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-18T13:01:20.291Z",
+  "at": "2026-12-18T13:31:10.917Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -181,7 +181,7 @@
    "th": 19,
    "trophies": 740,
    "donated": 2474,
-   "received": 4938,
+   "received": 5057,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -200,7 +200,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 591,
-   "donated": 10539,
+   "donated": 10658,
    "received": 2433,
    "league": "Legend League III",
    "heroes": {
@@ -211,7 +211,7 @@
     "prince": 64,
     "duke": 18
    },
-   "active": "2026-12-18T08:01:20.993Z",
+   "active": "2026-12-18T13:31:10.917Z",
    "seen": true
   },
   {
@@ -219,7 +219,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 446,
+   "trophies": 456,
    "donated": 13254,
    "received": 1041,
    "league": "Legend League III",
@@ -313,6 +313,26 @@
    },
    "active": "2026-12-18T09:31:04.956Z",
    "seen": true
+  },
+  {
+   "tag": "#YVUGJ9CLP",
+   "name": "Super star",
+   "role": "Member",
+   "th": 17,
+   "trophies": 108,
+   "donated": 0,
+   "received": 0,
+   "league": "Dragon League 29",
+   "heroes": {
+    "king": 65,
+    "queen": 62,
+    "warden": 57,
+    "champion": 31,
+    "prince": 54,
+    "duke": 9
+   },
+   "active": "2026-12-18T13:31:10.917Z",
+   "seen": false
   },
   {
    "tag": "#8JGLG88L9",
