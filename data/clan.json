@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T08:01:21.012Z",
+ "updated": "2026-12-18T08:31:10.874Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 46
+  "members": 47
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-18T08:01:20.992Z",
+  "at": "2026-12-18T08:31:10.859Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -179,9 +179,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 687,
-   "donated": 2405,
-   "received": 4830,
+   "trophies": 712,
+   "donated": 2474,
+   "received": 4849,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -191,7 +191,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-17T15:31:04.740Z",
+   "active": "2026-12-18T08:31:10.860Z",
    "seen": true
   },
   {
@@ -201,7 +201,7 @@
    "th": 19,
    "trophies": 576,
    "donated": 10539,
-   "received": 2344,
+   "received": 2413,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -360,7 +360,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 369,
-   "donated": 971,
+   "donated": 990,
    "received": 652,
    "league": "Titan League 27",
    "heroes": {
@@ -371,8 +371,28 @@
     "prince": 65,
     "duke": 22
    },
-   "active": "2026-12-18T07:31:03.941Z",
+   "active": "2026-12-18T08:31:10.860Z",
    "seen": true
+  },
+  {
+   "tag": "#LRVP28U2Y",
+   "name": "mr. warrior",
+   "role": "Member",
+   "th": 17,
+   "trophies": 29,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 75,
+    "queen": 72,
+    "warden": 60,
+    "champion": 46,
+    "prince": 73,
+    "duke": 17
+   },
+   "active": "2026-12-18T08:31:10.860Z",
+   "seen": false
   },
   {
    "tag": "#GQ2U8UG08",
@@ -648,7 +668,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-18T08:01:20.993Z",
+   "active": "2026-12-18T08:31:10.860Z",
    "seen": true
   },
   {
