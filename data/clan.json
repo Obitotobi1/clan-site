@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:01:11.913Z",
+ "updated": "2026-12-18T05:31:08.723Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-18T05:01:11.898Z",
+  "at": "2026-12-18T05:31:08.709Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -220,7 +220,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 446,
-   "donated": 13205,
+   "donated": 13254,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -231,7 +231,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-17T19:31:06.057Z",
+   "active": "2026-12-18T05:31:08.710Z",
    "seen": true
   },
   {
@@ -251,7 +251,7 @@
     "prince": 51,
     "duke": 18
    },
-   "active": "2026-12-17T20:01:11.857Z",
+   "active": "2026-12-18T05:31:08.710Z",
    "seen": true
   },
   {
@@ -771,7 +771,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 0,
-   "received": 9,
+   "received": 58,
    "league": "Unranked",
    "heroes": {
     "king": 88,
