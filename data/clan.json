@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:31:08.878Z",
+ "updated": "2026-12-19T10:01:18.873Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
   "stars": 30,
-  "ostars": 37,
-  "at": "2026-12-19T09:31:08.862Z",
+  "ostars": 43,
+  "at": "2026-12-19T10:01:18.857Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -269,7 +269,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 571,
+   "trophies": 584,
    "donated": 13772,
    "received": 1041,
    "league": "Legend League III",
@@ -1142,7 +1142,7 @@
     "prince": 45,
     "duke": 1
    },
-   "active": "2026-12-19T04:31:02.894Z",
+   "active": "2026-12-19T10:01:18.858Z",
    "seen": true
   },
   {
