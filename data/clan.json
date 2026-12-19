@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:31:07.831Z",
+ "updated": "2026-12-19T17:01:21.803Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -7,7 +7,7 @@
   "members": 40
  },
  "war": {
-  "state": "inWar",
+  "state": "warEnded",
   "size": 25,
   "per": 2,
   "opp": "МАФИЯ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 75,
   "ostars": 70,
-  "at": "2026-12-19T16:31:07.818Z",
+  "at": "2026-12-19T17:01:21.788Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -353,6 +353,9 @@
     "prince": 84,
     "duke": 25
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T15:01:24.686Z",
    "seen": true
   },
@@ -362,7 +365,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 665,
-   "donated": 10892,
+   "donated": 10941,
    "received": 2697,
    "league": "Legend League III",
    "heroes": {
@@ -373,7 +376,10 @@
     "prince": 64,
     "duke": 18
    },
-   "active": "2026-12-19T15:01:24.686Z",
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-19T17:01:21.789Z",
    "seen": true
   },
   {
@@ -393,6 +399,9 @@
     "prince": 96,
     "duke": 30
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T14:31:09.544Z",
    "seen": true
   },
@@ -413,7 +422,10 @@
     "prince": 51,
     "duke": 18
    },
-   "active": "2026-12-19T14:01:24.152Z",
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-19T17:01:21.789Z",
    "seen": true
   },
   {
@@ -433,6 +445,9 @@
     "prince": 55,
     "duke": 7
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-19T16:31:07.818Z",
    "seen": true
   },
@@ -473,6 +488,9 @@
     "prince": 61,
     "duke": 12
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
@@ -513,6 +531,9 @@
     "prince": 36,
     "duke": 10
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T16:31:07.818Z",
    "seen": true
   },
@@ -522,7 +543,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1382,
+   "donated": 1385,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -533,7 +554,10 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-19T14:01:24.152Z",
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-19T17:01:21.789Z",
    "seen": true
   },
   {
@@ -553,6 +577,9 @@
     "prince": 65,
     "duke": 23
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T15:01:24.686Z",
    "seen": true
   },
@@ -562,7 +589,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 183,
-   "donated": 0,
+   "donated": 6,
    "received": 0,
    "league": "Titan League 27",
    "heroes": {
@@ -573,8 +600,8 @@
     "prince": 50,
     "duke": 11
    },
-   "active": "2026-12-18T18:31:11.113Z",
-   "seen": false
+   "active": "2026-12-19T17:01:21.789Z",
+   "seen": true
   },
   {
    "tag": "#LRVP28U2Y",
@@ -613,6 +640,9 @@
     "prince": 41,
     "duke": 4
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T15:01:24.686Z",
    "seen": true
   },
@@ -633,6 +663,9 @@
     "prince": 80,
     "duke": 17
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T13:01:32.502Z",
    "seen": true
   },
@@ -653,6 +686,9 @@
     "prince": 43,
     "duke": 5
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T14:31:09.544Z",
    "seen": true
   },
@@ -673,6 +709,9 @@
     "prince": 77,
     "duke": 4
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T13:01:32.502Z",
    "seen": true
   },
@@ -693,6 +732,9 @@
     "prince": 50,
     "duke": 2
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-19T15:31:09.650Z",
    "seen": true
   },
@@ -713,6 +755,9 @@
     "prince": 56,
     "duke": 11
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-18T22:31:03.598Z",
    "seen": true
   },
@@ -733,6 +778,9 @@
     "prince": 69,
     "duke": 16
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-19T14:31:09.544Z",
    "seen": true
   },
@@ -753,6 +801,9 @@
     "prince": 51,
     "duke": 15
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-18T19:31:03.174Z",
    "seen": true
   },
@@ -792,6 +843,9 @@
     "champion": 18,
     "prince": 43
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-19T08:31:06.301Z",
    "seen": true
   },
@@ -832,6 +886,9 @@
     "prince": 49,
     "duke": 1
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T13:05:55.791Z",
    "seen": true
   },
@@ -870,6 +927,9 @@
     "champion": 30,
     "prince": 51
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
@@ -900,7 +960,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 0,
-   "received": 232,
+   "received": 290,
    "league": "Unranked",
    "heroes": {
     "king": 88,
@@ -910,7 +970,7 @@
     "prince": 54,
     "duke": 3
    },
-   "active": "2026-12-19T16:31:07.818Z",
+   "active": "2026-12-19T17:01:21.789Z",
    "seen": true
   },
   {
@@ -970,6 +1030,9 @@
     "prince": 34,
     "duke": 3
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
    "active": "2026-12-16T06:03:57.761Z",
    "seen": false
   },
@@ -990,7 +1053,10 @@
     "prince": 49,
     "duke": 3
    },
-   "active": "2026-12-19T12:31:05.481Z",
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-19T17:01:21.789Z",
    "seen": true
   },
   {
@@ -1029,6 +1095,9 @@
     "champion": 12,
     "prince": 45
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T12:31:05.481Z",
    "seen": true
   },
@@ -1049,7 +1118,10 @@
     "prince": 49,
     "duke": 3
    },
-   "active": "2026-12-19T14:31:09.544Z",
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-19T17:01:21.789Z",
    "seen": true
   },
   {
@@ -1089,6 +1161,9 @@
     "prince": 63,
     "duke": 4
    },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
    "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
