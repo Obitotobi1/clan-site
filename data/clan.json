@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T11:31:18.372Z",
+ "updated": "2026-12-19T12:01:16.120Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 42
+  "members": 41
  },
  "war": {
   "state": "inWar",
@@ -14,9 +14,9 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 33,
-  "ostars": 47,
-  "at": "2026-12-19T11:31:18.361Z",
+  "stars": 35,
+  "ostars": 50,
+  "at": "2026-12-19T12:01:16.111Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -164,6 +164,10 @@
      [
       3,
       100
+     ],
+     [
+      2,
+      88
      ]
     ]
    },
@@ -315,7 +319,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3420,
+   "donated": 3533,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -326,7 +330,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-19T11:31:18.362Z",
+   "active": "2026-12-19T12:01:16.112Z",
    "seen": true
   },
   {
@@ -394,9 +398,9 @@
    "name": "Ab Hi",
    "role": "Member",
    "th": 16,
-   "trophies": 152,
+   "trophies": 181,
    "donated": 634,
-   "received": 452,
+   "received": 565,
    "league": "Dragon League 28",
    "heroes": {
     "king": 70,
@@ -406,7 +410,7 @@
     "prince": 36,
     "duke": 10
    },
-   "active": "2026-12-19T11:31:18.362Z",
+   "active": "2026-12-19T12:01:16.112Z",
    "seen": true
   },
   {
@@ -765,25 +769,6 @@
    },
    "active": "2026-12-19T08:31:06.301Z",
    "seen": true
-  },
-  {
-   "tag": "#G0G0U099L",
-   "name": "ïñdíãñ 2.0 | IW",
-   "role": "Member",
-   "th": 14,
-   "trophies": 0,
-   "donated": 0,
-   "received": 309,
-   "league": "Valkyrie League 14",
-   "heroes": {
-    "king": 72,
-    "queen": 77,
-    "warden": 51,
-    "champion": 27,
-    "prince": 36
-   },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
   },
   {
    "tag": "#GCCU92Q20",
