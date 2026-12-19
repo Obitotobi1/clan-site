@@ -590,6 +590,7 @@ function contact(x){
 }
 function render(){
   pub=(!canEdit&&!!S.hide)||preview;
+  {let mx=0;S.members.forEach(m=>{mx=Math.max(mx,+m.rank||0)});S.members.forEach(m=>{if(!(+m.rank>0))m.rank=++mx})}
   if(!canEdit)edit=false;
   if(pub)FIL.delete("na");
   $("bEdit").classList.toggle("hidden",!canEdit);$("bPub").classList.toggle("hidden",!canEdit);$("pubbar").classList.toggle("hidden",!(canEdit&&dirty));
