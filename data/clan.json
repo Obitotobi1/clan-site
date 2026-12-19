@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:31:10.135Z",
+ "updated": "2026-12-19T08:01:12.023Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 19,
+  "stars": 24,
   "ostars": 35,
-  "at": "2026-12-19T07:31:10.121Z",
+  "at": "2026-12-19T08:01:12.013Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -127,7 +127,16 @@
     "tag": "#P2202G89R",
     "name": "Iron fist",
     "pos": 14,
-    "a": []
+    "a": [
+     [
+      2,
+      79
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Y22QYC9CL",
@@ -551,9 +560,9 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 409,
+   "trophies": 449,
    "donated": 1107,
-   "received": 3294,
+   "received": 3324,
    "league": "Titan League 25",
    "heroes": {
     "king": 95,
@@ -563,7 +572,7 @@
     "prince": 77,
     "duke": 4
    },
-   "active": "2026-12-19T07:31:10.122Z",
+   "active": "2026-12-19T08:01:12.013Z",
    "seen": true
   },
   {
@@ -730,7 +739,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 455,
-   "donated": 185,
+   "donated": 215,
    "received": 312,
    "league": "Valkyrie League 14",
    "heroes": {
@@ -740,7 +749,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-19T06:01:19.135Z",
+   "active": "2026-12-19T08:01:12.013Z",
    "seen": true
   },
   {
