@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:01:17.377Z",
+ "updated": "2026-12-19T16:31:07.831Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
   "stars": 75,
-  "ostars": 62,
-  "at": "2026-12-19T16:01:17.338Z",
+  "ostars": 70,
+  "at": "2026-12-19T16:31:07.818Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -363,7 +363,7 @@
    "th": 19,
    "trophies": 665,
    "donated": 10892,
-   "received": 2677,
+   "received": 2697,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -422,7 +422,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3537,
+   "donated": 3557,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -433,7 +433,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-19T15:31:09.650Z",
+   "active": "2026-12-19T16:31:07.818Z",
    "seen": true
   },
   {
@@ -501,7 +501,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 181,
+   "trophies": 203,
    "donated": 634,
    "received": 565,
    "league": "Dragon League 28",
@@ -513,7 +513,7 @@
     "prince": 36,
     "duke": 10
    },
-   "active": "2026-12-19T12:01:16.112Z",
+   "active": "2026-12-19T16:31:07.818Z",
    "seen": true
   },
   {
@@ -910,7 +910,7 @@
     "prince": 54,
     "duke": 3
    },
-   "active": "2026-12-18T22:31:03.598Z",
+   "active": "2026-12-19T16:31:07.818Z",
    "seen": true
   },
   {
