@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:31:08.043Z",
+ "updated": "2026-12-19T04:01:20.890Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 11,
+  "stars": 19,
   "ostars": 35,
-  "at": "2026-12-19T03:31:08.027Z",
+  "at": "2026-12-19T04:01:20.875Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -79,7 +79,16 @@
     "tag": "#2UPJQLUQL",
     "name": "matalu",
     "pos": 9,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#9Q0RQ90P9",
@@ -166,7 +175,12 @@
     "tag": "#LUPY8RJGG",
     "name": "Minato Namikaze",
     "pos": 22,
-    "a": []
+    "a": [
+     [
+      2,
+      63
+     ]
+    ]
    },
    {
     "tag": "#QVVJCVYVC",
@@ -197,7 +211,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 740,
+   "trophies": 750,
    "donated": 2501,
    "received": 5235,
    "league": "Legend League III",
@@ -489,7 +503,7 @@
     "prince": 80,
     "duke": 17
    },
-   "active": "2026-12-19T03:31:08.028Z",
+   "active": "2026-12-19T04:01:20.875Z",
    "seen": true
   },
   {
@@ -688,7 +702,7 @@
     "prince": 49,
     "duke": 1
    },
-   "active": "2026-12-18T16:01:19.535Z",
+   "active": "2026-12-19T04:01:20.875Z",
    "seen": true
   },
   {
