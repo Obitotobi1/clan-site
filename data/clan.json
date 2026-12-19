@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:01:19.027Z",
+ "updated": "2026-12-19T18:31:10.328Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 75,
   "ostars": 70,
-  "at": "2026-12-19T18:01:19.012Z",
+  "at": "2026-12-19T18:31:10.313Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -697,7 +697,7 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 537,
+   "trophies": 553,
    "donated": 1107,
    "received": 3412,
    "league": "Titan League 25",
@@ -822,9 +822,9 @@
     "warden": 67,
     "champion": 41,
     "prince": 58,
-    "duke": 11
+    "duke": 12
    },
-   "active": "2026-12-19T02:01:21.153Z",
+   "active": "2026-12-19T18:31:10.315Z",
    "seen": true
   },
   {
