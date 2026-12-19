@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T11:01:19.182Z",
+ "updated": "2026-12-19T11:31:18.372Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 49
+  "members": 42
  },
  "war": {
   "state": "inWar",
@@ -14,9 +14,9 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 30,
+  "stars": 33,
   "ostars": 47,
-  "at": "2026-12-19T11:01:19.172Z",
+  "at": "2026-12-19T11:31:18.361Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -160,7 +160,12 @@
     "tag": "#8JGLG88L9",
     "name": "Ab Hi",
     "pos": 18,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#289CQPC2Q",
@@ -310,7 +315,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3275,
+   "donated": 3420,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -321,7 +326,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-19T06:53:46.290Z",
+   "active": "2026-12-19T11:31:18.362Z",
    "seen": true
   },
   {
@@ -331,7 +336,7 @@
    "th": 17,
    "trophies": 603,
    "donated": 1494,
-   "received": 2284,
+   "received": 2316,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -391,7 +396,7 @@
    "th": 16,
    "trophies": 152,
    "donated": 634,
-   "received": 339,
+   "received": 452,
    "league": "Dragon League 28",
    "heroes": {
     "king": 70,
@@ -401,7 +406,7 @@
     "prince": 36,
     "duke": 10
    },
-   "active": "2026-12-19T03:01:20.728Z",
+   "active": "2026-12-19T11:31:18.362Z",
    "seen": true
   },
   {
@@ -781,25 +786,6 @@
    "seen": false
   },
   {
-   "tag": "#G2R0PU99Y",
-   "name": "Boruto Uzumaki",
-   "role": "Member",
-   "th": 13,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Wizard League 11",
-   "heroes": {
-    "king": 55,
-    "queen": 51,
-    "warden": 20,
-    "champion": 6,
-    "prince": 32
-   },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
-  },
-  {
    "tag": "#GCCU92Q20",
    "name": "zayan",
    "role": "Member",
@@ -817,25 +803,6 @@
    "seen": true
   },
   {
-   "tag": "#G0QLJY220",
-   "name": "WØLF | IW",
-   "role": "Member",
-   "th": 13,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 52,
-    "queen": 64,
-    "warden": 33,
-    "champion": 17,
-    "prince": 26
-   },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
-  },
-  {
    "tag": "#G0QV9VRRQ",
    "name": "ἶω ᵂᵒˡᶠ 亗 2.ø",
    "role": "Member",
@@ -851,25 +818,6 @@
     "champion": 30,
     "prince": 44,
     "duke": 3
-   },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
-  },
-  {
-   "tag": "#QVY92Q9YR",
-   "name": "IW | PRADEEP",
-   "role": "Member",
-   "th": 13,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 57,
-    "queen": 64,
-    "warden": 40,
-    "champion": 15,
-    "prince": 27
    },
    "active": "2026-12-16T06:03:57.761Z",
    "seen": false
@@ -912,41 +860,6 @@
     "duke": 10
    },
    "active": "2026-12-17T18:01:19.772Z",
-   "seen": true
-  },
-  {
-   "tag": "#G0QR98LPU",
-   "name": "Amado",
-   "role": "Member",
-   "th": 11,
-   "trophies": 0,
-   "donated": 0,
-   "received": 102,
-   "league": "Unranked",
-   "heroes": {
-    "king": 27,
-    "queen": 19,
-    "warden": 9,
-    "prince": 6
-   },
-   "active": "2026-12-16T10:31:05.966Z",
-   "seen": true
-  },
-  {
-   "tag": "#Q2PRQ8UUL",
-   "name": "Tolendro",
-   "role": "Member",
-   "th": 9,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 16,
-    "queen": 18,
-    "prince": 8
-   },
-   "active": "2026-12-18T14:31:07.575Z",
    "seen": true
   },
   {
@@ -1109,23 +1022,6 @@
    "seen": true
   },
   {
-   "tag": "#GCVVRVLJU",
-   "name": "THÉ DØG 2.0 |IW",
-   "role": "Member",
-   "th": 10,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 36,
-    "queen": 40,
-    "prince": 10
-   },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
-  },
-  {
    "tag": "#2LVYGLPVL",
    "name": "Madara Uchiha",
    "role": "Elder",
@@ -1160,26 +1056,6 @@
     "warden": 44,
     "champion": 25,
     "prince": 36
-   },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
-  },
-  {
-   "tag": "#82RVJYCJ0",
-   "name": "DANI ALVE",
-   "role": "Member",
-   "th": 16,
-   "trophies": 0,
-   "donated": 77,
-   "received": 555,
-   "league": "Unranked",
-   "heroes": {
-    "king": 65,
-    "queen": 68,
-    "warden": 38,
-    "champion": 6,
-    "prince": 41,
-    "duke": 1
    },
    "active": "2026-12-16T06:03:57.761Z",
    "seen": false
