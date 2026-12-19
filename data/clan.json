@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:01:16.120Z",
+ "updated": "2026-12-19T12:31:05.494Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 35,
-  "ostars": 50,
-  "at": "2026-12-19T12:01:16.111Z",
+  "stars": 40,
+  "ostars": 53,
+  "at": "2026-12-19T12:31:05.480Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -181,7 +181,16 @@
     "tag": "#LU2C90LR0",
     "name": "Nagato",
     "pos": 20,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#QCY8YQGP8",
@@ -225,7 +234,16 @@
     "tag": "#Q90C8P00V",
     "name": "Shikamaru Nara",
     "pos": 25,
-    "a": []
+    "a": [
+     [
+      1,
+      97
+     ],
+     [
+      2,
+      74
+     ]
+    ]
    }
   ],
   "teamSize": 25,
@@ -330,7 +348,7 @@
     "prince": 55,
     "duke": 7
    },
-   "active": "2026-12-19T12:01:16.112Z",
+   "active": "2026-12-19T12:31:05.481Z",
    "seen": true
   },
   {
@@ -558,7 +576,7 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 467,
+   "trophies": 497,
    "donated": 1107,
    "received": 3324,
    "league": "Titan League 25",
@@ -729,7 +747,7 @@
     "prince": 49,
     "duke": 1
    },
-   "active": "2026-12-19T04:31:02.894Z",
+   "active": "2026-12-19T12:31:05.481Z",
    "seen": true
   },
   {
@@ -904,7 +922,7 @@
     "prince": 49,
     "duke": 3
    },
-   "active": "2026-12-18T13:01:20.291Z",
+   "active": "2026-12-19T12:31:05.481Z",
    "seen": true
   },
   {
@@ -943,7 +961,7 @@
     "champion": 12,
     "prince": 45
    },
-   "active": "2026-12-18T10:01:12.949Z",
+   "active": "2026-12-19T12:31:05.481Z",
    "seen": true
   },
   {
