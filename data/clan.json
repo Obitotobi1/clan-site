@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:31:11.396Z",
+ "updated": "2026-12-19T14:01:24.164Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 44,
+  "stars": 66,
   "ostars": 58,
-  "at": "2026-12-19T13:31:11.382Z",
+  "at": "2026-12-19T14:01:24.151Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -43,13 +43,31 @@
     "tag": "#2RLP9R8R0",
     "name": "Naruto Uzumaki",
     "pos": 3,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q09URL09Q",
     "name": "Pain Tendo",
     "pos": 4,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#G8YRVQ8UR",
@@ -82,7 +100,16 @@
     "tag": "#Q92QCVRQR",
     "name": "wasim",
     "pos": 8,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2UPJQLUQL",
@@ -130,7 +157,16 @@
     "tag": "#Y2VU2R0QQ",
     "name": "Kakashi Hatake",
     "pos": 13,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P2202G89R",
@@ -184,7 +220,16 @@
     "tag": "#289CQPC2Q",
     "name": "vin - clawX",
     "pos": 19,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LU2C90LR0",
@@ -310,7 +355,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 584,
-   "donated": 13773,
+   "donated": 13867,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -321,7 +366,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-19T13:31:11.382Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
@@ -341,7 +386,7 @@
     "prince": 51,
     "duke": 18
    },
-   "active": "2026-12-19T13:31:11.382Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
@@ -391,7 +436,7 @@
    "th": 19,
    "trophies": 202,
    "donated": 745,
-   "received": 1150,
+   "received": 1244,
    "league": "Electro League 31",
    "heroes": {
     "king": 90,
@@ -401,7 +446,7 @@
     "prince": 61,
     "duke": 12
    },
-   "active": "2026-12-18T09:31:04.956Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
@@ -461,7 +506,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-19T13:31:11.382Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
@@ -730,7 +775,7 @@
    "th": 16,
    "trophies": 500,
    "donated": 1873,
-   "received": 1746,
+   "received": 1778,
    "league": "P.E.K.K.A League 22",
    "heroes": {
     "king": 85,
@@ -740,7 +785,7 @@
     "prince": 68,
     "duke": 1
    },
-   "active": "2026-12-19T13:01:32.502Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
@@ -788,7 +833,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 455,
-   "donated": 222,
+   "donated": 254,
    "received": 465,
    "league": "Valkyrie League 14",
    "heroes": {
@@ -798,7 +843,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-19T13:31:11.382Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
@@ -977,8 +1022,8 @@
     "prince": 49,
     "duke": 3
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-19T14:01:24.152Z",
+   "seen": true
   },
   {
    "tag": "#LGR0LRLRY",
@@ -1017,7 +1062,7 @@
     "prince": 63,
     "duke": 4
    },
-   "active": "2026-12-17T16:31:05.725Z",
+   "active": "2026-12-19T14:01:24.152Z",
    "seen": true
   },
   {
