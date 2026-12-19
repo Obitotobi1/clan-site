@@ -51,6 +51,9 @@ button.sm{padding:4px 8px;font-size:12px}
 .note{margin-top:8px;font-size:13px;color:var(--mute);border-left:3px solid var(--on);padding-left:8px}
 .acts{display:flex;gap:6px;margin-top:10px}
 .empty{padding:30px;text-align:center;color:var(--mute)}
+#fmr summary{cursor:pointer;font-weight:700}#fmr .fnote{font-size:13px;color:var(--mute);margin:8px 0 10px}
+#fmr .frow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin-bottom:6px;opacity:.88}
+#fmr .frow b{flex:1 1 140px;overflow-wrap:anywhere}#fmr .frow small{color:var(--mute)}
 dialog{border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);width:min(460px,94vw);padding:16px}
 dialog::backdrop{background:#0008}
 .f{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -450,6 +453,7 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
   </div>
   <div id="pubbar" class="hidden" style="background:var(--on);color:#fff;padding:8px 12px;border-radius:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px"><span id="pubmsg">Changes are not saved yet.</span><button id="bGo" style="background:#fff;color:#1d1b16;font-weight:700">Copy data</button></div>
   <div class="grid" id="grid"></div>
+  <details class="card sec" id="fmr" style="margin-top:14px" hidden><summary><span>Former members</span> <span id="fmrSum"></span></summary><div id="fmrBody"></div></details>
   <div class="kick">CLAN RULES</div>
   <div class="card rules" id="rules" style="margin-top:14px"><b style="color:var(--gold)">Clan rules</b>
 <p><b>War attacks:</b> Tell the WhatsApp group or clan chat in advance if you will be offline or can’t attack.</p>
@@ -588,6 +592,15 @@ function contact(x){
   if(!REV.has(x.id))return '<div class="row"><label>Contact</label><span><span class="ct">'+maskC(n)+'</span> <button class="sm" data-c="'+x.id+'">Show contact</button></span></div>';
   return '<div class="row"><label>Contact</label><span><a style="color:var(--gold)" href="tel:+'+n+'">+'+n+'</a> · <a style="color:var(--gold)" target="_blank" rel="noopener" href="https://wa.me/'+n+'">WhatsApp</a> <button class="sm" data-c="'+x.id+'">Hide</button></span></div>';
 }
+const FD={23:/indian 2\.0/i,24:/boruto/i,28:/tolendro/i,29:/amado/i,32:/the dog 2\.0/i,37:/pradeep/i,40:/dani/i,41:/w.{0,2}lf i iw/i};
+function isFormer(x){return x.former===true||(x.former===undefined&&FD[x.id]&&FD[x.id].test(String(x.name)))}
+function renderFormer(){
+  const F=S.members.filter(isFormer),box=$("fmr");if(!box)return;
+  box.hidden=!F.length;if(!F.length)return;
+  $("fmrSum").textContent="("+F.length+")";
+  $("fmrBody").innerHTML='<div class="fnote">Removed for inactivity. They are welcome back anytime and are not counted in the clan numbers.</div>'
+   +F.slice().sort((a,b)=>String(a.name).localeCompare(String(b.name))).map(x=>'<div class="frow"><b>'+esc(x.name)+'</b><span class="role '+x.role+'">'+x.role+'</span>'+(x.th?'<small>TH'+x.th+'</small>':'')+'<small>Last seen: '+esc(x.last||"–")+'</small>'+(edit?'<button class="sm" data-fmb="'+x.id+'">Bring back</button>':'')+'</div>').join("");
+}
 function render(){
   pub=(!canEdit&&!!S.hide)||preview;
   {let mx=0;S.members.forEach(m=>{mx=Math.max(mx,+m.rank||0)});S.members.forEach(m=>{if(!(+m.rank>0))m.rank=++mx})}
@@ -595,7 +608,7 @@ function render(){
   if(pub)FIL.delete("na");
   $("bEdit").classList.toggle("hidden",!canEdit);$("bPub").classList.toggle("hidden",!canEdit);$("pubbar").classList.toggle("hidden",!(canEdit&&dirty));
   $("mon").textContent=S.month;$("upd").textContent=fmtUpd();
-  const m=S.members,c=r=>m.filter(x=>x.role===r).length;
+  const m=S.members.filter(x=>!isFormer(x)),c=r=>m.filter(x=>x.role===r).length;
   const avg=m.length?Math.round(m.reduce((a,x)=>a+x.trust,0)/m.length)+"%":"–";
   const ina=m.filter(x=>/week|month/.test(x.last)).length;
   $("stats").innerHTML=[[m.length+"/50","Members"],[c("Co-Leader"),"Co-Leaders"],[c("Elder"),"Elders"],[pub?"–":avg,"Avg trust"],[ina,"Away 1 week+"]].map(s=>'<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+'</span></div>').join("");
@@ -609,7 +622,7 @@ function render(){
   const d5=new Set([...m].filter(x=>x.donated>0).sort((a,b)=>b.donated-a.donated).slice(0,5).map(x=>x.id));
   const cw=new Set();
   $("grid").innerHTML=L.length?L.map(x=>cardHtml(x,d5,cw)).join(""):'<div class="empty">No members found.</div>';
-  renderHof();renderLineup();
+  renderFormer();renderHof();renderLineup();
   $("lgS").innerHTML=svg("shield","",13);$("lgF").innerHTML=svg("flame","",13);
   document.querySelectorAll(".lg-trust").forEach(e=>e.classList.toggle("hidden",pub));
   document.querySelectorAll(".edit").forEach(e=>e.classList.toggle("hidden",!edit));
@@ -636,6 +649,7 @@ $("grid").onclick=e=>{
     const v=prompt(hn+" level (0 = not unlocked)",(mm.heroes&&mm.heroes[hk])||0);
     if(v!==null){const n=Math.max(0,Math.min(200,Math.round(+v||0)));mm.heroes=mm.heroes||{};mm.heroes[hk]=n;save();render()}return}
   if(t.dataset.c){const i=+t.dataset.c;REV.has(i)?REV.delete(i):REV.add(i);render()}
+  if(t.dataset.fm||t.dataset.fmb){const mm=S.members.find(x=>x.id==(t.dataset.fm||t.dataset.fmb));if(mm){mm.former=!!t.dataset.fm;save();render()}return}
   if(t.dataset.e)openForm(S.members.find(x=>x.id==t.dataset.e));
   if(t.dataset.d){
     if(t.dataset.arm){S.members=S.members.filter(x=>x.id!=t.dataset.d);save();render()}
@@ -759,7 +773,7 @@ function cardHtml(x,d5,cw){
    +(x.tag?'<div class="row"><label>Player tag</label><span><span class="ct">'+esc(x.tag)+'</span> <button class="sm" data-cp="'+esc(x.tag)+'">Copy</button></span></div>':'')
    +contact(x)
    +'<!--socb--></div><button class="sm mt" data-more="'+x.id+'" aria-expanded="'+(edit||OPEN.has(String(x.id)))+'"></button>'
-   +(edit?'<div class="acts"><button class="sm" data-e="'+x.id+'">Edit</button><button class="sm" data-d="'+x.id+'">Delete</button></div>':'')
+   +(edit?'<div class="acts"><button class="sm" data-e="'+x.id+'">Edit</button><button class="sm" data-fm="'+x.id+'">Move to former</button><button class="sm" data-d="'+x.id+'">Delete</button></div>':'')
    +'</div>';
 }
 /* ---- Hall of Fame ---- */
