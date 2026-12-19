@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T13:05:55.800Z",
+ "updated": "2026-12-19T13:31:11.396Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 41
+  "members": 40
  },
  "war": {
   "state": "inWar",
@@ -14,15 +14,24 @@
   "prep": "2026-12-17T17:31:26Z",
   "start": "2026-12-18T16:31:26Z",
   "end": "2026-12-19T16:31:26Z",
-  "stars": 41,
+  "stars": 44,
   "ostars": 58,
-  "at": "2026-12-19T13:05:55.790Z",
+  "at": "2026-12-19T13:31:11.382Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
     "name": "Itachi Uchiha",
     "pos": 1,
-    "a": []
+    "a": [
+     [
+      2,
+      99
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2PR8L0LL8",
@@ -272,7 +281,7 @@
     "prince": 84,
     "duke": 25
    },
-   "active": "2026-12-19T11:01:19.173Z",
+   "active": "2026-12-19T13:31:11.382Z",
    "seen": true
   },
   {
@@ -312,7 +321,7 @@
     "prince": 96,
     "duke": 30
    },
-   "active": "2026-12-19T13:05:55.791Z",
+   "active": "2026-12-19T13:31:11.382Z",
    "seen": true
   },
   {
@@ -332,7 +341,7 @@
     "prince": 51,
     "duke": 18
    },
-   "active": "2026-12-18T05:31:08.710Z",
+   "active": "2026-12-19T13:31:11.382Z",
    "seen": true
   },
   {
@@ -452,7 +461,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-18T21:01:30.478Z",
+   "active": "2026-12-19T13:31:11.382Z",
    "seen": true
   },
   {
@@ -789,24 +798,7 @@
     "champion": 30,
     "prince": 51
    },
-   "active": "2026-12-19T08:31:06.301Z",
-   "seen": true
-  },
-  {
-   "tag": "#GCCU92Q20",
-   "name": "zayan",
-   "role": "Member",
-   "th": 10,
-   "trophies": 179,
-   "donated": 0,
-   "received": 330,
-   "league": "Barbarian League 6",
-   "heroes": {
-    "king": 30,
-    "queen": 27,
-    "prince": 11
-   },
-   "active": "2026-12-19T06:01:19.135Z",
+   "active": "2026-12-19T13:31:11.382Z",
    "seen": true
   },
   {
