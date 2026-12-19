@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:01:24.452Z",
+ "updated": "2026-12-19T09:31:08.878Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-19T16:31:26Z",
   "stars": 30,
   "ostars": 37,
-  "at": "2026-12-19T09:01:24.438Z",
+  "at": "2026-12-19T09:31:08.862Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -545,6 +545,26 @@
    "seen": true
   },
   {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 467,
+   "donated": 1107,
+   "received": 3324,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 48,
+    "prince": 77,
+    "duke": 4
+   },
+   "active": "2026-12-19T08:01:12.013Z",
+   "seen": true
+  },
+  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Member",
@@ -562,26 +582,6 @@
     "duke": 2
    },
    "active": "2026-12-19T00:31:08.222Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 449,
-   "donated": 1107,
-   "received": 3324,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 48,
-    "prince": 77,
-    "duke": 4
-   },
-   "active": "2026-12-19T08:01:12.013Z",
    "seen": true
   },
   {
