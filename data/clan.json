@@ -1,12 +1,238 @@
 {
- "updated": "2026-12-19T20:31:05.077Z",
+ "updated": "2026-12-19T21:01:15.593Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
   "members": 40
  },
- "war": null,
+ "war": {
+  "state": "preparation",
+  "size": 35,
+  "per": 2,
+  "opp": "گرگ مبارز",
+  "prep": "2026-12-19T20:49:32Z",
+  "start": "2026-12-20T19:49:32Z",
+  "end": "2026-12-21T19:49:32Z",
+  "stars": 0,
+  "ostars": 0,
+  "at": "2026-12-19T21:01:15.579Z",
+  "members": [
+   {
+    "tag": "#2PQR0YR8Q",
+    "name": "Itachi Uchiha",
+    "pos": 1,
+    "a": []
+   },
+   {
+    "tag": "#2PR8L0LL8",
+    "name": "aakhilis",
+    "pos": 2,
+    "a": []
+   },
+   {
+    "tag": "#2RLP9R8R0",
+    "name": "Naruto Uzumaki",
+    "pos": 3,
+    "a": []
+   },
+   {
+    "tag": "#G8YRVQ8UR",
+    "name": "Soumya 2008",
+    "pos": 4,
+    "a": []
+   },
+   {
+    "tag": "#Q09URL09Q",
+    "name": "Pain Tendo",
+    "pos": 5,
+    "a": []
+   },
+   {
+    "tag": "#8QGC2QCR",
+    "name": "Obito Uchiha",
+    "pos": 6,
+    "a": []
+   },
+   {
+    "tag": "#2RUGCLRV9",
+    "name": "heikak",
+    "pos": 7,
+    "a": []
+   },
+   {
+    "tag": "#Q92QCVRQR",
+    "name": "wasim",
+    "pos": 8,
+    "a": []
+   },
+   {
+    "tag": "#2UPJQLUQL",
+    "name": "matalu",
+    "pos": 9,
+    "a": []
+   },
+   {
+    "tag": "#Q009820CG",
+    "name": "ἶω ᵂᵒˡᶠ 亗",
+    "pos": 10,
+    "a": []
+   },
+   {
+    "tag": "#9Q0RQ90P9",
+    "name": "KARAN",
+    "pos": 11,
+    "a": []
+   },
+   {
+    "tag": "#P082Q990G",
+    "name": "MR RAFI",
+    "pos": 12,
+    "a": []
+   },
+   {
+    "tag": "#LRVP28U2Y",
+    "name": "mr. warrior",
+    "pos": 13,
+    "a": []
+   },
+   {
+    "tag": "#QURLVQY8L",
+    "name": "SAYED 412",
+    "pos": 14,
+    "a": []
+   },
+   {
+    "tag": "#9P9U2LUQC",
+    "name": "N0TIMEFORLOSERS",
+    "pos": 15,
+    "a": []
+   },
+   {
+    "tag": "#Y2VU2R0QQ",
+    "name": "Kakashi Hatake",
+    "pos": 16,
+    "a": []
+   },
+   {
+    "tag": "#P2202G89R",
+    "name": "Iron fist",
+    "pos": 17,
+    "a": []
+   },
+   {
+    "tag": "#Y22QYC9CL",
+    "name": "Lord Tachanka",
+    "pos": 18,
+    "a": []
+   },
+   {
+    "tag": "#YVUGJ9CLP",
+    "name": "Super star",
+    "pos": 19,
+    "a": []
+   },
+   {
+    "tag": "#L2Y2UVPYG",
+    "name": "ASurAn",
+    "pos": 20,
+    "a": []
+   },
+   {
+    "tag": "#P8CGQGYL8",
+    "name": "Ƭᴏʀɴᴀᴅᴏ³ˣ",
+    "pos": 21,
+    "a": []
+   },
+   {
+    "tag": "#GQ2U8UG08",
+    "name": "Dominic Toretto",
+    "pos": 22,
+    "a": []
+   },
+   {
+    "tag": "#QURRVYL8U",
+    "name": "SONU YADAV | IW",
+    "pos": 23,
+    "a": []
+   },
+   {
+    "tag": "#8JGLG88L9",
+    "name": "Ab Hi",
+    "pos": 24,
+    "a": []
+   },
+   {
+    "tag": "#289CQPC2Q",
+    "name": "vin - clawX",
+    "pos": 25,
+    "a": []
+   },
+   {
+    "tag": "#P0GGCQL0P",
+    "name": "ÏRŌN FÎ$T4555",
+    "pos": 26,
+    "a": []
+   },
+   {
+    "tag": "#LU2C90LR0",
+    "name": "Nagato",
+    "pos": 27,
+    "a": []
+   },
+   {
+    "tag": "#2LVYGLPVL",
+    "name": "Madara Uchiha",
+    "pos": 28,
+    "a": []
+   },
+   {
+    "tag": "#LP89U9P0C",
+    "name": "Shisui Uchiha",
+    "pos": 29,
+    "a": []
+   },
+   {
+    "tag": "#QCY8YQGP8",
+    "name": "IRFANz",
+    "pos": 30,
+    "a": []
+   },
+   {
+    "tag": "#LUPY8RJGG",
+    "name": "Minato Namikaze",
+    "pos": 31,
+    "a": []
+   },
+   {
+    "tag": "#QVVJCVYVC",
+    "name": "Tʜɘ Dʌʀĸ Hʋŋtɘʀ",
+    "pos": 32,
+    "a": []
+   },
+   {
+    "tag": "#GRR0CG22V",
+    "name": "los mega",
+    "pos": 33,
+    "a": []
+   },
+   {
+    "tag": "#2C92YCLYL",
+    "name": "HENBA ELANGBAM",
+    "pos": 34,
+    "a": []
+   },
+   {
+    "tag": "#Q90C8P00V",
+    "name": "Shikamaru Nara",
+    "pos": 35,
+    "a": []
+   }
+  ],
+  "teamSize": 35,
+  "opponent": "گرگ مبارز",
+  "endTime": "20261221T194932.000Z"
+ },
  "players": [
   {
    "tag": "#G8YRVQ8UR",
@@ -421,7 +647,7 @@
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 85,
-    "queen": 84,
+    "queen": 85,
     "warden": 61,
     "champion": 34,
     "prince": 56,
@@ -430,7 +656,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-19T20:29:38.166Z",
+   "active": "2026-12-19T21:01:15.580Z",
    "seen": true
   },
   {
