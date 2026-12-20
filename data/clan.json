@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:01:21.512Z",
+ "updated": "2026-12-20T21:31:06.078Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
-  "ostars": 24,
-  "at": "2026-12-20T21:01:21.494Z",
+  "ostars": 27,
+  "at": "2026-12-20T21:31:06.065Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -258,6 +258,29 @@
    "seen": true
   },
   {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 910,
+   "donated": 10981,
+   "received": 2941,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 18
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-20T16:01:21.041Z",
+   "seen": true
+  },
+  {
    "tag": "#G8YRVQ8UR",
    "name": "Soumya 2008",
    "role": "Co-Leader",
@@ -278,29 +301,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-20T18:31:11.402Z",
-   "seen": true
-  },
-  {
-   "tag": "#2PR8L0LL8",
-   "name": "aakhilis",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 902,
-   "donated": 10981,
-   "received": 2941,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 85,
-    "champion": 52,
-    "prince": 64,
-    "duke": 18
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-20T16:01:21.041Z",
    "seen": true
   },
   {
