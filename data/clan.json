@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:01:16.474Z",
+ "updated": "2026-12-20T09:31:11.442Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-20T09:01:16.461Z",
+  "at": "2026-12-20T09:31:11.426Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -258,6 +258,29 @@
    "seen": true
   },
   {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 902,
+   "donated": 10981,
+   "received": 2861,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 18
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-20T07:01:17.260Z",
+   "seen": true
+  },
+  {
    "tag": "#G8YRVQ8UR",
    "name": "Soumya 2008",
    "role": "Co-Leader",
@@ -281,34 +304,11 @@
    "seen": true
   },
   {
-   "tag": "#2PR8L0LL8",
-   "name": "aakhilis",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 875,
-   "donated": 10981,
-   "received": 2861,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 85,
-    "champion": 52,
-    "prince": 64,
-    "duke": 18
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-20T07:01:17.260Z",
-   "seen": true
-  },
-  {
    "tag": "#Q09URL09Q",
    "name": "Pain Tendo",
    "role": "Elder",
    "th": 19,
-   "trophies": 326,
+   "trophies": 334,
    "donated": 995,
    "received": 3049,
    "league": "Electro League 33",
