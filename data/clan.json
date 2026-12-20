@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:01:21.707Z",
+ "updated": "2026-12-20T17:31:08.108Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-20T17:01:21.695Z",
+  "at": "2026-12-20T17:31:08.097Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -452,7 +452,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T02:01:23.336Z",
+   "active": "2026-12-20T17:31:08.098Z",
    "seen": true
   },
   {
@@ -584,7 +584,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T12:31:23.537Z",
+   "active": "2026-12-20T17:31:08.098Z",
    "seen": true
   },
   {
@@ -653,7 +653,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-20T17:01:21.696Z",
+   "active": "2026-12-20T17:31:08.098Z",
    "seen": true
   },
   {
@@ -699,7 +699,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-20T17:01:21.696Z",
+   "active": "2026-12-20T17:31:08.098Z",
    "seen": true
   },
   {
@@ -792,7 +792,7 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 16,
-   "trophies": 376,
+   "trophies": 385,
    "donated": 758,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
