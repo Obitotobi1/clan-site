@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:01:23.028Z",
+ "updated": "2026-12-20T22:31:22.497Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
-  "ostars": 30,
-  "at": "2026-12-20T22:01:23.013Z",
+  "ostars": 33,
+  "at": "2026-12-20T22:31:22.485Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -475,7 +475,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T22:01:23.014Z",
+   "active": "2026-12-20T22:31:22.486Z",
    "seen": true
   },
   {
@@ -661,7 +661,7 @@
    "name": "SAYED 412",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 577,
+   "trophies": 593,
    "donated": 955,
    "received": 1079,
    "league": "P.E.K.K.A League 24",
