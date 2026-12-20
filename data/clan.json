@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:31:08.108Z",
+ "updated": "2026-12-20T18:01:19.017Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-20T17:31:08.097Z",
+  "at": "2026-12-20T18:01:19.000Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -258,6 +258,29 @@
    "seen": true
   },
   {
+   "tag": "#G8YRVQ8UR",
+   "name": "Soumya 2008",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 908,
+   "donated": 3008,
+   "received": 5411,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 92,
+    "queen": 101,
+    "warden": 76,
+    "champion": 45,
+    "prince": 84,
+    "duke": 25
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-20T13:31:03.495Z",
+   "seen": true
+  },
+  {
    "tag": "#2PR8L0LL8",
    "name": "aakhilis",
    "role": "Co-Leader",
@@ -278,29 +301,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-20T16:01:21.041Z",
-   "seen": true
-  },
-  {
-   "tag": "#G8YRVQ8UR",
-   "name": "Soumya 2008",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 891,
-   "donated": 3008,
-   "received": 5411,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 92,
-    "queen": 101,
-    "warden": 76,
-    "champion": 45,
-    "prince": 84,
-    "duke": 25
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-20T13:31:03.495Z",
    "seen": true
   },
   {
@@ -437,7 +437,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 203,
+   "trophies": 214,
    "donated": 634,
    "received": 565,
    "league": "Dragon League 28",
@@ -498,7 +498,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-19T15:01:24.686Z",
+   "active": "2026-12-20T18:01:19.001Z",
    "seen": true
   },
   {
@@ -571,7 +571,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 1724,
-   "received": 1530,
+   "received": 1563,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -793,7 +793,7 @@
    "role": "Co-Leader",
    "th": 16,
    "trophies": 385,
-   "donated": 758,
+   "donated": 791,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -807,7 +807,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T14:31:05.456Z",
+   "active": "2026-12-20T18:01:19.001Z",
    "seen": true
   },
   {
