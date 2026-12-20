@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:01:20.818Z",
+ "updated": "2026-12-20T14:31:05.470Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-20T14:01:20.808Z",
+  "at": "2026-12-20T14:31:05.455Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -240,7 +240,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 963,
-   "donated": 14001,
+   "donated": 14007,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -254,7 +254,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T06:01:18.408Z",
+   "active": "2026-12-20T14:31:05.456Z",
    "seen": true
   },
   {
@@ -264,7 +264,7 @@
    "th": 19,
    "trophies": 902,
    "donated": 10981,
-   "received": 2881,
+   "received": 2886,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -356,7 +356,7 @@
    "th": 17,
    "trophies": 783,
    "donated": 1494,
-   "received": 2404,
+   "received": 2405,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -397,7 +397,7 @@
    "name": "Super star",
    "role": "Member",
    "th": 17,
-   "trophies": 161,
+   "trophies": 252,
    "donated": 0,
    "received": 0,
    "league": "Dragon League 29",
@@ -409,7 +409,7 @@
     "prince": 54,
     "duke": 9
    },
-   "active": "2026-12-20T00:31:04.995Z",
+   "active": "2026-12-20T14:31:05.456Z",
    "seen": true
   },
   {
@@ -764,7 +764,7 @@
     "prince": 68,
     "duke": 1
    },
-   "active": "2026-12-20T10:31:04.174Z",
+   "active": "2026-12-20T14:31:05.456Z",
    "seen": true
   },
   {
@@ -787,7 +787,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T06:01:18.408Z",
+   "active": "2026-12-20T14:31:05.456Z",
    "seen": true
   },
   {
