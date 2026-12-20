@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:31:04.799Z",
+ "updated": "2026-12-20T08:01:23.468Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-20T07:31:04.767Z",
+  "at": "2026-12-20T08:01:23.458Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -239,7 +239,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 927,
+   "trophies": 955,
    "donated": 14001,
    "received": 1041,
    "league": "Legend League III",
@@ -255,6 +255,29 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-20T06:01:18.408Z",
+   "seen": true
+  },
+  {
+   "tag": "#G8YRVQ8UR",
+   "name": "Soumya 2008",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 891,
+   "donated": 2938,
+   "received": 5411,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 92,
+    "queen": 101,
+    "warden": 76,
+    "champion": 45,
+    "prince": 84,
+    "duke": 25
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-20T07:31:04.789Z",
    "seen": true
   },
   {
@@ -278,29 +301,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-20T07:01:17.260Z",
-   "seen": true
-  },
-  {
-   "tag": "#G8YRVQ8UR",
-   "name": "Soumya 2008",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 872,
-   "donated": 2938,
-   "received": 5411,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 92,
-    "queen": 101,
-    "warden": 76,
-    "champion": 45,
-    "prince": 84,
-    "duke": 25
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-20T07:31:04.789Z",
    "seen": true
   },
   {
