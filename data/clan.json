@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T16:01:21.056Z",
+ "updated": "2026-12-20T16:31:10.163Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 40
+  "members": 41
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-20T16:01:21.040Z",
+  "at": "2026-12-20T16:31:10.146Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -374,7 +374,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 240,
+   "trophies": 257,
    "donated": 745,
    "received": 1244,
    "league": "Electro League 31",
@@ -411,6 +411,26 @@
    },
    "active": "2026-12-20T14:31:05.456Z",
    "seen": true
+  },
+  {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 246,
+   "donated": 0,
+   "received": 0,
+   "league": "Dragon League 28",
+   "heroes": {
+    "king": 93,
+    "queen": 92,
+    "warden": 73,
+    "champion": 49,
+    "prince": 56,
+    "duke": 20
+   },
+   "active": "2026-12-20T16:31:10.147Z",
+   "seen": false
   },
   {
    "tag": "#8JGLG88L9",
@@ -610,7 +630,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T13:31:03.495Z",
+   "active": "2026-12-20T16:31:10.147Z",
    "seen": true
   },
   {
