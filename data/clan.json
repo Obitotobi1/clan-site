@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:01:18.972Z",
+ "updated": "2026-12-21T04:31:18.354Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
   "stars": 22,
-  "ostars": 59,
-  "at": "2026-12-21T04:01:18.962Z",
+  "ostars": 62,
+  "at": "2026-12-21T04:31:18.342Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -344,7 +344,7 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 667,
+   "trophies": 675,
    "donated": 1007,
    "received": 3143,
    "league": "Electro League 33",
