@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:01:19.572Z",
+ "updated": "2026-12-21T06:31:10.284Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 31,
   "ostars": 62,
-  "at": "2026-12-21T06:01:19.555Z",
+  "at": "2026-12-21T06:31:10.272Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -355,7 +355,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T06:01:19.556Z",
+   "active": "2026-12-21T06:31:10.273Z",
    "seen": true
   },
   {
@@ -616,7 +616,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T06:01:19.556Z",
+   "active": "2026-12-21T06:31:10.273Z",
    "seen": true
   },
   {
@@ -889,10 +889,10 @@
    "name": "HENBA ELANGBAM",
    "role": "Elder",
    "th": 14,
-   "trophies": 484,
+   "trophies": 0,
    "donated": 254,
    "received": 543,
-   "league": "Valkyrie League 14",
+   "league": "Valkyrie League 15",
    "heroes": {
     "king": 76,
     "queen": 83,
