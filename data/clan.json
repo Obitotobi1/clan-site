@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:01:34.351Z",
+ "updated": "2026-12-21T15:31:11.863Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 87,
-  "ostars": 87,
-  "at": "2026-12-21T15:01:34.337Z",
+  "stars": 95,
+  "ostars": 96,
+  "at": "2026-12-21T15:31:11.849Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -114,7 +114,16 @@
     "tag": "#Q92QCVRQR",
     "name": "wasim",
     "pos": 8,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2UPJQLUQL",
@@ -289,7 +298,16 @@
     "tag": "#289CQPC2Q",
     "name": "vin - clawX",
     "pos": 25,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P0GGCQL0P",
@@ -454,7 +472,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 14470,
+   "donated": 14589,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -468,7 +486,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T14:31:12.754Z",
+   "active": "2026-12-21T15:31:11.850Z",
    "seen": true
   },
   {
@@ -544,7 +562,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 3896,
-   "received": 1047,
+   "received": 1166,
    "league": "Electro League 32",
    "heroes": {
     "king": 75,
@@ -557,7 +575,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T12:31:13.479Z",
+   "active": "2026-12-21T15:31:11.850Z",
    "seen": true
   },
   {
@@ -623,7 +641,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T05:01:21.821Z",
+   "active": "2026-12-21T15:31:11.850Z",
    "seen": true
   },
   {
@@ -666,8 +684,8 @@
     "prince": 56,
     "duke": 20
    },
-   "active": "2026-12-20T16:31:10.147Z",
-   "seen": false
+   "active": "2026-12-21T15:31:11.850Z",
+   "seen": true
   },
   {
    "tag": "#8JGLG88L9",
@@ -1230,7 +1248,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T15:01:34.338Z",
+   "active": "2026-12-21T15:31:11.850Z",
    "seen": true
   },
   {
@@ -1273,7 +1291,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-19T14:01:24.152Z",
+   "active": "2026-12-21T15:31:11.850Z",
    "seen": true
   },
   {
