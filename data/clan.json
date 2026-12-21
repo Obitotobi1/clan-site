@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T18:01:22.619Z",
+ "updated": "2026-12-21T18:31:06.750Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 41
+  "members": 37
  },
  "war": {
   "state": "inWar",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 101,
   "ostars": 105,
-  "at": "2026-12-21T18:01:22.602Z",
+  "at": "2026-12-21T18:31:06.739Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -475,6 +475,29 @@
  },
  "players": [
   {
+   "tag": "#2PQR0YR8Q",
+   "name": "Itachi Uchiha",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 13,
+   "donated": 14589,
+   "received": 1041,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 86,
+    "champion": 56,
+    "prince": 96,
+    "duke": 30
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-21T15:31:11.850Z",
+   "seen": true
+  },
+  {
    "tag": "#2PR8L0LL8",
    "name": "aakhilis",
    "role": "Co-Leader",
@@ -518,29 +541,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-21T13:01:22.871Z",
-   "seen": true
-  },
-  {
-   "tag": "#2PQR0YR8Q",
-   "name": "Itachi Uchiha",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 14589,
-   "received": 1041,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 86,
-    "champion": 56,
-    "prince": 96,
-    "duke": 30
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-21T15:31:11.850Z",
    "seen": true
   },
   {
@@ -606,7 +606,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T18:01:22.603Z",
+   "active": "2026-12-21T18:31:06.740Z",
    "seen": true
   },
   {
@@ -630,26 +630,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-21T14:31:12.754Z",
-   "seen": true
-  },
-  {
-   "tag": "#YVUGJ9CLP",
-   "name": "Super star",
-   "role": "Member",
-   "th": 17,
-   "trophies": 26,
-   "donated": 0,
-   "received": 0,
-   "league": "Dragon League 29",
-   "heroes": {
-    "king": 65,
-    "queen": 62,
-    "warden": 57,
-    "champion": 31,
-    "prince": 54,
-    "duke": 9
-   },
-   "active": "2026-12-20T14:31:05.456Z",
    "seen": true
   },
   {
@@ -966,28 +946,6 @@
    "seen": true
   },
   {
-   "tag": "#QVVJCVYVC",
-   "name": "Tʜɘ Dʌʀĸ Hʋŋtɘʀ",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 30,
-   "league": "P.E.K.K.A League 23",
-   "heroes": {
-    "king": 47,
-    "queen": 54,
-    "warden": 23,
-    "champion": 18,
-    "prince": 43
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 2,
-   "active": "2026-12-21T08:01:19.976Z",
-   "seen": true
-  },
-  {
    "tag": "#QURRVYL8U",
    "name": "SONU YADAV | IW",
    "role": "Member",
@@ -1110,46 +1068,6 @@
    },
    "active": "2026-12-16T06:03:57.761Z",
    "seen": false
-  },
-  {
-   "tag": "#L2Y2UVPYG",
-   "name": "ASurAn",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 290,
-   "league": "Unranked",
-   "heroes": {
-    "king": 88,
-    "queen": 95,
-    "warden": 61,
-    "champion": 38,
-    "prince": 54,
-    "duke": 3
-   },
-   "active": "2026-12-20T06:31:06.636Z",
-   "seen": true
-  },
-  {
-   "tag": "#P8CGQGYL8",
-   "name": "Ƭᴏʀɴᴀᴅᴏ³ˣ",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 41,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 69,
-    "queen": 76,
-    "warden": 30,
-    "champion": 30,
-    "prince": 42,
-    "duke": 10
-   },
-   "active": "2026-12-20T15:01:31.755Z",
-   "seen": true
   },
   {
    "tag": "#LP89U9P0C",
