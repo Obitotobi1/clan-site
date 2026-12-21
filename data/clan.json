@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:01:31.443Z",
+ "updated": "2026-12-21T07:31:06.443Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 31,
-  "ostars": 65,
-  "at": "2026-12-21T07:01:31.430Z",
+  "stars": 41,
+  "ostars": 71,
+  "at": "2026-12-21T07:31:06.428Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -40,7 +40,16 @@
     "tag": "#G8YRVQ8UR",
     "name": "Soumya 2008",
     "pos": 4,
-    "a": []
+    "a": [
+     [
+      2,
+      86
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q09URL09Q",
@@ -133,7 +142,16 @@
     "tag": "#9P9U2LUQC",
     "name": "N0TIMEFORLOSERS",
     "pos": 15,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      2,
+      66
+     ]
+    ]
    },
    {
     "tag": "#Y2VU2R0QQ",
@@ -296,7 +314,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 3139,
-   "received": 5411,
+   "received": 5426,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -309,7 +327,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T07:01:31.431Z",
+   "active": "2026-12-21T07:31:06.429Z",
    "seen": true
   },
   {
@@ -496,7 +514,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1532,
+   "donated": 1547,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -510,7 +528,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T06:01:19.556Z",
+   "active": "2026-12-21T07:31:06.429Z",
    "seen": true
   },
   {
