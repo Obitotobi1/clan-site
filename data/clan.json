@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:31:10.281Z",
+ "updated": "2026-12-21T08:44:41.921Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 41,
+  "stars": 45,
   "ostars": 71,
-  "at": "2026-12-21T08:31:10.268Z",
+  "at": "2026-12-21T08:44:41.907Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -270,7 +270,16 @@
     "tag": "#LUPY8RJGG",
     "name": "Minato Namikaze",
     "pos": 31,
-    "a": []
+    "a": [
+     [
+      2,
+      59
+     ],
+     [
+      2,
+      55
+     ]
+    ]
    },
    {
     "tag": "#QVVJCVYVC",
@@ -293,7 +302,12 @@
     "tag": "#2C92YCLYL",
     "name": "HENBA ELANGBAM",
     "pos": 34,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q90C8P00V",
@@ -314,7 +328,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 3139,
-   "received": 5463,
+   "received": 5470,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -336,7 +350,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 14104,
+   "donated": 14136,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -350,7 +364,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T19:31:06.927Z",
+   "active": "2026-12-21T08:44:41.908Z",
    "seen": true
   },
   {
@@ -360,7 +374,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 11090,
-   "received": 3091,
+   "received": 3116,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -571,7 +585,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T08:31:10.269Z",
+   "active": "2026-12-21T08:44:41.908Z",
    "seen": true
   },
   {
@@ -880,7 +894,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T18:01:19.001Z",
+   "active": "2026-12-21T08:44:41.908Z",
    "seen": true
   },
   {
