@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:01:24.351Z",
+ "updated": "2026-12-21T11:31:07.809Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 54,
+  "stars": 55,
   "ostars": 74,
-  "at": "2026-12-21T11:01:24.335Z",
+  "at": "2026-12-21T11:31:07.796Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -344,7 +344,12 @@
     "tag": "#Q90C8P00V",
     "name": "Shikamaru Nara",
     "pos": 35,
-    "a": []
+    "a": [
+     [
+      1,
+      44
+     ]
+    ]
    }
   ],
   "teamSize": 35,
@@ -451,7 +456,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 1496,
-   "received": 2405,
+   "received": 2492,
    "league": "Electro League 32",
    "heroes": {
     "king": 99,
@@ -470,7 +475,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3839,
+   "donated": 3896,
    "received": 891,
    "league": "Electro League 32",
    "heroes": {
@@ -484,7 +489,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T04:01:18.962Z",
+   "active": "2026-12-21T11:31:07.797Z",
    "seen": true
   },
   {
@@ -911,7 +916,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 0,
-   "donated": 791,
+   "donated": 821,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -925,7 +930,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T09:01:26.420Z",
+   "active": "2026-12-21T11:31:07.797Z",
    "seen": true
   },
   {
@@ -1134,7 +1139,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-19T12:31:05.481Z",
+   "active": "2026-12-21T11:31:07.797Z",
    "seen": true
   },
   {
