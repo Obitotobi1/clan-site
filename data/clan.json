@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:01:20.855Z",
+ "updated": "2026-12-21T03:31:17.904Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 12,
-  "ostars": 56,
-  "at": "2026-12-21T03:01:20.845Z",
+  "stars": 22,
+  "ostars": 59,
+  "at": "2026-12-21T03:31:17.892Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -136,7 +136,16 @@
     "tag": "#P2202G89R",
     "name": "Iron fist",
     "pos": 17,
-    "a": []
+    "a": [
+     [
+      2,
+      74
+     ],
+     [
+      2,
+      99
+     ]
+    ]
    },
    {
     "tag": "#Y22QYC9CL",
@@ -190,7 +199,16 @@
     "tag": "#P0GGCQL0P",
     "name": "ÏRŌN FÎ$T4555",
     "pos": 26,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LU2C90LR0",
@@ -524,7 +542,7 @@
    "name": "MR RAFI",
    "role": "Member",
    "th": 17,
-   "trophies": 201,
+   "trophies": 222,
    "donated": 6,
    "received": 0,
    "league": "Titan League 27",
@@ -634,8 +652,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 553,
-   "donated": 1152,
-   "received": 3500,
+   "donated": 1316,
+   "received": 3587,
    "league": "Titan League 25",
    "heroes": {
     "king": 95,
@@ -648,7 +666,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T17:01:21.696Z",
+   "active": "2026-12-21T03:31:17.893Z",
    "seen": true
   },
   {
@@ -790,9 +808,9 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 597,
-   "donated": 1893,
-   "received": 1912,
+   "trophies": 598,
+   "donated": 1980,
+   "received": 2076,
    "league": "P.E.K.K.A League 22",
    "heroes": {
     "king": 85,
@@ -802,7 +820,7 @@
     "prince": 68,
     "duke": 1
    },
-   "active": "2026-12-20T19:01:27.179Z",
+   "active": "2026-12-21T03:31:17.893Z",
    "seen": true
   },
   {
@@ -866,7 +884,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-20T16:01:21.041Z",
+   "active": "2026-12-21T03:31:17.893Z",
    "seen": true
   },
   {
