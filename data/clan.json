@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:31:14.120Z",
+ "updated": "2026-12-21T23:01:24.868Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 102,
   "ostars": 105,
-  "at": "2026-12-21T22:31:14.108Z",
+  "at": "2026-12-21T23:01:24.849Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -538,7 +538,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 13,
+   "trophies": 22,
    "donated": 14830,
    "received": 1041,
    "league": "Legend League III",
@@ -761,6 +761,29 @@
    "seen": true
   },
   {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 15,
+   "donated": 1316,
+   "received": 3587,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 48,
+    "prince": 77,
+    "duke": 4
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-21T03:31:17.893Z",
+   "seen": true
+  },
+  {
    "tag": "#LRVP28U2Y",
    "name": "mr. warrior",
    "role": "Member",
@@ -850,29 +873,6 @@
    "wa": 4,
    "wm": 0,
    "active": "2026-12-21T14:31:12.754Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 0,
-   "donated": 1316,
-   "received": 3587,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 48,
-    "prince": 77,
-    "duke": 4
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-21T03:31:17.893Z",
    "seen": true
   },
   {
