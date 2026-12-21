@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:50:47.896Z",
+ "updated": "2026-12-21T19:01:21.610Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 102,
   "ostars": 105,
-  "at": "2026-12-21T18:50:47.806Z",
+  "at": "2026-12-21T19:01:21.454Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -161,6 +161,10 @@
      [
       2,
       87
+     ],
+     [
+      1,
+      90
      ]
     ]
    },
@@ -273,6 +277,10 @@
      [
       3,
       100
+     ],
+     [
+      2,
+      85
      ]
     ]
    },
@@ -484,9 +492,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 25,
+   "trophies": 54,
    "donated": 3174,
-   "received": 5524,
+   "received": 5643,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -499,7 +507,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T18:50:47.876Z",
+   "active": "2026-12-21T19:01:21.468Z",
    "seen": true
   },
   {
@@ -508,7 +516,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 13,
-   "donated": 14589,
+   "donated": 14830,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -522,7 +530,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T15:31:11.850Z",
+   "active": "2026-12-21T19:01:21.468Z",
    "seen": true
   },
   {
@@ -576,9 +584,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 0,
+   "trophies": 40,
    "donated": 1496,
-   "received": 2580,
+   "received": 2668,
    "league": "Electro League 32",
    "heroes": {
     "king": 99,
@@ -588,7 +596,7 @@
     "prince": 61,
     "duke": 17
    },
-   "active": "2026-12-21T17:31:08.865Z",
+   "active": "2026-12-21T19:01:21.468Z",
    "seen": true
   },
   {
@@ -597,7 +605,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 4106,
+   "donated": 4136,
    "received": 1166,
    "league": "Electro League 32",
    "heroes": {
@@ -611,7 +619,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T18:50:47.876Z",
+   "active": "2026-12-21T19:01:21.468Z",
    "seen": true
   },
   {
@@ -680,7 +688,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T18:50:47.876Z",
+   "active": "2026-12-21T19:01:21.468Z",
    "seen": true
   },
   {
@@ -859,6 +867,29 @@
    "seen": true
   },
   {
+   "tag": "#QURLVQY8L",
+   "name": "SAYED 412",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 28,
+   "donated": 975,
+   "received": 1079,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 85,
+    "queen": 85,
+    "warden": 61,
+    "champion": 34,
+    "prince": 56,
+    "duke": 12
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 2,
+   "active": "2026-12-21T19:01:21.468Z",
+   "seen": true
+  },
+  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Member",
@@ -882,29 +913,6 @@
    "seen": true
   },
   {
-   "tag": "#QURLVQY8L",
-   "name": "SAYED 412",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 0,
-   "donated": 956,
-   "received": 1079,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 85,
-    "queen": 85,
-    "warden": 61,
-    "champion": 34,
-    "prince": 56,
-    "duke": 12
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 2,
-   "active": "2026-12-21T18:50:47.876Z",
-   "seen": true
-  },
-  {
    "tag": "#Y22QYC9CL",
    "name": "Lord Tachanka",
    "role": "Elder",
@@ -924,7 +932,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T16:31:11.550Z",
+   "active": "2026-12-21T19:01:21.468Z",
    "seen": true
   },
   {
@@ -951,6 +959,26 @@
    "seen": true
   },
   {
+   "tag": "#P0GGCQL0P",
+   "name": "ÏRŌN FÎ$T4555",
+   "role": "Member",
+   "th": 16,
+   "trophies": 40,
+   "donated": 1980,
+   "received": 2160,
+   "league": "P.E.K.K.A League 23",
+   "heroes": {
+    "king": 85,
+    "queen": 95,
+    "warden": 64,
+    "champion": 45,
+    "prince": 68,
+    "duke": 1
+   },
+   "active": "2026-12-21T19:01:21.468Z",
+   "seen": true
+  },
+  {
    "tag": "#QURRVYL8U",
    "name": "SONU YADAV | IW",
    "role": "Member",
@@ -968,26 +996,6 @@
     "duke": 12
    },
    "active": "2026-12-20T15:01:31.755Z",
-   "seen": true
-  },
-  {
-   "tag": "#P0GGCQL0P",
-   "name": "ÏRŌN FÎ$T4555",
-   "role": "Member",
-   "th": 16,
-   "trophies": 0,
-   "donated": 1980,
-   "received": 2077,
-   "league": "P.E.K.K.A League 23",
-   "heroes": {
-    "king": 85,
-    "queen": 95,
-    "warden": 64,
-    "champion": 45,
-    "prince": 68,
-    "duke": 1
-   },
-   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
