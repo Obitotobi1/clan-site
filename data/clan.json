@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:01:26.176Z",
+ "updated": "2026-12-21T14:31:12.768Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 70,
-  "ostars": 84,
-  "at": "2026-12-21T14:01:26.161Z",
+  "stars": 82,
+  "ostars": 87,
+  "at": "2026-12-21T14:31:12.752Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -52,7 +52,16 @@
     "tag": "#2RLP9R8R0",
     "name": "Naruto Uzumaki",
     "pos": 3,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#G8YRVQ8UR",
@@ -194,7 +203,16 @@
     "tag": "#Y2VU2R0QQ",
     "name": "Kakashi Hatake",
     "pos": 16,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P2202G89R",
@@ -418,7 +436,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 14260,
+   "donated": 14470,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -432,7 +450,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T14:01:26.162Z",
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
@@ -531,7 +549,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 745,
-   "received": 1244,
+   "received": 1335,
    "league": "Dragon League 30",
    "heroes": {
     "king": 90,
@@ -544,7 +562,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T05:01:21.821Z",
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
@@ -749,7 +767,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 0,
-   "received": 316,
+   "received": 435,
    "league": "Titan League 26",
    "heroes": {
     "king": 60,
@@ -762,7 +780,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-19T14:31:09.544Z",
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
@@ -808,7 +826,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T10:31:08.994Z",
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
@@ -854,7 +872,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T13:01:22.871Z",
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
@@ -939,7 +957,7 @@
     "prince": 68,
     "duke": 1
    },
-   "active": "2026-12-21T11:01:24.336Z",
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
