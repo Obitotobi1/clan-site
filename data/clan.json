@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:01:21.217Z",
+ "updated": "2026-12-21T16:31:11.566Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 98,
   "ostars": 96,
-  "at": "2026-12-21T16:01:21.201Z",
+  "at": "2026-12-21T16:31:11.549Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -549,7 +549,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T14:01:26.162Z",
+   "active": "2026-12-21T16:31:11.550Z",
    "seen": true
   },
   {
@@ -667,7 +667,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1547,
+   "donated": 1665,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -681,7 +681,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T07:31:06.429Z",
+   "active": "2026-12-21T16:31:11.550Z",
    "seen": true
   },
   {
@@ -912,7 +912,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 135,
-   "received": 261,
+   "received": 379,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 61,
@@ -925,7 +925,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T14:31:12.754Z",
+   "active": "2026-12-21T16:31:11.550Z",
    "seen": true
   },
   {
