@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:31:06.106Z",
+ "updated": "2026-12-21T03:01:20.855Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 12,
   "ostars": 56,
-  "at": "2026-12-21T02:31:06.091Z",
+  "at": "2026-12-21T03:01:20.845Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -392,7 +392,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 257,
+   "trophies": 280,
    "donated": 745,
    "received": 1244,
    "league": "Electro League 31",
@@ -546,7 +546,7 @@
    "th": 17,
    "trophies": 29,
    "donated": 0,
-   "received": 62,
+   "received": 120,
    "league": "Titan League 27",
    "heroes": {
     "king": 75,
@@ -556,7 +556,7 @@
     "prince": 73,
     "duke": 17
    },
-   "active": "2026-12-19T08:31:06.301Z",
+   "active": "2026-12-21T03:01:20.846Z",
    "seen": true
   },
   {
@@ -703,7 +703,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 108,
+   "donated": 166,
    "received": 0,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -717,7 +717,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-20T17:31:08.098Z",
+   "active": "2026-12-21T03:01:20.846Z",
    "seen": true
   },
   {
