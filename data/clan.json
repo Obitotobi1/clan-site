@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:01:24.698Z",
+ "updated": "2026-12-21T12:31:13.493Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 64,
-  "ostars": 80,
-  "at": "2026-12-21T12:01:24.684Z",
+  "stars": 67,
+  "ostars": 84,
+  "at": "2026-12-21T12:31:13.478Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -132,7 +132,12 @@
     "tag": "#9Q0RQ90P9",
     "name": "KARAN",
     "pos": 11,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P082Q990G",
@@ -377,7 +382,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3139,
+   "donated": 3173,
    "received": 5470,
    "league": "Legend League III",
    "heroes": {
@@ -391,7 +396,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T08:31:10.269Z",
+   "active": "2026-12-21T12:31:13.479Z",
    "seen": true
   },
   {
@@ -490,7 +495,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 3896,
-   "received": 891,
+   "received": 1027,
    "league": "Electro League 32",
    "heroes": {
     "king": 75,
@@ -503,7 +508,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T12:01:24.685Z",
+   "active": "2026-12-21T12:31:13.479Z",
    "seen": true
   },
   {
@@ -635,7 +640,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T08:44:41.908Z",
+   "active": "2026-12-21T12:31:13.479Z",
    "seen": true
   },
   {
@@ -813,7 +818,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T00:01:19.519Z",
+   "active": "2026-12-21T12:31:13.479Z",
    "seen": true
   },
   {
@@ -845,7 +850,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 238,
+   "donated": 340,
    "received": 0,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -859,7 +864,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T08:01:19.976Z",
+   "active": "2026-12-21T12:31:13.479Z",
    "seen": true
   },
   {
