@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:31:08.876Z",
+ "updated": "2026-12-21T18:01:22.619Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-19T20:49:32Z",
   "start": "2026-12-20T19:49:32Z",
   "end": "2026-12-21T19:49:32Z",
-  "stars": 98,
+  "stars": 101,
   "ostars": 105,
-  "at": "2026-12-21T17:31:08.864Z",
+  "at": "2026-12-21T18:01:22.602Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -179,7 +179,16 @@
     "tag": "#P082Q990G",
     "name": "MR RAFI",
     "pos": 12,
-    "a": []
+    "a": [
+     [
+      2,
+      89
+     ],
+     [
+      2,
+      57
+     ]
+    ]
    },
    {
     "tag": "#LRVP28U2Y",
@@ -466,6 +475,29 @@
  },
  "players": [
   {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 11,
+   "donated": 11110,
+   "received": 3240,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 18
+   },
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-21T13:01:22.871Z",
+   "seen": true
+  },
+  {
    "tag": "#G8YRVQ8UR",
    "name": "Soumya 2008",
    "role": "Co-Leader",
@@ -512,29 +544,6 @@
    "seen": true
   },
   {
-   "tag": "#2PR8L0LL8",
-   "name": "aakhilis",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 11110,
-   "received": 3240,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 85,
-    "champion": 52,
-    "prince": 64,
-    "duke": 18
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-21T13:01:22.871Z",
-   "seen": true
-  },
-  {
    "tag": "#Q09URL09Q",
    "name": "Pain Tendo",
    "role": "Co-Leader",
@@ -564,7 +573,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 1496,
-   "received": 2492,
+   "received": 2580,
    "league": "Electro League 32",
    "heroes": {
     "king": 99,
@@ -583,7 +592,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 3896,
+   "donated": 3981,
    "received": 1166,
    "league": "Electro League 32",
    "heroes": {
@@ -597,7 +606,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-21T16:01:21.203Z",
+   "active": "2026-12-21T18:01:22.603Z",
    "seen": true
   },
   {
@@ -628,7 +637,7 @@
    "name": "Super star",
    "role": "Member",
    "th": 17,
-   "trophies": 0,
+   "trophies": 26,
    "donated": 0,
    "received": 0,
    "league": "Dragon League 29",
@@ -710,6 +719,26 @@
    "seen": true
   },
   {
+   "tag": "#P082Q990G",
+   "name": "MR RAFI",
+   "role": "Member",
+   "th": 17,
+   "trophies": 38,
+   "donated": 64,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 94,
+    "queen": 98,
+    "warden": 75,
+    "champion": 45,
+    "prince": 50,
+    "duke": 11
+   },
+   "active": "2026-12-21T18:01:22.603Z",
+   "seen": true
+  },
+  {
    "tag": "#8JGLG88L9",
    "name": "Ab Hi",
    "role": "Elder",
@@ -730,26 +759,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-21T16:01:21.203Z",
-   "seen": true
-  },
-  {
-   "tag": "#P082Q990G",
-   "name": "MR RAFI",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 6,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 94,
-    "queen": 98,
-    "warden": 75,
-    "champion": 45,
-    "prince": 50,
-    "duke": 11
-   },
-   "active": "2026-12-20T20:01:25.761Z",
    "seen": true
   },
   {
@@ -779,7 +788,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 1861,
-   "received": 1708,
+   "received": 1763,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
