@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:01:21.610Z",
+ "updated": "2026-12-21T19:31:12.286Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-21T19:49:32Z",
   "stars": 102,
   "ostars": 105,
-  "at": "2026-12-21T19:01:21.454Z",
+  "at": "2026-12-21T19:31:12.269Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -530,7 +530,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T19:01:21.468Z",
+   "active": "2026-12-21T19:31:12.270Z",
    "seen": true
   },
   {
@@ -646,6 +646,26 @@
    "seen": true
   },
   {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 23,
+   "donated": 0,
+   "received": 236,
+   "league": "Dragon League 28",
+   "heroes": {
+    "king": 93,
+    "queen": 92,
+    "warden": 73,
+    "champion": 49,
+    "prince": 56,
+    "duke": 20
+   },
+   "active": "2026-12-21T16:01:21.203Z",
+   "seen": true
+  },
+  {
    "tag": "#2RUGCLRV9",
    "name": "heikak",
    "role": "Co-Leader",
@@ -688,27 +708,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T19:01:21.468Z",
-   "seen": true
-  },
-  {
-   "tag": "#LCJ9R8RVL",
-   "name": "Arijit",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 236,
-   "league": "Dragon League 28",
-   "heroes": {
-    "king": 93,
-    "queen": 92,
-    "warden": 73,
-    "champion": 49,
-    "prince": 56,
-    "duke": 20
-   },
-   "active": "2026-12-21T16:01:21.203Z",
+   "active": "2026-12-21T19:31:12.270Z",
    "seen": true
   },
   {
@@ -963,7 +963,7 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 40,
+   "trophies": 60,
    "donated": 1980,
    "received": 2160,
    "league": "P.E.K.K.A League 23",
@@ -975,7 +975,7 @@
     "prince": 68,
     "duke": 1
    },
-   "active": "2026-12-21T19:01:21.468Z",
+   "active": "2026-12-21T19:31:12.270Z",
    "seen": true
   },
   {
@@ -1045,7 +1045,7 @@
    "name": "HENBA ELANGBAM",
    "role": "Elder",
    "th": 14,
-   "trophies": 0,
+   "trophies": 20,
    "donated": 254,
    "received": 543,
    "league": "Valkyrie League 15",
