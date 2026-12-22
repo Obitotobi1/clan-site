@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:31:07.477Z",
+ "updated": "2026-12-22T15:46:44.863Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T15:31:07.458Z",
+  "at": "2026-12-22T15:46:44.851Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -174,7 +174,7 @@
    "th": 19,
    "trophies": 261,
    "donated": 3469,
-   "received": 6246,
+   "received": 6289,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -400,21 +400,21 @@
    "role": "Elder",
    "th": 16,
    "trophies": 19,
-   "donated": 697,
+   "donated": 751,
    "received": 565,
    "league": "Titan League 27",
    "heroes": {
-    "king": 70,
+    "king": 71,
     "queen": 57,
     "warden": 25,
     "champion": 20,
     "prince": 36,
-    "duke": 10
+    "duke": 11
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T15:31:07.460Z",
+   "active": "2026-12-22T15:46:44.852Z",
    "seen": true
   },
   {
@@ -538,8 +538,8 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 168,
-   "received": 114,
+   "donated": 211,
+   "received": 168,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -549,7 +549,7 @@
     "prince": 55,
     "duke": 9
    },
-   "active": "2026-12-22T13:31:12.111Z",
+   "active": "2026-12-22T15:46:44.852Z",
    "seen": true
   },
   {
