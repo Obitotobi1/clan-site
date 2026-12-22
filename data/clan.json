@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:31:12.097Z",
+ "updated": "2026-12-22T12:01:41.438Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T11:31:12.088Z",
+  "at": "2026-12-22T12:01:41.428Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -243,7 +243,7 @@
    "th": 17,
    "trophies": 72,
    "donated": 1534,
-   "received": 2841,
+   "received": 2843,
    "league": "Electro League 32",
    "heroes": {
     "king": 99,
@@ -287,7 +287,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 119,
+   "trophies": 148,
    "donated": 760,
    "received": 1335,
    "league": "Dragon League 30",
@@ -331,7 +331,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 17,
-   "donated": 1176,
+   "donated": 1233,
    "received": 652,
    "league": "Dragon League 28",
    "heroes": {
@@ -345,7 +345,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T16:01:21.203Z",
+   "active": "2026-12-22T12:01:41.429Z",
    "seen": true
   },
   {
@@ -539,7 +539,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 80,
-   "received": 0,
+   "received": 55,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -549,7 +549,7 @@
     "prince": 55,
     "duke": 9
    },
-   "active": "2026-12-22T11:31:12.088Z",
+   "active": "2026-12-22T12:01:41.429Z",
    "seen": true
   },
   {
@@ -754,7 +754,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T11:31:12.088Z",
+   "active": "2026-12-22T12:01:41.429Z",
    "seen": true
   },
   {
@@ -797,7 +797,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T15:01:34.338Z",
+   "active": "2026-12-22T12:01:41.429Z",
    "seen": true
   },
   {
