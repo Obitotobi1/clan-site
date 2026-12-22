@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:31:09.259Z",
+ "updated": "2026-12-22T07:01:28.517Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T06:31:09.245Z",
+  "at": "2026-12-22T07:01:28.506Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -302,7 +302,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T14:31:12.754Z",
+   "active": "2026-12-22T07:01:28.507Z",
    "seen": true
   },
   {
@@ -414,7 +414,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T03:31:15.241Z",
+   "active": "2026-12-22T07:01:28.507Z",
    "seen": true
   },
   {
@@ -422,7 +422,7 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 64,
+   "trophies": 92,
    "donated": 1316,
    "received": 3675,
    "league": "Titan League 26",
@@ -698,7 +698,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 0,
+   "trophies": 26,
    "donated": 99,
    "received": 3139,
    "league": "Golem League 19",
