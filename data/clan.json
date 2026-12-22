@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:01:15.767Z",
+ "updated": "2026-12-22T04:31:08.750Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T04:01:15.753Z",
+  "at": "2026-12-22T04:31:08.736Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -168,6 +168,29 @@
    "seen": true
   },
   {
+   "tag": "#2PQR0YR8Q",
+   "name": "Itachi Uchiha",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 33,
+   "donated": 14835,
+   "received": 1041,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 86,
+    "champion": 56,
+    "prince": 96,
+    "duke": 30
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-22T03:01:21.655Z",
+   "seen": true
+  },
+  {
    "tag": "#2PR8L0LL8",
    "name": "aakhilis",
    "role": "Co-Leader",
@@ -188,29 +211,6 @@
    "wa": 4,
    "wm": 0,
    "active": "2026-12-21T13:01:22.871Z",
-   "seen": true
-  },
-  {
-   "tag": "#2PQR0YR8Q",
-   "name": "Itachi Uchiha",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 22,
-   "donated": 14835,
-   "received": 1041,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 86,
-    "champion": 56,
-    "prince": 96,
-    "duke": 30
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-22T03:01:21.655Z",
    "seen": true
   },
   {
@@ -690,7 +690,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T00:31:09.354Z",
+   "active": "2026-12-22T04:31:08.737Z",
    "seen": true
   },
   {
