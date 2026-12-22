@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T16:31:25.861Z",
+ "updated": "2026-12-22T17:01:30.687Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 38
+  "members": 39
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T16:31:25.850Z",
+  "at": "2026-12-22T17:01:30.673Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -241,7 +241,7 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 72,
+   "trophies": 91,
    "donated": 1534,
    "received": 2843,
    "league": "Electro League 32",
@@ -391,8 +391,28 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T18:01:22.603Z",
+   "active": "2026-12-22T17:01:30.674Z",
    "seen": true
+  },
+  {
+   "tag": "#LRQYLCGYJ",
+   "name": "MD FORHAD",
+   "role": "Member",
+   "th": 17,
+   "trophies": 27,
+   "donated": 57,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 73,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 61,
+    "duke": 6
+   },
+   "active": "2026-12-22T17:01:30.674Z",
+   "seen": false
   },
   {
    "tag": "#8JGLG88L9",
@@ -539,7 +559,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 387,
-   "received": 278,
+   "received": 335,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
