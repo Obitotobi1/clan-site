@@ -1,491 +1,12 @@
 {
- "updated": "2026-12-22T02:31:09.130Z",
+ "updated": "2026-12-22T03:01:21.670Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
   "members": 37
  },
- "war": {
-  "state": "warEnded",
-  "size": 35,
-  "per": 2,
-  "opp": "گرگ مبارز",
-  "prep": "2026-12-19T20:49:32Z",
-  "start": "2026-12-20T19:49:32Z",
-  "end": "2026-12-21T19:49:32Z",
-  "stars": 102,
-  "ostars": 105,
-  "at": "2026-12-22T02:31:09.112Z",
-  "members": [
-   {
-    "tag": "#2PQR0YR8Q",
-    "name": "Itachi Uchiha",
-    "pos": 1,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      88
-     ]
-    ]
-   },
-   {
-    "tag": "#2PR8L0LL8",
-    "name": "aakhilis",
-    "pos": 2,
-    "a": [
-     [
-      2,
-      95
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#2RLP9R8R0",
-    "name": "Naruto Uzumaki",
-    "pos": 3,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#G8YRVQ8UR",
-    "name": "Soumya 2008",
-    "pos": 4,
-    "a": [
-     [
-      2,
-      86
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#Q09URL09Q",
-    "name": "Pain Tendo",
-    "pos": 5,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      94
-     ]
-    ]
-   },
-   {
-    "tag": "#8QGC2QCR",
-    "name": "Obito Uchiha",
-    "pos": 6,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#2RUGCLRV9",
-    "name": "heikak",
-    "pos": 7,
-    "a": [
-     [
-      1,
-      77
-     ],
-     [
-      2,
-      73
-     ]
-    ]
-   },
-   {
-    "tag": "#Q92QCVRQR",
-    "name": "wasim",
-    "pos": 8,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#2UPJQLUQL",
-    "name": "matalu",
-    "pos": 9,
-    "a": [
-     [
-      2,
-      76
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#Q009820CG",
-    "name": "ἶω ᵂᵒˡᶠ 亗",
-    "pos": 10,
-    "a": [
-     [
-      2,
-      87
-     ],
-     [
-      1,
-      90
-     ]
-    ]
-   },
-   {
-    "tag": "#9Q0RQ90P9",
-    "name": "KARAN",
-    "pos": 11,
-    "a": [
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#P082Q990G",
-    "name": "MR RAFI",
-    "pos": 12,
-    "a": [
-     [
-      2,
-      89
-     ],
-     [
-      2,
-      57
-     ]
-    ]
-   },
-   {
-    "tag": "#LRVP28U2Y",
-    "name": "mr. warrior",
-    "pos": 13,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#QURLVQY8L",
-    "name": "SAYED 412",
-    "pos": 14,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#9P9U2LUQC",
-    "name": "N0TIMEFORLOSERS",
-    "pos": 15,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      66
-     ]
-    ]
-   },
-   {
-    "tag": "#Y2VU2R0QQ",
-    "name": "Kakashi Hatake",
-    "pos": 16,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#P2202G89R",
-    "name": "Iron fist",
-    "pos": 17,
-    "a": [
-     [
-      2,
-      74
-     ],
-     [
-      2,
-      99
-     ]
-    ]
-   },
-   {
-    "tag": "#Y22QYC9CL",
-    "name": "Lord Tachanka",
-    "pos": 18,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      85
-     ]
-    ]
-   },
-   {
-    "tag": "#YVUGJ9CLP",
-    "name": "Super star",
-    "pos": 19,
-    "a": []
-   },
-   {
-    "tag": "#L2Y2UVPYG",
-    "name": "ASurAn",
-    "pos": 20,
-    "a": []
-   },
-   {
-    "tag": "#P8CGQGYL8",
-    "name": "Ƭᴏʀɴᴀᴅᴏ³ˣ",
-    "pos": 21,
-    "a": []
-   },
-   {
-    "tag": "#GQ2U8UG08",
-    "name": "Dominic Toretto",
-    "pos": 22,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      90
-     ]
-    ]
-   },
-   {
-    "tag": "#QURRVYL8U",
-    "name": "SONU YADAV | IW",
-    "pos": 23,
-    "a": []
-   },
-   {
-    "tag": "#8JGLG88L9",
-    "name": "Ab Hi",
-    "pos": 24,
-    "a": [
-     [
-      1,
-      89
-     ],
-     [
-      1,
-      47
-     ]
-    ]
-   },
-   {
-    "tag": "#289CQPC2Q",
-    "name": "vin - clawX",
-    "pos": 25,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#P0GGCQL0P",
-    "name": "ÏRŌN FÎ$T4555",
-    "pos": 26,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#LU2C90LR0",
-    "name": "Nagato",
-    "pos": 27,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#2LVYGLPVL",
-    "name": "Madara Uchiha",
-    "pos": 28,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#LP89U9P0C",
-    "name": "Shisui Uchiha",
-    "pos": 29,
-    "a": [
-     [
-      2,
-      68
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#QCY8YQGP8",
-    "name": "IRFANz",
-    "pos": 30,
-    "a": []
-   },
-   {
-    "tag": "#LUPY8RJGG",
-    "name": "Minato Namikaze",
-    "pos": 31,
-    "a": [
-     [
-      2,
-      59
-     ],
-     [
-      2,
-      55
-     ]
-    ]
-   },
-   {
-    "tag": "#QVVJCVYVC",
-    "name": "Tʜɘ Dʌʀĸ Hʋŋtɘʀ",
-    "pos": 32,
-    "a": []
-   },
-   {
-    "tag": "#GRR0CG22V",
-    "name": "los mega",
-    "pos": 33,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      80
-     ]
-    ]
-   },
-   {
-    "tag": "#2C92YCLYL",
-    "name": "HENBA ELANGBAM",
-    "pos": 34,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      1,
-      77
-     ]
-    ]
-   },
-   {
-    "tag": "#Q90C8P00V",
-    "name": "Shikamaru Nara",
-    "pos": 35,
-    "a": [
-     [
-      1,
-      44
-     ]
-    ]
-   }
-  ],
-  "teamSize": 35,
-  "opponent": "گرگ مبارز",
-  "endTime": "20261221T194932.000Z"
- },
+ "war": null,
  "players": [
   {
    "tag": "#G8YRVQ8UR",
@@ -494,7 +15,7 @@
    "th": 19,
    "trophies": 78,
    "donated": 3174,
-   "received": 5757,
+   "received": 5762,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -539,7 +60,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 22,
-   "donated": 14830,
+   "donated": 14835,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -553,7 +74,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T19:31:12.270Z",
+   "active": "2026-12-22T03:01:21.655Z",
    "seen": true
   },
   {
@@ -576,7 +97,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T16:31:11.550Z",
+   "active": "2026-12-22T03:01:21.655Z",
    "seen": true
   },
   {
@@ -757,7 +278,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T02:31:09.113Z",
+   "active": "2026-12-22T03:01:21.655Z",
    "seen": true
   },
   {
@@ -895,7 +416,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-21T19:01:21.468Z",
+   "active": "2026-12-22T03:01:21.655Z",
    "seen": true
   },
   {
