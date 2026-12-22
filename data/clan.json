@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:01:24.821Z",
+ "updated": "2026-12-22T15:31:07.477Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T15:01:24.807Z",
+  "at": "2026-12-22T15:31:07.458Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -172,8 +172,8 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 239,
-   "donated": 3351,
+   "trophies": 261,
+   "donated": 3469,
    "received": 6246,
    "league": "Legend League III",
    "heroes": {
@@ -187,7 +187,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T14:01:36.944Z",
+   "active": "2026-12-22T15:31:07.460Z",
    "seen": true
   },
   {
@@ -312,7 +312,7 @@
    "th": 17,
    "trophies": 31,
    "donated": 20,
-   "received": 324,
+   "received": 442,
    "league": "Dragon League 28",
    "heroes": {
     "king": 93,
@@ -414,7 +414,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T07:31:10.065Z",
+   "active": "2026-12-22T15:31:07.460Z",
    "seen": true
   },
   {
@@ -483,7 +483,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-21T03:01:20.846Z",
+   "active": "2026-12-22T15:31:07.460Z",
    "seen": true
   },
   {
@@ -580,7 +580,7 @@
    "name": "IRFANz",
    "role": "Member",
    "th": 15,
-   "trophies": 234,
+   "trophies": 263,
    "donated": 0,
    "received": 1380,
    "league": "Titan League 25",
@@ -595,7 +595,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-22T15:01:24.808Z",
+   "active": "2026-12-22T15:31:07.460Z",
    "seen": true
   },
   {
@@ -718,7 +718,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 26,
+   "trophies": 34,
    "donated": 99,
    "received": 3139,
    "league": "Golem League 19",
@@ -740,7 +740,7 @@
    "name": "HENBA ELANGBAM",
    "role": "Elder",
    "th": 14,
-   "trophies": 140,
+   "trophies": 169,
    "donated": 254,
    "received": 543,
    "league": "Valkyrie League 15",
