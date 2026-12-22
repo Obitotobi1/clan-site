@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:31:12.125Z",
+ "updated": "2026-12-22T14:01:36.955Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T13:31:12.109Z",
+  "at": "2026-12-22T14:01:36.943Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -145,35 +145,12 @@
  },
  "players": [
   {
-   "tag": "#G8YRVQ8UR",
-   "name": "Soumya 2008",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 239,
-   "donated": 3263,
-   "received": 6158,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 92,
-    "queen": 101,
-    "warden": 76,
-    "champion": 45,
-    "prince": 84,
-    "duke": 25
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-22T13:31:12.111Z",
-   "seen": true
-  },
-  {
    "tag": "#2PR8L0LL8",
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 220,
-   "donated": 11582,
+   "trophies": 299,
+   "donated": 11640,
    "received": 3295,
    "league": "Legend League III",
    "heroes": {
@@ -187,7 +164,30 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T13:31:12.111Z",
+   "active": "2026-12-22T14:01:36.944Z",
+   "seen": true
+  },
+  {
+   "tag": "#G8YRVQ8UR",
+   "name": "Soumya 2008",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 239,
+   "donated": 3351,
+   "received": 6198,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 92,
+    "queen": 101,
+    "warden": 76,
+    "champion": 45,
+    "prince": 84,
+    "duke": 25
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-22T14:01:36.944Z",
    "seen": true
   },
   {
@@ -195,7 +195,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 71,
+   "trophies": 80,
    "donated": 14880,
    "received": 1041,
    "league": "Legend League III",
@@ -553,6 +553,29 @@
    "seen": true
   },
   {
+   "tag": "#QURLVQY8L",
+   "name": "SAYED 412",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 321,
+   "donated": 1055,
+   "received": 1285,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 85,
+    "queen": 85,
+    "warden": 61,
+    "champion": 34,
+    "prince": 56,
+    "duke": 12
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 2,
+   "active": "2026-12-22T14:01:36.944Z",
+   "seen": true
+  },
+  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Member",
@@ -573,29 +596,6 @@
    "wa": 4,
    "wm": 4,
    "active": "2026-12-22T13:31:12.111Z",
-   "seen": true
-  },
-  {
-   "tag": "#QURLVQY8L",
-   "name": "SAYED 412",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 28,
-   "donated": 1015,
-   "received": 1079,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 85,
-    "queen": 85,
-    "warden": 61,
-    "champion": 34,
-    "prince": 56,
-    "duke": 12
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 2,
-   "active": "2026-12-22T10:01:18.818Z",
    "seen": true
   },
   {
@@ -695,8 +695,8 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 0,
-   "donated": 821,
+   "trophies": 30,
+   "donated": 881,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -710,7 +710,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T10:31:08.440Z",
+   "active": "2026-12-22T14:01:36.944Z",
    "seen": true
   },
   {
@@ -740,7 +740,7 @@
    "name": "HENBA ELANGBAM",
    "role": "Elder",
    "th": 14,
-   "trophies": 20,
+   "trophies": 140,
    "donated": 254,
    "received": 543,
    "league": "Valkyrie League 15",
@@ -754,7 +754,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T12:01:41.429Z",
+   "active": "2026-12-22T14:01:36.944Z",
    "seen": true
   },
   {
