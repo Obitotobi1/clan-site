@@ -1,19 +1,155 @@
 {
- "updated": "2026-12-22T03:31:15.251Z",
+ "updated": "2026-12-22T04:01:15.767Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
   "members": 37
  },
- "war": null,
+ "war": {
+  "state": "preparation",
+  "size": 20,
+  "per": 2,
+  "opp": "KATRACHOS H",
+  "prep": "2026-12-22T03:46:03Z",
+  "start": "2026-12-23T02:46:03Z",
+  "end": "2026-12-24T02:46:03Z",
+  "stars": 0,
+  "ostars": 0,
+  "at": "2026-12-22T04:01:15.753Z",
+  "members": [
+   {
+    "tag": "#2PQR0YR8Q",
+    "name": "Itachi Uchiha",
+    "pos": 1,
+    "a": []
+   },
+   {
+    "tag": "#2PR8L0LL8",
+    "name": "aakhilis",
+    "pos": 2,
+    "a": []
+   },
+   {
+    "tag": "#2RLP9R8R0",
+    "name": "Naruto Uzumaki",
+    "pos": 3,
+    "a": []
+   },
+   {
+    "tag": "#G8YRVQ8UR",
+    "name": "Soumya 2008",
+    "pos": 4,
+    "a": []
+   },
+   {
+    "tag": "#Q09URL09Q",
+    "name": "Pain Tendo",
+    "pos": 5,
+    "a": []
+   },
+   {
+    "tag": "#8QGC2QCR",
+    "name": "Obito Uchiha",
+    "pos": 6,
+    "a": []
+   },
+   {
+    "tag": "#2RUGCLRV9",
+    "name": "heikak",
+    "pos": 7,
+    "a": []
+   },
+   {
+    "tag": "#Q92QCVRQR",
+    "name": "wasim",
+    "pos": 8,
+    "a": []
+   },
+   {
+    "tag": "#P082Q990G",
+    "name": "MR RAFI",
+    "pos": 9,
+    "a": []
+   },
+   {
+    "tag": "#9P9U2LUQC",
+    "name": "N0TIMEFORLOSERS",
+    "pos": 10,
+    "a": []
+   },
+   {
+    "tag": "#LCJ9R8RVL",
+    "name": "Arijit",
+    "pos": 11,
+    "a": []
+   },
+   {
+    "tag": "#Y2VU2R0QQ",
+    "name": "Kakashi Hatake",
+    "pos": 12,
+    "a": []
+   },
+   {
+    "tag": "#P2202G89R",
+    "name": "Iron fist",
+    "pos": 13,
+    "a": []
+   },
+   {
+    "tag": "#GQ2U8UG08",
+    "name": "Dominic Toretto",
+    "pos": 14,
+    "a": []
+   },
+   {
+    "tag": "#8JGLG88L9",
+    "name": "Ab Hi",
+    "pos": 15,
+    "a": []
+   },
+   {
+    "tag": "#LU2C90LR0",
+    "name": "Nagato",
+    "pos": 16,
+    "a": []
+   },
+   {
+    "tag": "#LUPY8RJGG",
+    "name": "Minato Namikaze",
+    "pos": 17,
+    "a": []
+   },
+   {
+    "tag": "#GRR0CG22V",
+    "name": "los mega",
+    "pos": 18,
+    "a": []
+   },
+   {
+    "tag": "#2C92YCLYL",
+    "name": "HENBA ELANGBAM",
+    "pos": 19,
+    "a": []
+   },
+   {
+    "tag": "#Q90C8P00V",
+    "name": "Shikamaru Nara",
+    "pos": 20,
+    "a": []
+   }
+  ],
+  "teamSize": 20,
+  "opponent": "KATRACHOS H",
+  "endTime": "20261224T024603.000Z"
+ },
  "players": [
   {
    "tag": "#G8YRVQ8UR",
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 88,
+   "trophies": 125,
    "donated": 3174,
    "received": 5762,
    "league": "Legend League III",
@@ -28,7 +164,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T19:01:21.468Z",
+   "active": "2026-12-22T04:01:15.754Z",
    "seen": true
   },
   {
