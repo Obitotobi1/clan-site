@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:01:24.090Z",
+ "updated": "2026-12-22T21:24:37.434Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T21:01:24.072Z",
+  "at": "2026-12-22T21:24:37.420Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -310,7 +310,7 @@
    "name": "heikak",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 80,
+   "trophies": 120,
    "donated": 1236,
    "received": 652,
    "league": "Dragon League 28",
@@ -325,7 +325,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T21:01:24.074Z",
+   "active": "2026-12-22T21:24:37.421Z",
    "seen": true
   },
   {
@@ -638,7 +638,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-22T19:01:21.556Z",
+   "active": "2026-12-22T21:24:37.421Z",
    "seen": true
   },
   {
