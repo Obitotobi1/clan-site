@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:01:22.609Z",
+ "updated": "2026-12-22T13:31:12.125Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T13:01:22.600Z",
+  "at": "2026-12-22T13:31:12.109Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -149,9 +149,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 208,
-   "donated": 3175,
-   "received": 6069,
+   "trophies": 239,
+   "donated": 3263,
+   "received": 6158,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -164,7 +164,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T12:31:14.794Z",
+   "active": "2026-12-22T13:31:12.111Z",
    "seen": true
   },
   {
@@ -172,8 +172,8 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 105,
-   "donated": 11493,
+   "trophies": 220,
+   "donated": 11582,
    "received": 3295,
    "league": "Legend League III",
    "heroes": {
@@ -187,7 +187,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T13:01:22.601Z",
+   "active": "2026-12-22T13:31:12.111Z",
    "seen": true
   },
   {
@@ -422,22 +422,45 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 92,
-   "donated": 1316,
-   "received": 3675,
+   "trophies": 132,
+   "donated": 1370,
+   "received": 3763,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
     "queen": 95,
     "warden": 71,
-    "champion": 48,
+    "champion": 49,
     "prince": 77,
     "duke": 4
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T07:31:10.065Z",
+   "active": "2026-12-22T13:31:12.111Z",
+   "seen": true
+  },
+  {
+   "tag": "#Y2VU2R0QQ",
+   "name": "Kakashi Hatake",
+   "role": "Elder",
+   "th": 18,
+   "trophies": 29,
+   "donated": 0,
+   "received": 435,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 60,
+    "queen": 62,
+    "warden": 45,
+    "champion": 13,
+    "prince": 43,
+    "duke": 5
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-21T14:31:12.754Z",
    "seen": true
   },
   {
@@ -510,36 +533,13 @@
    "seen": true
   },
   {
-   "tag": "#Y2VU2R0QQ",
-   "name": "Kakashi Hatake",
-   "role": "Elder",
-   "th": 18,
-   "trophies": 0,
-   "donated": 0,
-   "received": 435,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 60,
-    "queen": 62,
-    "warden": 45,
-    "champion": 13,
-    "prince": 43,
-    "duke": 5
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-21T14:31:12.754Z",
-   "seen": true
-  },
-  {
    "tag": "#PJCRRUPLJ",
    "name": "Emperor ABHINAV",
    "role": "Member",
    "th": 17,
    "trophies": 0,
    "donated": 168,
-   "received": 60,
+   "received": 114,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -549,7 +549,7 @@
     "prince": 55,
     "duke": 9
    },
-   "active": "2026-12-22T13:01:22.601Z",
+   "active": "2026-12-22T13:31:12.111Z",
    "seen": true
   },
   {
@@ -562,7 +562,7 @@
    "received": 1380,
    "league": "Titan League 25",
    "heroes": {
-    "king": 81,
+    "king": 82,
     "queen": 85,
     "warden": 60,
     "champion": 31,
@@ -572,7 +572,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-22T10:01:18.818Z",
+   "active": "2026-12-22T13:31:12.111Z",
    "seen": true
   },
   {
@@ -649,7 +649,7 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 140,
+   "trophies": 180,
    "donated": 1980,
    "received": 2160,
    "league": "P.E.K.K.A League 23",
@@ -664,7 +664,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-22T06:01:18.559Z",
+   "active": "2026-12-22T13:31:12.111Z",
    "seen": true
   },
   {
