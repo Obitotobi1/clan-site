@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:01:30.687Z",
+ "updated": "2026-12-22T17:31:11.302Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T17:01:30.673Z",
+  "at": "2026-12-22T17:31:11.288Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -306,6 +306,29 @@
    "seen": true
   },
   {
+   "tag": "#2RUGCLRV9",
+   "name": "heikak",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 40,
+   "donated": 1233,
+   "received": 652,
+   "league": "Dragon League 28",
+   "heroes": {
+    "king": 84,
+    "queen": 96,
+    "warden": 64,
+    "champion": 36,
+    "prince": 65,
+    "duke": 23
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-22T12:01:41.429Z",
+   "seen": true
+  },
+  {
    "tag": "#LCJ9R8RVL",
    "name": "Arijit",
    "role": "Member",
@@ -326,35 +349,12 @@
    "seen": true
   },
   {
-   "tag": "#2RUGCLRV9",
-   "name": "heikak",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 17,
-   "donated": 1233,
-   "received": 652,
-   "league": "Dragon League 28",
-   "heroes": {
-    "king": 84,
-    "queen": 96,
-    "warden": 64,
-    "champion": 36,
-    "prince": 65,
-    "duke": 23
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-22T12:01:41.429Z",
-   "seen": true
-  },
-  {
    "tag": "#9P9U2LUQC",
    "name": "N0TIMEFORLOSERS",
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1794,
+   "donated": 1848,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -368,7 +368,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T16:31:25.850Z",
+   "active": "2026-12-22T17:31:11.289Z",
    "seen": true
   },
   {
@@ -411,8 +411,8 @@
     "prince": 61,
     "duke": 6
    },
-   "active": "2026-12-22T17:01:30.674Z",
-   "seen": false
+   "active": "2026-12-22T17:31:11.289Z",
+   "seen": true
   },
   {
    "tag": "#8JGLG88L9",
@@ -512,7 +512,7 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 2117,
+   "donated": 2120,
    "received": 1886,
    "league": "Titan League 26",
    "heroes": {
@@ -526,7 +526,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T06:01:18.559Z",
+   "active": "2026-12-22T17:31:11.289Z",
    "seen": true
   },
   {
@@ -559,7 +559,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 387,
-   "received": 335,
+   "received": 392,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -569,7 +569,7 @@
     "prince": 55,
     "duke": 9
    },
-   "active": "2026-12-22T16:31:25.850Z",
+   "active": "2026-12-22T17:31:11.289Z",
    "seen": true
   },
   {
@@ -577,7 +577,7 @@
    "name": "SAYED 412",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 481,
+   "trophies": 500,
    "donated": 1055,
    "received": 1285,
    "league": "Titan League 25",
