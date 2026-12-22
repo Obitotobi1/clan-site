@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T10:31:08.454Z",
+ "updated": "2026-12-22T11:01:24.188Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 37
+  "members": 38
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T10:31:08.439Z",
+  "at": "2026-12-22T11:01:24.171Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -151,7 +151,7 @@
    "th": 19,
    "trophies": 150,
    "donated": 3174,
-   "received": 5984,
+   "received": 5999,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -243,7 +243,7 @@
    "th": 17,
    "trophies": 72,
    "donated": 1534,
-   "received": 2761,
+   "received": 2841,
    "league": "Electro League 32",
    "heroes": {
     "king": 99,
@@ -287,8 +287,8 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 28,
-   "donated": 745,
+   "trophies": 119,
+   "donated": 760,
    "received": 1335,
    "league": "Dragon League 30",
    "heroes": {
@@ -302,7 +302,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T09:31:10.637Z",
+   "active": "2026-12-22T11:01:24.172Z",
    "seen": true
   },
   {
@@ -399,7 +399,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 11,
+   "trophies": 19,
    "donated": 697,
    "received": 565,
    "league": "Titan League 27",
@@ -533,6 +533,26 @@
    "seen": true
   },
   {
+   "tag": "#PJCRRUPLJ",
+   "name": "Emperor ABHINAV",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 80,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 85,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 55,
+    "duke": 9
+   },
+   "active": "2026-12-22T11:01:24.172Z",
+   "seen": false
+  },
+  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Member",
@@ -598,7 +618,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-22T10:31:08.440Z",
+   "active": "2026-12-22T11:01:24.172Z",
    "seen": true
   },
   {
