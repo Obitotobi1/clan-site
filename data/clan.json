@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T15:46:44.863Z",
+ "updated": "2026-12-22T16:01:28.321Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 38
+  "members": 39
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T15:46:44.851Z",
+  "at": "2026-12-22T16:01:28.307Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -306,6 +306,26 @@
    "seen": true
   },
   {
+   "tag": "#GQ922P8RQ",
+   "name": "KARISA2",
+   "role": "Member",
+   "th": 17,
+   "trophies": 81,
+   "donated": 1,
+   "received": 88,
+   "league": "Dragon League 29",
+   "heroes": {
+    "king": 69,
+    "queen": 70,
+    "warden": 58,
+    "champion": 35,
+    "prince": 34,
+    "duke": 17
+   },
+   "active": "2026-12-22T16:01:28.308Z",
+   "seen": false
+  },
+  {
    "tag": "#LCJ9R8RVL",
    "name": "Arijit",
    "role": "Member",
@@ -538,8 +558,8 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 211,
-   "received": 168,
+   "donated": 299,
+   "received": 169,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -549,7 +569,7 @@
     "prince": 55,
     "duke": 9
    },
-   "active": "2026-12-22T15:46:44.852Z",
+   "active": "2026-12-22T16:01:28.308Z",
    "seen": true
   },
   {
@@ -687,7 +707,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-20T15:01:31.755Z",
+   "active": "2026-12-22T16:01:28.308Z",
    "seen": true
   },
   {
