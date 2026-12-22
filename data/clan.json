@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:01:28.517Z",
+ "updated": "2026-12-22T07:31:10.076Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-22T07:01:28.506Z",
+  "at": "2026-12-22T07:31:10.065Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -172,7 +172,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 54,
+   "trophies": 71,
    "donated": 14840,
    "received": 1041,
    "league": "Legend League III",
@@ -414,7 +414,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T07:01:28.507Z",
+   "active": "2026-12-22T07:31:10.065Z",
    "seen": true
   },
   {
@@ -437,7 +437,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T06:01:18.559Z",
+   "active": "2026-12-22T07:31:10.065Z",
    "seen": true
   },
   {
@@ -533,6 +533,29 @@
    "seen": true
   },
   {
+   "tag": "#QCY8YQGP8",
+   "name": "IRFANz",
+   "role": "Member",
+   "th": 15,
+   "trophies": 39,
+   "donated": 0,
+   "received": 1380,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 81,
+    "queen": 85,
+    "warden": 60,
+    "champion": 30,
+    "prince": 50,
+    "duke": 2
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 4,
+   "active": "2026-12-21T15:01:34.338Z",
+   "seen": true
+  },
+  {
    "tag": "#QURLVQY8L",
    "name": "SAYED 412",
    "role": "Co-Leader",
@@ -553,29 +576,6 @@
    "wa": 4,
    "wm": 2,
    "active": "2026-12-22T03:01:21.655Z",
-   "seen": true
-  },
-  {
-   "tag": "#QCY8YQGP8",
-   "name": "IRFANz",
-   "role": "Member",
-   "th": 15,
-   "trophies": 26,
-   "donated": 0,
-   "received": 1380,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 81,
-    "queen": 85,
-    "warden": 60,
-    "champion": 30,
-    "prince": 50,
-    "duke": 2
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 4,
-   "active": "2026-12-21T15:01:34.338Z",
    "seen": true
   },
   {
@@ -734,7 +734,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T17:01:27.679Z",
+   "active": "2026-12-22T07:31:10.065Z",
    "seen": true
   },
   {
