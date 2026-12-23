@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:01:24.826Z",
+ "updated": "2026-12-23T17:31:08.998Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 45,
+  "stars": 57,
   "ostars": 38,
-  "at": "2026-12-23T17:01:24.816Z",
+  "at": "2026-12-23T17:31:08.988Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -73,7 +73,16 @@
     "tag": "#Q09URL09Q",
     "name": "Pain Tendo",
     "pos": 5,
-    "a": []
+    "a": [
+     [
+      2,
+      82
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#8QGC2QCR",
@@ -85,13 +94,31 @@
     "tag": "#2RUGCLRV9",
     "name": "heikak",
     "pos": 7,
-    "a": []
+    "a": [
+     [
+      2,
+      84
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q92QCVRQR",
     "name": "wasim",
     "pos": 8,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P082Q990G",
@@ -133,7 +160,16 @@
     "tag": "#Y2VU2R0QQ",
     "name": "Kakashi Hatake",
     "pos": 12,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P2202G89R",
@@ -254,6 +290,29 @@
  },
  "players": [
   {
+   "tag": "#2PR8L0LL8",
+   "name": "aakhilis",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 530,
+   "donated": 12341,
+   "received": 3601,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 110,
+    "warden": 85,
+    "champion": 52,
+    "prince": 64,
+    "duke": 19
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-23T17:31:08.989Z",
+   "seen": true
+  },
+  {
    "tag": "#G8YRVQ8UR",
    "name": "Soumya 2008",
    "role": "Co-Leader",
@@ -277,35 +336,12 @@
    "seen": true
   },
   {
-   "tag": "#2PR8L0LL8",
-   "name": "aakhilis",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 320,
-   "donated": 12341,
-   "received": 3477,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 110,
-    "warden": 85,
-    "champion": 52,
-    "prince": 64,
-    "duke": 19
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-23T16:01:21.299Z",
-   "seen": true
-  },
-  {
    "tag": "#2PQR0YR8Q",
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
    "trophies": 222,
-   "donated": 15220,
+   "donated": 15343,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -319,7 +355,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T17:01:24.816Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -362,7 +398,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T08:31:11.237Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -431,7 +467,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T06:31:11.028Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -454,7 +490,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T16:29:09.514Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -483,7 +519,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1966,
+   "donated": 1967,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -497,7 +533,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T17:01:24.816Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -632,7 +668,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T14:31:12.754Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -767,7 +803,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T17:01:24.816Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -1100,7 +1136,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-21T15:31:11.850Z",
+   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
