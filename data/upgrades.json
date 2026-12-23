@@ -1,4 +1,7 @@
-{"updated":"2026-12-23T13:31:10.740Z","events":[{"t":"2026-12-23T12:31:12.868Z","tag":"#9P9U2LUQC","n":"N0TIMEFORLOSERS","c":"troop","v":"home","i":"Dragon Rider","k":"up","f":3,"l":5},
+{"updated":"2026-12-23T14:01:26.227Z","events":[{"t":"2026-12-23T14:01:26.227Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Diggy","k":"up","f":14,"l":15},
+{"t":"2026-12-23T14:01:26.227Z","tag":"#2RUGCLRV9","n":"heikak","c":"troop","v":"home","i":"Super Wall Breaker","k":"new","l":1},
+{"t":"2026-12-23T14:01:26.227Z","tag":"#2RUGCLRV9","n":"heikak","c":"boost","v":"home","i":"Super Wizard","k":"boost"},
+{"t":"2026-12-23T12:31:12.868Z","tag":"#9P9U2LUQC","n":"N0TIMEFORLOSERS","c":"troop","v":"home","i":"Dragon Rider","k":"up","f":3,"l":5},
 {"t":"2026-12-23T12:31:12.868Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":6,"l":7},
 {"t":"2026-12-23T12:31:12.868Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"boost","v":"home","i":"Super Wizard","k":"boost"},
 {"t":"2026-12-23T12:31:12.868Z","tag":"#P2202G89R","n":"Iron fist","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":4,"l":5},
