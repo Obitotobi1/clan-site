@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:31:09.454Z",
+ "updated": "2026-12-23T10:01:18.726Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
   "stars": 29,
-  "ostars": 16,
-  "at": "2026-12-23T09:31:09.442Z",
+  "ostars": 22,
+  "at": "2026-12-23T10:01:18.717Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -159,7 +159,12 @@
     "tag": "#LUPY8RJGG",
     "name": "Minato Namikaze",
     "pos": 17,
-    "a": []
+    "a": [
+     [
+      2,
+      82
+     ]
+    ]
    },
    {
     "tag": "#GRR0CG22V",
@@ -241,7 +246,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 308,
-   "donated": 12257,
+   "donated": 12340,
    "received": 3355,
    "league": "Legend League III",
    "heroes": {
@@ -255,7 +260,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T09:31:09.443Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
@@ -431,12 +436,12 @@
     "warden": 58,
     "champion": 37,
     "prince": 55,
-    "duke": 10
+    "duke": 12
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T17:31:11.289Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
@@ -683,7 +688,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-22T23:31:11.446Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
@@ -729,7 +734,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 3,
-   "active": "2026-12-22T22:01:20.951Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
@@ -798,7 +803,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T04:31:10.323Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
@@ -808,7 +813,7 @@
    "th": 15,
    "trophies": 34,
    "donated": 99,
-   "received": 3190,
+   "received": 3273,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -820,7 +825,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-23T08:01:22.070Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
@@ -842,7 +847,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T09:01:21.502Z",
+   "active": "2026-12-23T10:01:18.718Z",
    "seen": true
   },
   {
