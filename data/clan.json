@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:01:21.515Z",
+ "updated": "2026-12-23T09:31:09.454Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 27,
+  "stars": 29,
   "ostars": 16,
-  "at": "2026-12-23T09:01:21.501Z",
+  "at": "2026-12-23T09:31:09.442Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -85,7 +85,12 @@
     "tag": "#9P9U2LUQC",
     "name": "N0TIMEFORLOSERS",
     "pos": 10,
-    "a": []
+    "a": [
+     [
+      1,
+      63
+     ]
+    ]
    },
    {
     "tag": "#LCJ9R8RVL",
@@ -122,6 +127,10 @@
      [
       3,
       100
+     ],
+     [
+      1,
+      91
      ]
     ]
    },
@@ -210,7 +219,7 @@
    "th": 19,
    "trophies": 324,
    "donated": 3504,
-   "received": 6603,
+   "received": 6690,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -232,7 +241,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 308,
-   "donated": 11932,
+   "donated": 12257,
    "received": 3355,
    "league": "Legend League III",
    "heroes": {
@@ -246,7 +255,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T09:01:21.502Z",
+   "active": "2026-12-23T09:31:09.443Z",
    "seen": true
   },
   {
@@ -497,6 +506,29 @@
    "seen": true
   },
   {
+   "tag": "#GQ2U8UG08",
+   "name": "Dominic Toretto",
+   "role": "Member",
+   "th": 18,
+   "trophies": 240,
+   "donated": 9,
+   "received": 6402,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 53,
+    "queen": 34,
+    "warden": 7,
+    "champion": 7,
+    "prince": 41,
+    "duke": 4
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-23T09:31:09.443Z",
+   "seen": true
+  },
+  {
    "tag": "#P2202G89R",
    "name": "Iron fist",
    "role": "Co-Leader",
@@ -586,29 +618,6 @@
    "wa": 4,
    "wm": 0,
    "active": "2026-12-23T05:01:23.836Z",
-   "seen": true
-  },
-  {
-   "tag": "#GQ2U8UG08",
-   "name": "Dominic Toretto",
-   "role": "Member",
-   "th": 18,
-   "trophies": 0,
-   "donated": 9,
-   "received": 6164,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 53,
-    "queen": 34,
-    "warden": 7,
-    "champion": 7,
-    "prince": 41,
-    "duke": 4
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-23T09:01:21.502Z",
    "seen": true
   },
   {
