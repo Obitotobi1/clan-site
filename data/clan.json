@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:01:26.235Z",
+ "updated": "2026-12-23T14:31:08.693Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
   "stars": 35,
-  "ostars": 32,
-  "at": "2026-12-23T14:01:26.226Z",
+  "ostars": 38,
+  "at": "2026-12-23T14:31:08.677Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -263,7 +263,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 308,
+   "trophies": 320,
    "donated": 12340,
    "received": 3355,
    "league": "Legend League III",
@@ -446,7 +446,7 @@
    "th": 17,
    "trophies": 69,
    "donated": 20,
-   "received": 618,
+   "received": 736,
    "league": "Dragon League 28",
    "heroes": {
     "king": 93,
@@ -456,7 +456,7 @@
     "prince": 56,
     "duke": 20
    },
-   "active": "2026-12-23T12:31:12.868Z",
+   "active": "2026-12-23T14:31:08.678Z",
    "seen": true
   },
   {
@@ -511,7 +511,7 @@
    "role": "Elder",
    "th": 16,
    "trophies": 38,
-   "donated": 751,
+   "donated": 753,
    "received": 565,
    "league": "Titan League 27",
    "heroes": {
@@ -525,7 +525,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T11:31:10.770Z",
+   "active": "2026-12-23T14:31:08.678Z",
    "seen": true
   },
   {
@@ -711,7 +711,7 @@
    "name": "IRFANz",
    "role": "Member",
    "th": 15,
-   "trophies": 277,
+   "trophies": 295,
    "donated": 0,
    "received": 1380,
    "league": "Titan League 25",
@@ -872,7 +872,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 186,
-   "donated": 254,
+   "donated": 370,
    "received": 543,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -885,7 +885,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T10:31:10.519Z",
+   "active": "2026-12-23T14:31:08.678Z",
    "seen": true
   },
   {
