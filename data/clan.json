@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:01:18.174Z",
+ "updated": "2026-12-23T15:31:08.467Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 35,
   "ostars": 38,
-  "at": "2026-12-23T15:01:18.138Z",
+  "at": "2026-12-23T15:31:08.451Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -310,7 +310,7 @@
    "role": "Member",
    "th": 19,
    "trophies": 0,
-   "donated": 0,
+   "donated": 119,
    "received": 0,
    "league": "Electro League 33",
    "heroes": {
@@ -321,8 +321,8 @@
     "prince": 70,
     "duke": 19
    },
-   "active": "2026-12-23T12:31:12.868Z",
-   "seen": false
+   "active": "2026-12-23T15:31:08.452Z",
+   "seen": true
   },
   {
    "tag": "#Q09URL09Q",
@@ -352,7 +352,7 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 182,
+   "trophies": 190,
    "donated": 1534,
    "received": 2931,
    "league": "Electro League 32",
@@ -377,7 +377,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 4283,
-   "received": 1166,
+   "received": 1285,
    "league": "Electro League 32",
    "heroes": {
     "king": 75,
@@ -479,7 +479,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T13:31:10.740Z",
+   "active": "2026-12-23T15:31:08.452Z",
    "seen": true
   },
   {
@@ -525,7 +525,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T14:31:08.678Z",
+   "active": "2026-12-23T15:31:08.452Z",
    "seen": true
   },
   {
