@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:31:10.782Z",
+ "updated": "2026-12-23T12:01:30.728Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 30,
+  "stars": 33,
   "ostars": 26,
-  "at": "2026-12-23T11:31:10.769Z",
+  "at": "2026-12-23T12:01:30.715Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -96,7 +96,12 @@
     "tag": "#LCJ9R8RVL",
     "name": "Arijit",
     "pos": 11,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Y2VU2R0QQ",
@@ -413,17 +418,17 @@
    "th": 17,
    "trophies": 40,
    "donated": 20,
-   "received": 442,
+   "received": 530,
    "league": "Dragon League 28",
    "heroes": {
     "king": 93,
     "queen": 92,
     "warden": 73,
-    "champion": 49,
+    "champion": 50,
     "prince": 56,
     "duke": 20
    },
-   "active": "2026-12-23T07:31:21.535Z",
+   "active": "2026-12-23T12:01:30.716Z",
    "seen": true
   },
   {
@@ -432,7 +437,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1848,
+   "donated": 1936,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -446,7 +451,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T10:01:18.718Z",
+   "active": "2026-12-23T12:01:30.716Z",
    "seen": true
   },
   {
@@ -512,7 +517,7 @@
     "prince": 61,
     "duke": 6
    },
-   "active": "2026-12-23T06:01:32.749Z",
+   "active": "2026-12-23T12:01:30.716Z",
    "seen": true
   },
   {
@@ -627,7 +632,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T05:01:23.836Z",
+   "active": "2026-12-23T12:01:30.716Z",
    "seen": true
   },
   {
