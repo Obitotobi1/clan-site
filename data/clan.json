@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:01:35.795Z",
+ "updated": "2026-12-23T19:31:22.537Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 57,
+  "stars": 59,
   "ostars": 38,
-  "at": "2026-12-23T19:01:35.784Z",
+  "at": "2026-12-23T19:31:22.526Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -97,7 +97,16 @@
     "tag": "#8QGC2QCR",
     "name": "Obito Uchiha",
     "pos": 6,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RUGCLRV9",
@@ -368,6 +377,29 @@
    "seen": true
   },
   {
+   "tag": "#Q09URL09Q",
+   "name": "Pain Tendo",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 40,
+   "donated": 1061,
+   "received": 3143,
+   "league": "Electro League 33",
+   "heroes": {
+    "king": 60,
+    "queen": 75,
+    "warden": 53,
+    "champion": 20,
+    "prince": 51,
+    "duke": 19
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-23T19:31:22.527Z",
+   "seen": true
+  },
+  {
    "tag": "#QPGQCCYCQ",
    "name": "let me win",
    "role": "Elder",
@@ -385,29 +417,6 @@
     "duke": 19
    },
    "active": "2026-12-23T15:31:08.452Z",
-   "seen": true
-  },
-  {
-   "tag": "#Q09URL09Q",
-   "name": "Pain Tendo",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 1061,
-   "received": 3143,
-   "league": "Electro League 33",
-   "heroes": {
-    "king": 60,
-    "queen": 75,
-    "warden": 53,
-    "champion": 20,
-    "prince": 51,
-    "duke": 18
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -453,7 +462,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T16:01:21.299Z",
+   "active": "2026-12-23T19:31:22.527Z",
    "seen": true
   },
   {
@@ -542,7 +551,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T19:01:35.785Z",
+   "active": "2026-12-23T19:31:22.527Z",
    "seen": true
   },
   {
