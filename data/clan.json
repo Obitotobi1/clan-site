@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:41:54.122Z",
+ "updated": "2026-12-23T02:01:30.773Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-23T01:41:54.105Z",
+  "at": "2026-12-23T02:01:30.756Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -395,6 +395,29 @@
    "seen": true
   },
   {
+   "tag": "#8JGLG88L9",
+   "name": "Ab Hi",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 38,
+   "donated": 751,
+   "received": 565,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 71,
+    "queen": 57,
+    "warden": 25,
+    "champion": 20,
+    "prince": 36,
+    "duke": 11
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-23T02:01:30.757Z",
+   "seen": true
+  },
+  {
    "tag": "#LRQYLCGYJ",
    "name": "MD FORHAD",
    "role": "Member",
@@ -412,29 +435,6 @@
     "duke": 6
    },
    "active": "2026-12-22T19:01:21.556Z",
-   "seen": true
-  },
-  {
-   "tag": "#8JGLG88L9",
-   "name": "Ab Hi",
-   "role": "Elder",
-   "th": 16,
-   "trophies": 19,
-   "donated": 751,
-   "received": 565,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 71,
-    "queen": 57,
-    "warden": 25,
-    "champion": 20,
-    "prince": 36,
-    "duke": 11
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-23T01:31:07.721Z",
    "seen": true
   },
   {
