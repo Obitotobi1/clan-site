@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:31:13.841Z",
+ "updated": "2026-12-23T17:01:24.826Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,15 +14,24 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 40,
+  "stars": 45,
   "ostars": 38,
-  "at": "2026-12-23T16:31:13.827Z",
+  "at": "2026-12-23T17:01:24.816Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
     "name": "Itachi Uchiha",
     "pos": 1,
-    "a": []
+    "a": [
+     [
+      2,
+      92
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2PR8L0LL8",
@@ -295,7 +304,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 186,
+   "trophies": 222,
    "donated": 15220,
    "received": 1041,
    "league": "Legend League III",
@@ -310,7 +319,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T16:29:09.514Z",
+   "active": "2026-12-23T17:01:24.816Z",
    "seen": true
   },
   {
@@ -453,7 +462,7 @@
    "name": "Arijit",
    "role": "Member",
    "th": 17,
-   "trophies": 69,
+   "trophies": 98,
    "donated": 20,
    "received": 736,
    "league": "Dragon League 28",
@@ -488,7 +497,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T16:29:09.514Z",
+   "active": "2026-12-23T17:01:24.816Z",
    "seen": true
   },
   {
@@ -534,7 +543,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-22T17:01:30.674Z",
+   "active": "2026-12-23T17:01:24.816Z",
    "seen": true
   },
   {
@@ -669,7 +678,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T16:31:13.828Z",
+   "active": "2026-12-23T17:01:24.816Z",
    "seen": true
   },
   {
@@ -758,7 +767,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T15:01:18.145Z",
+   "active": "2026-12-23T17:01:24.816Z",
    "seen": true
   },
   {
