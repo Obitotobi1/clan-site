@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T12:01:30.728Z",
+ "updated": "2026-12-23T12:31:12.882Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 39
+  "members": 40
  },
  "war": {
   "state": "inWar",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 33,
+  "stars": 35,
   "ostars": 26,
-  "at": "2026-12-23T12:01:30.715Z",
+  "at": "2026-12-23T12:31:12.867Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -97,6 +97,10 @@
     "name": "Arijit",
     "pos": 11,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -297,6 +301,26 @@
    "seen": true
   },
   {
+   "tag": "#QPGQCCYCQ",
+   "name": "let me win",
+   "role": "Member",
+   "th": 19,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Electro League 33",
+   "heroes": {
+    "king": 77,
+    "queen": 107,
+    "warden": 79,
+    "champion": 55,
+    "prince": 70,
+    "duke": 19
+   },
+   "active": "2026-12-23T12:31:12.868Z",
+   "seen": false
+  },
+  {
    "tag": "#Q09URL09Q",
    "name": "Pain Tendo",
    "role": "Co-Leader",
@@ -324,7 +348,7 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 161,
+   "trophies": 182,
    "donated": 1534,
    "received": 2931,
    "league": "Electro League 32",
@@ -394,7 +418,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 129,
-   "donated": 1236,
+   "donated": 1237,
    "received": 652,
    "league": "Dragon League 28",
    "heroes": {
@@ -408,7 +432,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T11:01:22.507Z",
+   "active": "2026-12-23T12:31:12.868Z",
    "seen": true
   },
   {
@@ -416,9 +440,9 @@
    "name": "Arijit",
    "role": "Member",
    "th": 17,
-   "trophies": 40,
+   "trophies": 69,
    "donated": 20,
-   "received": 530,
+   "received": 618,
    "league": "Dragon League 28",
    "heroes": {
     "king": 93,
@@ -428,7 +452,7 @@
     "prince": 56,
     "duke": 20
    },
-   "active": "2026-12-23T12:01:30.716Z",
+   "active": "2026-12-23T12:31:12.868Z",
    "seen": true
   },
   {
@@ -437,7 +461,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1936,
+   "donated": 1966,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -451,7 +475,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T12:01:30.716Z",
+   "active": "2026-12-23T12:31:12.868Z",
    "seen": true
   },
   {
@@ -506,7 +530,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 27,
-   "donated": 78,
+   "donated": 189,
    "received": 0,
    "league": "Titan League 27",
    "heroes": {
@@ -515,9 +539,9 @@
     "warden": 75,
     "champion": 50,
     "prince": 61,
-    "duke": 6
+    "duke": 7
    },
-   "active": "2026-12-23T12:01:30.716Z",
+   "active": "2026-12-23T12:31:12.868Z",
    "seen": true
   },
   {
@@ -558,12 +582,12 @@
     "warden": 71,
     "champion": 49,
     "prince": 77,
-    "duke": 4
+    "duke": 5
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T07:01:24.014Z",
+   "active": "2026-12-23T12:31:12.868Z",
    "seen": true
   },
   {
@@ -619,7 +643,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 2223,
-   "received": 1941,
+   "received": 1995,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -632,7 +656,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T12:01:30.716Z",
+   "active": "2026-12-23T12:31:12.868Z",
    "seen": true
   },
   {
