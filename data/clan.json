@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:31:08.467Z",
+ "updated": "2026-12-23T16:01:21.312Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 35,
+  "stars": 40,
   "ostars": 38,
-  "at": "2026-12-23T15:31:08.451Z",
+  "at": "2026-12-23T16:01:21.298Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -28,7 +28,16 @@
     "tag": "#2PR8L0LL8",
     "name": "aakhilis",
     "pos": 2,
-    "a": []
+    "a": [
+     [
+      2,
+      99
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RLP9R8R0",
@@ -240,9 +249,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 324,
+   "trophies": 352,
    "donated": 3504,
-   "received": 6690,
+   "received": 6691,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -255,7 +264,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T11:01:22.507Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
@@ -264,8 +273,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 320,
-   "donated": 12340,
-   "received": 3355,
+   "donated": 12341,
+   "received": 3472,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -273,12 +282,12 @@
     "warden": 85,
     "champion": 52,
     "prince": 64,
-    "duke": 18
+    "duke": 19
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T14:01:26.227Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
@@ -286,7 +295,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 172,
+   "trophies": 186,
    "donated": 15215,
    "received": 1041,
    "league": "Legend League III",
@@ -376,7 +385,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 4283,
+   "donated": 4400,
    "received": 1285,
    "league": "Electro League 32",
    "heroes": {
@@ -390,7 +399,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T15:01:18.145Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
@@ -483,6 +492,29 @@
    "seen": true
   },
   {
+   "tag": "#8JGLG88L9",
+   "name": "Ab Hi",
+   "role": "Elder",
+   "th": 16,
+   "trophies": 160,
+   "donated": 753,
+   "received": 565,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 71,
+    "queen": 57,
+    "warden": 26,
+    "champion": 21,
+    "prince": 36,
+    "duke": 11
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-23T16:01:21.299Z",
+   "seen": true
+  },
+  {
    "tag": "#P082Q990G",
    "name": "MR RAFI",
    "role": "Member",
@@ -503,29 +535,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-22T17:01:30.674Z",
-   "seen": true
-  },
-  {
-   "tag": "#8JGLG88L9",
-   "name": "Ab Hi",
-   "role": "Elder",
-   "th": 16,
-   "trophies": 38,
-   "donated": 753,
-   "received": 565,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 71,
-    "queen": 57,
-    "warden": 25,
-    "champion": 20,
-    "prince": 36,
-    "duke": 11
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-23T15:31:08.452Z",
    "seen": true
   },
   {
@@ -678,9 +687,9 @@
     "warden": 75,
     "champion": 50,
     "prince": 55,
-    "duke": 9
+    "duke": 10
    },
-   "active": "2026-12-23T07:31:21.535Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
@@ -818,7 +827,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-23T11:31:10.770Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
@@ -863,7 +872,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-23T10:01:18.718Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
@@ -885,7 +894,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T14:31:08.678Z",
+   "active": "2026-12-23T16:01:21.299Z",
    "seen": true
   },
   {
