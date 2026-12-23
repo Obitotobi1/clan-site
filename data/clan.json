@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:31:21.544Z",
+ "updated": "2026-12-23T08:01:22.082Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-22T03:46:03Z",
   "start": "2026-12-23T02:46:03Z",
   "end": "2026-12-24T02:46:03Z",
-  "stars": 18,
+  "stars": 24,
   "ostars": 16,
-  "at": "2026-12-23T07:31:21.534Z",
+  "at": "2026-12-23T08:01:22.069Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -41,6 +41,10 @@
     "name": "Soumya 2008",
     "pos": 4,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -147,7 +151,16 @@
     "tag": "#GRR0CG22V",
     "name": "los mega",
     "pos": 18,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      2,
+      71
+     ]
+    ]
    },
    {
     "tag": "#2C92YCLYL",
@@ -191,8 +204,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 308,
-   "donated": 11643,
-   "received": 3295,
+   "donated": 11813,
+   "received": 3355,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -205,7 +218,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T07:31:21.535Z",
+   "active": "2026-12-23T08:01:22.070Z",
    "seen": true
   },
   {
@@ -214,8 +227,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 294,
-   "donated": 3469,
-   "received": 6512,
+   "donated": 3504,
+   "received": 6601,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -228,7 +241,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T04:31:10.323Z",
+   "active": "2026-12-23T08:01:22.070Z",
    "seen": true
   },
   {
@@ -237,7 +250,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 155,
-   "donated": 15101,
+   "donated": 15215,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -251,7 +264,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T07:01:24.014Z",
+   "active": "2026-12-23T08:01:22.070Z",
    "seen": true
   },
   {
@@ -274,7 +287,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T05:01:19.878Z",
+   "active": "2026-12-23T08:01:22.070Z",
    "seen": true
   },
   {
@@ -577,7 +590,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 9,
-   "received": 5926,
+   "received": 6045,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -590,7 +603,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-22T06:01:18.559Z",
+   "active": "2026-12-23T08:01:22.070Z",
    "seen": true
   },
   {
@@ -781,7 +794,7 @@
    "th": 15,
    "trophies": 34,
    "donated": 99,
-   "received": 3139,
+   "received": 3190,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -793,7 +806,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-22T20:31:12.612Z",
+   "active": "2026-12-23T08:01:22.070Z",
    "seen": true
   },
   {
