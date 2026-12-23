@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:31:08.998Z",
+ "updated": "2026-12-23T18:01:23.395Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 57,
   "ostars": 38,
-  "at": "2026-12-23T17:31:08.988Z",
+  "at": "2026-12-23T18:01:23.382Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -52,7 +52,16 @@
     "tag": "#2RLP9R8R0",
     "name": "Naruto Uzumaki",
     "pos": 3,
-    "a": []
+    "a": [
+     [
+      2,
+      78
+     ],
+     [
+      2,
+      84
+     ]
+    ]
    },
    {
     "tag": "#G8YRVQ8UR",
@@ -296,7 +305,7 @@
    "th": 19,
    "trophies": 530,
    "donated": 12341,
-   "received": 3601,
+   "received": 3725,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -309,7 +318,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T17:31:08.989Z",
+   "active": "2026-12-23T18:01:23.383Z",
    "seen": true
   },
   {
@@ -319,7 +328,7 @@
    "th": 19,
    "trophies": 352,
    "donated": 3504,
-   "received": 6691,
+   "received": 6761,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -341,7 +350,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 222,
-   "donated": 15343,
+   "donated": 15466,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -355,7 +364,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T17:31:08.989Z",
+   "active": "2026-12-23T18:01:23.383Z",
    "seen": true
   },
   {
@@ -467,7 +476,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T17:31:08.989Z",
+   "active": "2026-12-23T18:01:23.383Z",
    "seen": true
   },
   {
@@ -519,7 +528,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 1967,
+   "donated": 1968,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -533,7 +542,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T17:31:08.989Z",
+   "active": "2026-12-23T18:01:23.383Z",
    "seen": true
   },
   {
@@ -789,7 +798,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 340,
+   "donated": 410,
    "received": 467,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -798,12 +807,12 @@
     "warden": 40,
     "champion": 28,
     "prince": 51,
-    "duke": 15
+    "duke": 16
    },
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T17:31:08.989Z",
+   "active": "2026-12-23T18:01:23.383Z",
    "seen": true
   },
   {
