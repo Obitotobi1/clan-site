@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:31:09.091Z",
+ "updated": "2026-12-23T19:01:35.795Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 57,
   "ostars": 38,
-  "at": "2026-12-23T18:31:09.077Z",
+  "at": "2026-12-23T19:01:35.784Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -328,7 +328,7 @@
    "th": 19,
    "trophies": 379,
    "donated": 3504,
-   "received": 6831,
+   "received": 6850,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -341,7 +341,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T18:31:09.078Z",
+   "active": "2026-12-23T19:01:35.785Z",
    "seen": true
   },
   {
@@ -350,7 +350,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 222,
-   "donated": 15466,
+   "donated": 15485,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -364,7 +364,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T18:01:23.383Z",
+   "active": "2026-12-23T19:01:35.785Z",
    "seen": true
   },
   {
@@ -526,7 +526,7 @@
    "tag": "#9P9U2LUQC",
    "name": "N0TIMEFORLOSERS",
    "role": "Elder",
-   "th": 17,
+   "th": 18,
    "trophies": 0,
    "donated": 2038,
    "received": 118,
@@ -537,12 +537,12 @@
     "warden": 58,
     "champion": 37,
     "prince": 55,
-    "duke": 12
+    "duke": 13
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T18:31:09.078Z",
+   "active": "2026-12-23T19:01:35.785Z",
    "seen": true
   },
   {
@@ -789,7 +789,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-23T18:31:09.078Z",
+   "active": "2026-12-23T19:01:35.785Z",
    "seen": true
   },
   {
@@ -812,7 +812,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T18:31:09.078Z",
+   "active": "2026-12-23T19:01:35.785Z",
    "seen": true
   },
   {
