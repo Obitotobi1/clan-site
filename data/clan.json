@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:01:22.601Z",
+ "updated": "2026-12-24T02:31:03.795Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 59,
   "ostars": 60,
-  "at": "2026-12-24T02:01:22.592Z",
+  "at": "2026-12-24T02:31:03.774Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -359,7 +359,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 222,
-   "donated": 15485,
+   "donated": 15540,
    "received": 1041,
    "league": "Legend League III",
    "heroes": {
@@ -373,7 +373,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T19:01:35.785Z",
+   "active": "2026-12-24T02:31:03.776Z",
    "seen": true
   },
   {
@@ -559,7 +559,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 160,
+   "trophies": 169,
    "donated": 753,
    "received": 565,
    "league": "Titan League 27",
@@ -574,7 +574,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T16:01:21.299Z",
+   "active": "2026-12-24T02:31:03.776Z",
    "seen": true
   },
   {
@@ -719,7 +719,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 2223,
-   "received": 2030,
+   "received": 2085,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
