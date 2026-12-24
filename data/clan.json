@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T08:01:22.622Z",
+ "updated": "2026-12-24T08:31:09.255Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 41
+  "members": 39
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-24T08:01:22.604Z",
+  "at": "2026-12-24T08:31:09.245Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -202,8 +202,8 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 400,
-   "donated": 3504,
+   "trophies": 480,
+   "donated": 3505,
    "received": 6939,
    "league": "Legend League III",
    "heroes": {
@@ -217,7 +217,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T08:01:22.605Z",
+   "active": "2026-12-24T08:31:09.246Z",
    "seen": true
   },
   {
@@ -338,7 +338,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 469,
-   "donated": 883,
+   "donated": 937,
    "received": 1335,
    "league": "Dragon League 30",
    "heroes": {
@@ -352,7 +352,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T08:01:22.605Z",
+   "active": "2026-12-24T08:31:09.246Z",
    "seen": true
   },
   {
@@ -444,30 +444,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-24T06:31:10.065Z",
-   "seen": true
-  },
-  {
-   "tag": "#P082Q990G",
-   "name": "MR RAFI",
-   "role": "Member",
-   "th": 17,
-   "trophies": 110,
-   "donated": 64,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 94,
-    "queen": 98,
-    "warden": 75,
-    "champion": 45,
-    "prince": 50,
-    "duke": 11
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 2,
-   "active": "2026-12-24T01:31:07.620Z",
+   "active": "2026-12-24T08:31:09.246Z",
    "seen": true
   },
   {
@@ -560,29 +537,6 @@
    "seen": true
   },
   {
-   "tag": "#LRVP28U2Y",
-   "name": "mr. warrior",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 120,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 75,
-    "queen": 72,
-    "warden": 61,
-    "champion": 46,
-    "prince": 73,
-    "duke": 17
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 0,
-   "active": "2026-12-24T06:01:23.631Z",
-   "seen": true
-  },
-  {
    "tag": "#2UPJQLUQL",
    "name": "matalu",
    "role": "Co-Leader",
@@ -612,7 +566,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 387,
-   "received": 451,
+   "received": 506,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -622,7 +576,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-23T16:01:21.299Z",
+   "active": "2026-12-24T08:31:09.246Z",
    "seen": true
   },
   {
@@ -645,7 +599,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-24T08:01:22.605Z",
+   "active": "2026-12-24T08:31:09.246Z",
    "seen": true
   },
   {
@@ -711,7 +665,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-23T19:01:35.785Z",
+   "active": "2026-12-24T08:31:09.246Z",
    "seen": true
   },
   {
