@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:31:09.550Z",
+ "updated": "2026-12-24T06:01:23.644Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-24T02:46:03Z",
   "stars": 59,
   "ostars": 60,
-  "at": "2026-12-24T05:31:09.535Z",
+  "at": "2026-12-24T06:01:23.630Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -314,7 +314,7 @@
    "th": 19,
    "trophies": 530,
    "donated": 12430,
-   "received": 3810,
+   "received": 3815,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -609,7 +609,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 56,
-   "donated": 189,
+   "donated": 282,
    "received": 0,
    "league": "Titan League 27",
    "heroes": {
@@ -620,7 +620,30 @@
     "prince": 61,
     "duke": 7
    },
-   "active": "2026-12-23T20:01:22.153Z",
+   "active": "2026-12-24T06:01:23.631Z",
+   "seen": true
+  },
+  {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 245,
+   "donated": 1400,
+   "received": 3939,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 49,
+    "prince": 77,
+    "duke": 5
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 0,
+   "active": "2026-12-24T06:01:23.631Z",
    "seen": true
   },
   {
@@ -644,29 +667,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-23T09:31:09.443Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 235,
-   "donated": 1400,
-   "received": 3851,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 49,
-    "prince": 77,
-    "duke": 5
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 0,
-   "active": "2026-12-24T05:31:09.536Z",
    "seen": true
   },
   {
@@ -712,7 +712,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-22T15:31:07.460Z",
+   "active": "2026-12-24T06:01:23.631Z",
    "seen": true
   },
   {
@@ -763,7 +763,7 @@
    "name": "SAYED 412",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 536,
+   "trophies": 550,
    "donated": 1055,
    "received": 1285,
    "league": "Titan League 25",
