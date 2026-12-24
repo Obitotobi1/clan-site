@@ -1408,8 +1408,20 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
   }
   const ago=t=>{const m=Math.max(0,Math.round((Date.now()-Date.parse(t))/60000));return m<2?"just now":m<90?m+" min ago":m<2880?Math.round(m/60)+" hours ago":Math.round(m/1440)+" days ago"};
   const TAGFIX={"27": "#LP89U9P0C", "28": "#Q2PRQ8UUL", "29": "#G0QR98LPU", "30": "#LGR0LRLRY", "31": "#Q92QCVRQR", "32": "#GCVVRVLJU", "33": "#2LVYGLPVL", "34": "#V90RVJL8", "35": "#GP88J0RGJ", "36": "#Q90C8P00V", "37": "#QVY92Q9YR", "38": "#G0QV9VRRQ", "39": "#L9G8RY9GP", "40": "#82RVJYCJ0", "41": "#G0QLJY220"};
+  const nn=x=>String(x||"").normalize("NFKC").toLowerCase().replace(/\s+/g," ").trim();
+  const tagId=t=>{let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))>>>0;return 1e9+h%1e9};
+  let told=false;
+  function autoAdd(){
+    if(!LIVE||!S||!S.members||!(SYNC.ready||SYNC.error))return;
+    const have=new Set(S.members.map(m=>normTag(m.tag)).filter(Boolean)),noTag=new Set(S.members.filter(m=>!normTag(m.tag)).map(m=>nn(m.name)));
+    let mx=0;S.members.forEach(m=>{mx=Math.max(mx,+m.rank||0)});const add=[];
+    LIVE.players.forEach(p=>{const t=normTag(p.tag);if(!t||have.has(t)||noTag.has(nn(p.name)))return;have.add(t);
+      const m={id:tagId(t),rank:++mx,name:p.name,role:p.role||"Member",last:"Recently",trust:0,activity:0,behaviour:"Not rated",attack:0,defense:0,donated:p.donated||0,received:p.received||0,trophies:p.trophies||0,note:"",tag:p.tag,th:p.th||0,league:leagueName(p.league),heroes:p.heroes||{},auto:true};
+      S.members.push(m);add.push(m.name)});
+    if(add.length&&edit&&!told){told=true;toast(add.length+" new clan member"+(add.length>1?"s were":" was")+" added automatically: "+add.slice(0,6).join(", ")+". Press Edit on each to set trust and other details, then Save.")}
+  }
   const r0=render;
-  render=function(){if(S&&S.members)S.members.forEach(m=>{if(!m.tag&&TAGFIX[m.id])m.tag=TAGFIX[m.id]});apply();r0.apply(this,arguments);
+  render=function(){autoAdd();if(S&&S.members)S.members.forEach(m=>{if(!m.tag&&TAGFIX[m.id])m.tag=TAGFIX[m.id]});apply();r0.apply(this,arguments);
     if(LIVE){let e=$("liveS");if(!e){$("upd").parentNode.insertAdjacentHTML("beforeend",' · <span id="liveS" title="Donations, trophies, Town Hall, roles and heroes come straight from Clash of Clans"></span>');e=$("liveS")}
       e.textContent="Live game data "+ago(LIVE.updated)}};
   fetch("data/clan.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(D=>{
