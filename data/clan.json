@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:01:28.994Z",
+ "updated": "2026-12-24T12:31:11.097Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-24T12:01:28.978Z",
+  "at": "2026-12-24T12:31:11.086Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -179,7 +179,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 662,
+   "trophies": 706,
    "donated": 12481,
    "received": 3875,
    "league": "Legend League III",
@@ -194,7 +194,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T11:31:22.294Z",
+   "active": "2026-12-24T12:31:11.087Z",
    "seen": true
   },
   {
@@ -337,7 +337,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 486,
+   "trophies": 566,
    "donated": 937,
    "received": 1335,
    "league": "Dragon League 30",
@@ -352,7 +352,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T08:31:09.246Z",
+   "active": "2026-12-24T12:31:11.087Z",
    "seen": true
   },
   {
@@ -630,7 +630,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 187,
+   "trophies": 234,
    "donated": 0,
    "received": 0,
    "league": "Titan League 25",
@@ -642,8 +642,8 @@
     "prince": 61,
     "duke": 14
    },
-   "active": "2026-12-24T07:31:22.232Z",
-   "seen": false
+   "active": "2026-12-24T12:31:11.087Z",
+   "seen": true
   },
   {
    "tag": "#Y22QYC9CL",
@@ -757,7 +757,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-23T13:31:10.740Z",
+   "active": "2026-12-24T12:31:11.087Z",
    "seen": true
   },
   {
