@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:31:11.097Z",
+ "updated": "2026-12-24T13:01:20.939Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-24T12:31:11.086Z",
+  "at": "2026-12-24T13:01:20.923Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -194,7 +194,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T12:31:11.087Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
@@ -421,7 +421,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T11:31:22.294Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
@@ -487,7 +487,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T06:01:23.631Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
@@ -630,7 +630,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 234,
+   "trophies": 294,
    "donated": 0,
    "received": 0,
    "league": "Titan League 25",
@@ -642,7 +642,7 @@
     "prince": 61,
     "duke": 14
    },
-   "active": "2026-12-24T12:31:11.087Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
@@ -657,7 +657,7 @@
    "heroes": {
     "king": 61,
     "queen": 90,
-    "warden": 40,
+    "warden": 41,
     "champion": 28,
     "prince": 51,
     "duke": 16
@@ -665,13 +665,13 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-24T12:01:28.979Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
    "tag": "#9Q0RQ90P9",
    "name": "KARAN",
-   "role": "Member",
+   "role": "Elder",
    "th": 17,
    "trophies": 0,
    "donated": 340,
@@ -765,7 +765,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 81,
+   "trophies": 121,
    "donated": 99,
    "received": 3273,
    "league": "Golem League 19",
@@ -779,7 +779,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-23T16:01:21.299Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
@@ -801,7 +801,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T10:01:31.670Z",
+   "active": "2026-12-24T13:01:20.924Z",
    "seen": true
   },
   {
