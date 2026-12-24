@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T07:01:23.942Z",
+ "updated": "2026-12-24T07:31:22.241Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 40
+  "members": 41
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-24T07:01:23.929Z",
+  "at": "2026-12-24T07:31:22.231Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -670,6 +670,26 @@
    "wm": 4,
    "active": "2026-12-23T19:01:35.785Z",
    "seen": true
+  },
+  {
+   "tag": "#LJP9L8VCQ",
+   "name": "Pixel",
+   "role": "Member",
+   "th": 17,
+   "trophies": 173,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 61,
+    "queen": 69,
+    "warden": 58,
+    "champion": 43,
+    "prince": 61,
+    "duke": 14
+   },
+   "active": "2026-12-24T07:31:22.232Z",
+   "seen": false
   },
   {
    "tag": "#Y22QYC9CL",
