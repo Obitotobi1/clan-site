@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:01:20.939Z",
+ "updated": "2026-12-24T13:31:10.214Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-24T13:01:20.923Z",
+  "at": "2026-12-24T13:31:10.195Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -180,7 +180,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 706,
-   "donated": 12481,
+   "donated": 12683,
    "received": 3875,
    "league": "Legend League III",
    "heroes": {
@@ -194,7 +194,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T13:01:20.924Z",
+   "active": "2026-12-24T13:31:10.196Z",
    "seen": true
   },
   {
@@ -444,7 +444,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-24T12:01:28.979Z",
+   "active": "2026-12-24T13:31:10.196Z",
    "seen": true
   },
   {
@@ -497,7 +497,7 @@
    "th": 18,
    "trophies": 266,
    "donated": 9,
-   "received": 6402,
+   "received": 6521,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -505,12 +505,12 @@
     "warden": 7,
     "champion": 7,
     "prince": 41,
-    "duke": 4
+    "duke": 5
    },
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-23T09:31:09.443Z",
+   "active": "2026-12-24T13:31:10.196Z",
    "seen": true
   },
   {
@@ -665,7 +665,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-24T13:01:20.924Z",
+   "active": "2026-12-24T13:31:10.196Z",
    "seen": true
   },
   {
@@ -765,9 +765,9 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 121,
+   "trophies": 233,
    "donated": 99,
-   "received": 3273,
+   "received": 3356,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -779,7 +779,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-24T13:01:20.924Z",
+   "active": "2026-12-24T13:31:10.196Z",
    "seen": true
   },
   {
