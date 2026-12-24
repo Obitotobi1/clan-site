@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:01:20.144Z",
+ "updated": "2026-12-24T11:31:22.304Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-24T11:01:20.135Z",
+  "at": "2026-12-24T11:31:22.293Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -179,7 +179,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 622,
+   "trophies": 662,
    "donated": 12481,
    "received": 3875,
    "league": "Legend League III",
@@ -194,7 +194,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T11:01:20.136Z",
+   "active": "2026-12-24T11:31:22.294Z",
    "seen": true
   },
   {
@@ -421,7 +421,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T11:01:20.136Z",
+   "active": "2026-12-24T11:31:22.294Z",
    "seen": true
   },
   {
@@ -468,6 +468,29 @@
    "seen": true
   },
   {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 276,
+   "donated": 1400,
+   "received": 3939,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 49,
+    "prince": 77,
+    "duke": 5
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 0,
+   "active": "2026-12-24T06:01:23.631Z",
+   "seen": true
+  },
+  {
    "tag": "#GQ2U8UG08",
    "name": "Dominic Toretto",
    "role": "Member",
@@ -488,29 +511,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-23T09:31:09.443Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 245,
-   "donated": 1400,
-   "received": 3939,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 49,
-    "prince": 77,
-    "duke": 5
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 0,
-   "active": "2026-12-24T06:01:23.631Z",
    "seen": true
   },
   {
@@ -630,7 +630,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 173,
+   "trophies": 187,
    "donated": 0,
    "received": 0,
    "league": "Titan League 25",
