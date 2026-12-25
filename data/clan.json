@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:31:06.259Z",
+ "updated": "2026-12-25T14:01:16.834Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 24,
-  "ostars": 21,
-  "at": "2026-12-25T13:31:06.248Z",
+  "stars": 30,
+  "ostars": 24,
+  "at": "2026-12-25T14:01:16.797Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -128,7 +128,16 @@
     "tag": "#LRQYLCGYJ",
     "name": "MD FORHAD",
     "pos": 14,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LCJ9R8RVL",
@@ -240,7 +249,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 622,
-   "donated": 3505,
+   "donated": 3507,
    "received": 7447,
    "league": "Legend League III",
    "heroes": {
@@ -254,7 +263,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T13:31:06.249Z",
+   "active": "2026-12-25T14:01:16.804Z",
    "seen": true
   },
   {
@@ -285,7 +294,7 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 53,
+   "trophies": 61,
    "donated": 1061,
    "received": 3267,
    "league": "Electro League 33",
@@ -485,6 +494,26 @@
    "seen": true
   },
   {
+   "tag": "#LRQYLCGYJ",
+   "name": "MD FORHAD",
+   "role": "Member",
+   "th": 17,
+   "trophies": 139,
+   "donated": 342,
+   "received": 131,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 73,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 61,
+    "duke": 8
+   },
+   "active": "2026-12-25T14:01:16.804Z",
+   "seen": true
+  },
+  {
    "tag": "#8VUV82PYP",
    "name": "VAMPIRE 3",
    "role": "Member",
@@ -503,26 +532,6 @@
    },
    "active": "2026-12-25T13:01:21.503Z",
    "seen": false
-  },
-  {
-   "tag": "#LRQYLCGYJ",
-   "name": "MD FORHAD",
-   "role": "Member",
-   "th": 17,
-   "trophies": 70,
-   "donated": 342,
-   "received": 73,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 73,
-    "queen": 100,
-    "warden": 75,
-    "champion": 50,
-    "prince": 61,
-    "duke": 8
-   },
-   "active": "2026-12-25T13:31:06.249Z",
-   "seen": true
   },
   {
    "tag": "#P2202G89R",
@@ -613,7 +622,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-25T13:31:06.249Z",
+   "active": "2026-12-25T14:01:16.804Z",
    "seen": true
   },
   {
@@ -845,7 +854,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 241,
-   "donated": 401,
+   "donated": 457,
    "received": 543,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -858,7 +867,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T09:31:09.024Z",
+   "active": "2026-12-25T14:01:16.804Z",
    "seen": true
   },
   {
