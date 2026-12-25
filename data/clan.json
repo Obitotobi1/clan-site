@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T14:31:06.368Z",
+ "updated": "2026-12-25T15:01:18.955Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 40
+  "members": 41
  },
  "war": {
   "state": "inWar",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 30,
   "ostars": 39,
-  "at": "2026-12-25T14:31:06.353Z",
+  "at": "2026-12-25T15:01:18.940Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -477,7 +477,7 @@
    "th": 17,
    "trophies": 372,
    "donated": 342,
-   "received": 131,
+   "received": 219,
    "league": "Titan League 27",
    "heroes": {
     "king": 73,
@@ -531,6 +531,26 @@
     "duke": 16
    },
    "active": "2026-12-25T13:01:21.503Z",
+   "seen": false
+  },
+  {
+   "tag": "#8RCJ8LY2P",
+   "name": "Suman das",
+   "role": "Member",
+   "th": 17,
+   "trophies": 574,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 75,
+    "queen": 100,
+    "warden": 65,
+    "champion": 46,
+    "prince": 58,
+    "duke": 20
+   },
+   "active": "2026-12-25T15:01:18.941Z",
    "seen": false
   },
   {
@@ -708,7 +728,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-25T10:01:19.477Z",
+   "active": "2026-12-25T15:01:18.941Z",
    "seen": true
   },
   {
