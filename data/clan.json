@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:31:07.132Z",
+ "updated": "2026-12-25T05:01:21.457Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-25T04:31:07.116Z",
+  "at": "2026-12-25T05:01:21.443Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -180,7 +180,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 761,
-   "donated": 12683,
+   "donated": 12791,
    "received": 3875,
    "league": "Legend League III",
    "heroes": {
@@ -194,7 +194,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T13:31:10.196Z",
+   "active": "2026-12-25T05:01:21.444Z",
    "seen": true
   },
   {
@@ -204,7 +204,7 @@
    "th": 19,
    "trophies": 538,
    "donated": 3505,
-   "received": 7012,
+   "received": 7028,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -384,7 +384,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 114,
-   "donated": 20,
+   "donated": 35,
    "received": 736,
    "league": "Dragon League 28",
    "heroes": {
@@ -398,7 +398,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-24T10:31:08.146Z",
+   "active": "2026-12-25T05:01:21.444Z",
    "seen": true
   },
   {
@@ -497,7 +497,7 @@
    "th": 18,
    "trophies": 266,
    "donated": 9,
-   "received": 6521,
+   "received": 6576,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -765,9 +765,9 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 233,
+   "trophies": 260,
    "donated": 99,
-   "received": 3356,
+   "received": 3439,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -779,7 +779,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-24T14:31:12.238Z",
+   "active": "2026-12-25T05:01:21.444Z",
    "seen": true
   },
   {
@@ -788,7 +788,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 213,
-   "donated": 370,
+   "donated": 401,
    "received": 543,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -801,7 +801,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T04:31:07.117Z",
+   "active": "2026-12-25T05:01:21.444Z",
    "seen": true
   },
   {
