@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:01:18.556Z",
+ "updated": "2026-12-25T16:28:46.984Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 42,
-  "ostars": 39,
-  "at": "2026-12-25T16:01:18.543Z",
+  "stars": 44,
+  "ostars": 48,
+  "at": "2026-12-25T16:28:46.973Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -194,7 +194,12 @@
     "tag": "#LUPY8RJGG",
     "name": "Minato Namikaze",
     "pos": 22,
-    "a": []
+    "a": [
+     [
+      2,
+      87
+     ]
+    ]
    },
    {
     "tag": "#GRR0CG22V",
@@ -380,7 +385,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 4700,
-   "received": 1285,
+   "received": 1332,
    "league": "Electro League 32",
    "heroes": {
     "king": 75,
@@ -514,8 +519,8 @@
    "role": "Elder",
    "th": 16,
    "trophies": 217,
-   "donated": 753,
-   "received": 565,
+   "donated": 798,
+   "received": 678,
    "league": "Titan League 27",
    "heroes": {
     "king": 71,
@@ -528,7 +533,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-25T12:31:03.124Z",
+   "active": "2026-12-25T16:28:46.974Z",
    "seen": true
   },
   {
@@ -827,7 +832,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 30,
-   "donated": 881,
+   "donated": 994,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -841,7 +846,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-25T01:31:07.629Z",
+   "active": "2026-12-25T16:28:46.974Z",
    "seen": true
   },
   {
