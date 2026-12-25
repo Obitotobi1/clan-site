@@ -388,6 +388,18 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
 @keyframes hmx{from{box-shadow:0 0 4px rgba(232,185,60,.45)}to{box-shadow:0 0 10px rgba(255,190,60,.95)}}
 @media (prefers-reduced-motion:reduce){.hxi .hf,.hxi .hf .f1,.hxi .hf .f2,.hxi.mx{animation:none}}
 #picD label{display:block;margin-top:8px}#picD input[type=range]{display:block;width:100%;margin-top:4px}#picD{max-width:min(92vw,420px)}
+
+/* Mint mode: deep green + mint accent */
+:root[data-mint="1"]{color-scheme:dark;--bg:#0d1715;--card:#142422;--ink:#f3f7f5;--mute:#8fb3aa;--line:#24403b;--gold:#5fd6b8;--on:#5fd6b8;--off:#274540;--bad:#ff8a80;--ok:#81d9a0;--hd:#12302b}
+:root[data-mint="1"] body{background:linear-gradient(180deg,#0c1514,#152623) fixed}
+:root[data-mint="1"] .hero{background:linear-gradient(135deg,#0f2a26,#1a4a42);border-color:#5fd6b8}
+:root[data-mint="1"] .mini .hex{background:linear-gradient(160deg,#b4f5e3,#2e9f84 50%,#7be2c6)}
+:root[data-mint="1"] .mini .hex>div{background:linear-gradient(160deg,#c9f8ea,#6fdcc0 55%,#3fb596);color:#06231d}
+:root[data-mint="1"] .mini .hex>div>b{color:#06231d}
+:root[data-mint="1"] .mini .hex .lgi img{filter:drop-shadow(0 0 1px #06231d) drop-shadow(0 2px 2px rgba(6,35,29,.6))}
+:root[data-mint="1"] .pri{color:#07201b}
+:root[data-mint="1"] .hxi:not(.mx):not(.lock){border-color:rgba(95,214,184,.5)}
+:root[data-mint="1"] .hxi{background:#10201e}
 </style>
 <style id="warcss">
 #war{margin:12px 0 4px;padding:14px 16px;border-color:rgba(232,185,60,.35)}
@@ -454,6 +466,7 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
   <div class="legend" id="legend"><span><i style="background:var(--on)"></i>Top 5 donator</span><span class="lg-trust"><i style="background:var(--ok)"></i>100% trust</span><span class="lg-trust"><span style="color:var(--ok)" id="lgS"></span>High trust</span><span><span style="color:#ff7a1a" id="lgF"></span>Strong attacker</span></div>
   <div class="bar">
     <button id="bTh">Purple mode</button>
+    <button id="bMint">Mint mode</button>
     <button id="bMus">▶ Play music</button>
     <button id="bEdit" class="hidden">Edit mode: off</button>
     <button id="bPub" class="hidden">Preview as group: off</button>
@@ -1837,6 +1850,15 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
     var R=d.querySelector("#picR");if(R)R.onclick=function(ev){send({action:"clearPic"},ev.target,"Removed")};
   });
   repaint();load();
+})();
+</script>
+<script id="mintjs">
+(function(){
+  var R=document.documentElement,B=document.getElementById("bMint");if(!B)return;
+  function lab(){B.textContent=R.getAttribute("data-mint")==="1"?"Gold mode":"Mint mode"}
+  function set(on){if(on)R.setAttribute("data-mint","1");else R.removeAttribute("data-mint");try{localStorage.setItem("bhMint",on?"1":"0")}catch(e){}lab()}
+  try{if(localStorage.getItem("bhMint")==="1")R.setAttribute("data-mint","1")}catch(e){}
+  lab();B.onclick=function(){set(R.getAttribute("data-mint")!=="1")};
 })();
 </script>
 </body>
