@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:01:21.457Z",
+ "updated": "2026-12-25T05:31:09.390Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -7,7 +7,7 @@
   "members": 39
  },
  "war": {
-  "state": "preparation",
+  "state": "inWar",
   "size": 25,
   "per": 2,
   "opp": "king of war",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-25T05:01:21.443Z",
+  "at": "2026-12-25T05:31:09.378Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -240,7 +240,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T08:01:22.605Z",
+   "active": "2026-12-25T05:31:09.379Z",
    "seen": true
   },
   {
@@ -329,7 +329,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-24T12:01:28.979Z",
+   "active": "2026-12-25T05:31:09.379Z",
    "seen": true
   },
   {
@@ -576,7 +576,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-25T03:01:34.070Z",
+   "active": "2026-12-25T05:31:09.379Z",
    "seen": true
   },
   {
@@ -683,12 +683,12 @@
     "warden": 55,
     "champion": 46,
     "prince": 69,
-    "duke": 16
+    "duke": 17
    },
    "wn": 2,
    "wa": 4,
    "wm": 3,
-   "active": "2026-12-24T20:31:07.416Z",
+   "active": "2026-12-25T05:31:09.379Z",
    "seen": true
   },
   {
