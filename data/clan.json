@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:31:09.033Z",
+ "updated": "2026-12-25T10:01:19.492Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 15,
-  "ostars": 6,
-  "at": "2026-12-25T09:31:09.023Z",
+  "stars": 21,
+  "ostars": 15,
+  "at": "2026-12-25T10:01:19.475Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -40,13 +40,22 @@
     "tag": "#QPGQCCYCQ",
     "name": "let me win",
     "pos": 4,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#G8YRVQ8UR",
     "name": "Soumya 2008",
     "pos": 5,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -227,7 +236,7 @@
    "th": 19,
    "trophies": 538,
    "donated": 3505,
-   "received": 7098,
+   "received": 7113,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -240,7 +249,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T08:31:08.869Z",
+   "active": "2026-12-25T10:01:19.477Z",
    "seen": true
   },
   {
@@ -306,7 +315,7 @@
     "prince": 70,
     "duke": 19
    },
-   "active": "2026-12-24T11:01:20.136Z",
+   "active": "2026-12-25T10:01:19.477Z",
    "seen": true
   },
   {
@@ -314,7 +323,7 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 213,
+   "trophies": 240,
    "donated": 1534,
    "received": 3019,
    "league": "Electro League 32",
@@ -361,7 +370,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 583,
-   "donated": 937,
+   "donated": 952,
    "received": 1335,
    "league": "Dragon League 30",
    "heroes": {
@@ -375,7 +384,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-24T12:31:11.087Z",
+   "active": "2026-12-25T10:01:19.477Z",
    "seen": true
   },
   {
@@ -645,7 +654,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-25T00:31:09.947Z",
+   "active": "2026-12-25T10:01:19.477Z",
    "seen": true
   },
   {
@@ -749,7 +758,7 @@
    "heroes": {
     "king": 87,
     "queen": 90,
-    "warden": 67,
+    "warden": 68,
     "champion": 41,
     "prince": 58,
     "duke": 12
@@ -757,7 +766,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-23T16:01:21.299Z",
+   "active": "2026-12-25T10:01:19.477Z",
    "seen": true
   },
   {
