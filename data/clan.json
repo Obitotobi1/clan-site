@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:31:06.280Z",
+ "updated": "2026-12-25T21:01:13.922Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 63,
+  "stars": 73,
   "ostars": 58,
-  "at": "2026-12-25T20:31:06.266Z",
+  "at": "2026-12-25T21:01:13.912Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -52,7 +52,16 @@
     "tag": "#2RLP9R8R0",
     "name": "Naruto Uzumaki",
     "pos": 3,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#QPGQCCYCQ",
@@ -99,7 +108,16 @@
     "tag": "#8QGC2QCR",
     "name": "Obito Uchiha",
     "pos": 7,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RUGCLRV9",
@@ -280,7 +298,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 868,
-   "donated": 16123,
+   "donated": 16215,
    "received": 1123,
    "league": "Legend League III",
    "heroes": {
@@ -294,7 +312,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T20:31:06.267Z",
+   "active": "2026-12-25T21:01:13.913Z",
    "seen": true
   },
   {
@@ -363,7 +381,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T20:31:06.267Z",
+   "active": "2026-12-25T21:01:13.913Z",
    "seen": true
   },
   {
@@ -429,7 +447,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-25T16:01:18.544Z",
+   "active": "2026-12-25T21:01:13.913Z",
    "seen": true
   },
   {
@@ -439,7 +457,7 @@
    "th": 19,
    "trophies": 631,
    "donated": 997,
-   "received": 1335,
+   "received": 1427,
    "league": "Dragon League 30",
    "heroes": {
     "king": 90,
@@ -452,7 +470,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T19:01:16.243Z",
+   "active": "2026-12-25T21:01:13.913Z",
    "seen": true
   },
   {
@@ -885,7 +903,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 260,
+   "trophies": 286,
    "donated": 99,
    "received": 3439,
    "league": "Golem League 19",
@@ -1118,7 +1136,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-23T17:31:08.989Z",
+   "active": "2026-12-25T21:01:13.913Z",
    "seen": true
   },
   {
