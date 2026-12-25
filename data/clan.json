@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:01:20.692Z",
+ "updated": "2026-12-25T20:31:06.280Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 57,
-  "ostars": 55,
-  "at": "2026-12-25T20:01:20.679Z",
+  "stars": 63,
+  "ostars": 58,
+  "at": "2026-12-25T20:31:06.266Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -84,7 +84,16 @@
     "tag": "#Q09URL09Q",
     "name": "Pain Tendo",
     "pos": 6,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#8QGC2QCR",
@@ -266,6 +275,29 @@
  },
  "players": [
   {
+   "tag": "#2PQR0YR8Q",
+   "name": "Itachi Uchiha",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 868,
+   "donated": 16123,
+   "received": 1123,
+   "league": "Legend League III",
+   "heroes": {
+    "king": 110,
+    "queen": 111,
+    "warden": 86,
+    "champion": 56,
+    "prince": 96,
+    "duke": 30
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 0,
+   "active": "2026-12-25T20:31:06.267Z",
+   "seen": true
+  },
+  {
    "tag": "#2PR8L0LL8",
    "name": "aakhilis",
    "role": "Co-Leader",
@@ -286,29 +318,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-25T18:31:08.029Z",
-   "seen": true
-  },
-  {
-   "tag": "#2PQR0YR8Q",
-   "name": "Itachi Uchiha",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 724,
-   "donated": 16033,
-   "received": 1123,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 110,
-    "queen": 111,
-    "warden": 86,
-    "champion": 56,
-    "prince": 96,
-    "duke": 30
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 0,
-   "active": "2026-12-25T19:31:09.198Z",
    "seen": true
   },
   {
@@ -341,7 +350,7 @@
    "th": 19,
    "trophies": 61,
    "donated": 1113,
-   "received": 3267,
+   "received": 3357,
    "league": "Electro League 33",
    "heroes": {
     "king": 60,
@@ -354,7 +363,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T19:01:16.243Z",
+   "active": "2026-12-25T20:31:06.267Z",
    "seen": true
   },
   {
@@ -451,7 +460,7 @@
    "name": "heikak",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 190,
+   "trophies": 209,
    "donated": 1280,
    "received": 652,
    "league": "Dragon League 28",
@@ -512,7 +521,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T13:01:21.503Z",
+   "active": "2026-12-25T20:31:06.267Z",
    "seen": true
   },
   {
