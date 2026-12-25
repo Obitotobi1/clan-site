@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T12:31:03.133Z",
+ "updated": "2026-12-25T13:01:21.515Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 39
+  "members": 40
  },
  "war": {
   "state": "inWar",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 21,
   "ostars": 21,
-  "at": "2026-12-25T12:31:03.123Z",
+  "at": "2026-12-25T13:01:21.502Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -234,9 +234,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 578,
+   "trophies": 622,
    "donated": 3505,
-   "received": 7201,
+   "received": 7389,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -249,7 +249,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T12:31:03.124Z",
+   "active": "2026-12-25T13:01:21.503Z",
    "seen": true
   },
   {
@@ -347,7 +347,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 4400,
+   "donated": 4543,
    "received": 1285,
    "league": "Electro League 32",
    "heroes": {
@@ -361,7 +361,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-25T05:31:09.379Z",
+   "active": "2026-12-25T13:01:21.503Z",
    "seen": true
   },
   {
@@ -439,7 +439,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 2098,
+   "donated": 2143,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -453,7 +453,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T09:31:09.024Z",
+   "active": "2026-12-25T13:01:21.503Z",
    "seen": true
   },
   {
@@ -480,6 +480,26 @@
    "seen": true
   },
   {
+   "tag": "#8VUV82PYP",
+   "name": "VAMPIRE 3",
+   "role": "Member",
+   "th": 17,
+   "trophies": 90,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 77,
+    "queen": 95,
+    "warden": 61,
+    "champion": 37,
+    "prince": 62,
+    "duke": 16
+   },
+   "active": "2026-12-25T13:01:21.503Z",
+   "seen": false
+  },
+  {
    "tag": "#LRQYLCGYJ",
    "name": "MD FORHAD",
    "role": "Member",
@@ -494,9 +514,9 @@
     "warden": 75,
     "champion": 50,
     "prince": 61,
-    "duke": 7
+    "duke": 8
    },
-   "active": "2026-12-25T08:31:08.869Z",
+   "active": "2026-12-25T13:01:21.503Z",
    "seen": true
   },
   {
@@ -608,7 +628,7 @@
     "prince": 55,
     "duke": 10
    },
-   "active": "2026-12-25T11:31:08.151Z",
+   "active": "2026-12-25T13:01:21.503Z",
    "seen": true
   },
   {
