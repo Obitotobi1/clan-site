@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T15:01:18.955Z",
+ "updated": "2026-12-25T15:31:08.714Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 41
+  "members": 40
  },
  "war": {
   "state": "inWar",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 30,
+  "stars": 42,
   "ostars": 39,
-  "at": "2026-12-25T15:01:18.940Z",
+  "at": "2026-12-25T15:31:08.701Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -179,7 +179,16 @@
     "tag": "#LU2C90LR0",
     "name": "Nagato",
     "pos": 21,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LUPY8RJGG",
@@ -212,7 +221,16 @@
     "tag": "#Q90C8P00V",
     "name": "Shikamaru Nara",
     "pos": 25,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    }
   ],
   "teamSize": 25,
@@ -240,7 +258,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T14:31:06.354Z",
+   "active": "2026-12-25T15:31:08.702Z",
    "seen": true
   },
   {
@@ -375,7 +393,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-25T13:31:06.249Z",
+   "active": "2026-12-25T15:31:08.702Z",
    "seen": true
   },
   {
@@ -534,26 +552,6 @@
    "seen": false
   },
   {
-   "tag": "#8RCJ8LY2P",
-   "name": "Suman das",
-   "role": "Member",
-   "th": 17,
-   "trophies": 574,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 75,
-    "queen": 100,
-    "warden": 65,
-    "champion": 46,
-    "prince": 58,
-    "duke": 20
-   },
-   "active": "2026-12-25T15:01:18.941Z",
-   "seen": false
-  },
-  {
    "tag": "#P2202G89R",
    "name": "Iron fist",
    "role": "Co-Leader",
@@ -671,7 +669,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 550,
-   "donated": 1135,
+   "donated": 1212,
    "received": 1285,
    "league": "Titan League 25",
    "heroes": {
@@ -685,7 +683,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-25T10:31:01.659Z",
+   "active": "2026-12-25T15:31:08.702Z",
    "seen": true
   },
   {
@@ -976,7 +974,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-23T07:01:24.014Z",
+   "active": "2026-12-25T15:31:08.702Z",
    "seen": true
   },
   {
@@ -1006,19 +1004,19 @@
    "th": 13,
    "trophies": 0,
    "donated": 32,
-   "received": 77,
+   "received": 154,
    "league": "Unranked",
    "heroes": {
     "king": 50,
     "queen": 59,
     "warden": 23,
     "champion": 12,
-    "prince": 45
+    "prince": 46
    },
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-23T07:01:24.014Z",
+   "active": "2026-12-25T15:31:08.702Z",
    "seen": true
   },
   {
