@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:01:21.515Z",
+ "updated": "2026-12-25T13:31:06.259Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 21,
+  "stars": 24,
   "ostars": 21,
-  "at": "2026-12-25T13:01:21.502Z",
+  "at": "2026-12-25T13:31:06.248Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -28,7 +28,12 @@
     "tag": "#2PR8L0LL8",
     "name": "aakhilis",
     "pos": 2,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RLP9R8R0",
@@ -226,7 +231,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T05:01:21.444Z",
+   "active": "2026-12-25T13:31:06.249Z",
    "seen": true
   },
   {
@@ -236,7 +241,7 @@
    "th": 19,
    "trophies": 622,
    "donated": 3505,
-   "received": 7389,
+   "received": 7447,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -249,7 +254,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T13:01:21.503Z",
+   "active": "2026-12-25T13:31:06.249Z",
    "seen": true
   },
   {
@@ -257,7 +262,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 336,
+   "trophies": 346,
    "donated": 15857,
    "received": 1041,
    "league": "Legend League III",
@@ -315,7 +320,7 @@
     "prince": 70,
     "duke": 19
    },
-   "active": "2026-12-25T10:01:19.477Z",
+   "active": "2026-12-25T13:31:06.249Z",
    "seen": true
   },
   {
@@ -347,7 +352,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 4543,
+   "donated": 4596,
    "received": 1285,
    "league": "Electro League 32",
    "heroes": {
@@ -361,7 +366,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-25T13:01:21.503Z",
+   "active": "2026-12-25T13:31:06.249Z",
    "seen": true
   },
   {
@@ -505,8 +510,8 @@
    "role": "Member",
    "th": 17,
    "trophies": 70,
-   "donated": 322,
-   "received": 58,
+   "donated": 342,
+   "received": 73,
    "league": "Titan League 27",
    "heroes": {
     "king": 73,
@@ -516,7 +521,7 @@
     "prince": 61,
     "duke": 8
    },
-   "active": "2026-12-25T13:01:21.503Z",
+   "active": "2026-12-25T13:31:06.249Z",
    "seen": true
   },
   {
@@ -608,7 +613,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-25T12:31:03.124Z",
+   "active": "2026-12-25T13:31:06.249Z",
    "seen": true
   },
   {
