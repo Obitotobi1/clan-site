@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:31:06.949Z",
+ "updated": "2026-12-25T17:01:23.607Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-24T06:25:47Z",
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
-  "stars": 46,
+  "stars": 51,
   "ostars": 48,
-  "at": "2026-12-25T16:31:06.936Z",
+  "at": "2026-12-25T17:01:23.592Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -29,6 +29,10 @@
     "name": "aakhilis",
     "pos": 2,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -173,7 +177,12 @@
     "tag": "#8JGLG88L9",
     "name": "Ab Hi",
     "pos": 20,
-    "a": []
+    "a": [
+     [
+      2,
+      58
+     ]
+    ]
    },
    {
     "tag": "#LU2C90LR0",
@@ -253,7 +262,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 770,
-   "donated": 12791,
+   "donated": 12833,
    "received": 3875,
    "league": "Legend League III",
    "heroes": {
@@ -267,7 +276,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-25T15:31:08.702Z",
+   "active": "2026-12-25T17:01:23.593Z",
    "seen": true
   },
   {
@@ -389,7 +398,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 4700,
-   "received": 1332,
+   "received": 1374,
    "league": "Electro League 32",
    "heroes": {
     "king": 75,
@@ -529,15 +538,15 @@
    "heroes": {
     "king": 71,
     "queen": 57,
-    "warden": 27,
+    "warden": 28,
     "champion": 21,
-    "prince": 36,
+    "prince": 37,
     "duke": 11
    },
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-25T16:31:06.937Z",
+   "active": "2026-12-25T17:01:23.593Z",
    "seen": true
   },
   {
@@ -557,8 +566,8 @@
     "prince": 62,
     "duke": 16
    },
-   "active": "2026-12-25T13:01:21.503Z",
-   "seen": false
+   "active": "2026-12-25T17:01:23.593Z",
+   "seen": true
   },
   {
    "tag": "#P2202G89R",
@@ -850,7 +859,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-25T16:28:46.974Z",
+   "active": "2026-12-25T17:01:23.593Z",
    "seen": true
   },
   {
