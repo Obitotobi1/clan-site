@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:01:13.922Z",
+ "updated": "2026-12-25T21:30:55.794Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-26T05:25:47Z",
   "stars": 73,
   "ostars": 58,
-  "at": "2026-12-25T21:01:13.912Z",
+  "at": "2026-12-25T21:30:55.779Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -606,6 +606,29 @@
    "seen": true
   },
   {
+   "tag": "#GQ2U8UG08",
+   "name": "Dominic Toretto",
+   "role": "Member",
+   "th": 18,
+   "trophies": 281,
+   "donated": 9,
+   "received": 6576,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 53,
+    "queen": 34,
+    "warden": 7,
+    "champion": 7,
+    "prince": 41,
+    "duke": 5
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 0,
+   "active": "2026-12-25T02:01:19.211Z",
+   "seen": true
+  },
+  {
    "tag": "#P2202G89R",
    "name": "Iron fist",
    "role": "Co-Leader",
@@ -626,29 +649,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-24T21:01:20.871Z",
-   "seen": true
-  },
-  {
-   "tag": "#GQ2U8UG08",
-   "name": "Dominic Toretto",
-   "role": "Member",
-   "th": 18,
-   "trophies": 266,
-   "donated": 9,
-   "received": 6576,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 53,
-    "queen": 34,
-    "warden": 7,
-    "champion": 7,
-    "prince": 41,
-    "duke": 5
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 0,
-   "active": "2026-12-25T02:01:19.211Z",
    "seen": true
   },
   {
