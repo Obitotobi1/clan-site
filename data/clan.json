@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:01:26.814Z",
+ "updated": "2026-12-26T10:31:06.301Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T10:01:26.803Z",
+  "at": "2026-12-26T10:31:06.286Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -309,7 +309,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-25T06:01:20.663Z",
+   "active": "2026-12-26T10:31:06.287Z",
    "seen": true
   },
   {
@@ -378,7 +378,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-26T09:31:08.978Z",
+   "active": "2026-12-26T10:31:06.287Z",
    "seen": true
   },
   {
@@ -410,7 +410,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 2183,
+   "donated": 2236,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -424,7 +424,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T10:01:26.804Z",
+   "active": "2026-12-26T10:31:06.287Z",
    "seen": true
   },
   {
@@ -500,7 +500,7 @@
    "th": 18,
    "trophies": 281,
    "donated": 9,
-   "received": 6616,
+   "received": 6631,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -522,7 +522,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 276,
-   "donated": 1400,
+   "donated": 1415,
    "received": 3939,
    "league": "Titan League 26",
    "heroes": {
@@ -536,7 +536,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-24T21:01:20.871Z",
+   "active": "2026-12-26T10:31:06.287Z",
    "seen": true
   },
   {
@@ -656,9 +656,9 @@
    "name": "IRFANz",
    "role": "Member",
    "th": 15,
-   "trophies": 349,
+   "trophies": 413,
    "donated": 0,
-   "received": 1380,
+   "received": 1433,
    "league": "Titan League 25",
    "heroes": {
     "king": 82,
@@ -671,7 +671,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-26T10:01:26.804Z",
+   "active": "2026-12-26T10:31:06.287Z",
    "seen": true
   },
   {
