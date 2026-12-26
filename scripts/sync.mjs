@@ -95,7 +95,7 @@ function collectItems(p) {
   return items;
 }
 // troops, spells and pets for the "flip card" back side: [name, level, max level]
-const PETS = new Set(["L.A.S.S.I", "Electro Owl", "Mighty Yak", "Unicorn", "Frosty", "Diggy", "Poison Lizard", "Phoenix", "Spirit Fox", "Angry Jelly", "Sneezy"]);
+const PETS = new Set(["L.A.S.S.I", "Electro Owl", "Mighty Yak", "Unicorn", "Frosty", "Diggy", "Poison Lizard", "Phoenix", "Spirit Fox", "Angry Jelly", "Sneezy", "Greedy Raven"]);
 function collectUnits(p) {
   const pick = list => (list || []).filter(x => x && x.name && typeof x.level === "number" && (!x.village || x.village === "home"));
   const row = x => [x.name, x.level, x.maxLevel || x.level];
