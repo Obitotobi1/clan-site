@@ -99,7 +99,7 @@ const PETS = new Set(["L.A.S.S.I", "Electro Owl", "Mighty Yak", "Unicorn", "Fros
 function collectUnits(p) {
   const pick = list => (list || []).filter(x => x && x.name && typeof x.level === "number" && (!x.village || x.village === "home"));
   const row = x => [x.name, x.level, x.maxLevel || x.level];
-  const SUPER = /^(Super |Sneaky Goblin|Inferno Dragon|Ice Hound|Rocket Balloon)/;
+  const SUPER = /^(Super |Sneaky Goblin|Inferno Dragon|Ice Hound|Rocket Balloon|.*Squad$)/;
   const troops = pick(p.troops).filter(x => x.superTroopIsActive === undefined && !SUPER.test(x.name));
   return { t: troops.filter(x => !PETS.has(x.name)).map(row), s: pick(p.spells).map(row), p: troops.filter(x => PETS.has(x.name)).map(row) };
 }
