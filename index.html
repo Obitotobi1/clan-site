@@ -400,6 +400,19 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
 :root[data-mint="1"] .pri{color:#07201b}
 :root[data-mint="1"] .hxi:not(.mx):not(.lock){border-color:rgba(95,214,184,.5)}
 :root[data-mint="1"] .hxi{background:#10201e}
+
+.card.fl{transform:perspective(900px) rotateY(90deg);transition:transform .22s ease-in}
+.card{transition:transform .22s ease-out}
+.card.back>*:not(.top):not(.bk){display:none!important}
+.card .flipb{margin:6px 0 2px;width:100%;opacity:.9}
+.card.hasfl{cursor:pointer}
+.bk{padding-top:4px}.bk h4{margin:12px 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.bk .ch{display:flex;flex-wrap:wrap;gap:5px}
+.bk .ch span{display:inline-flex;gap:6px;align-items:center;font-size:12px;padding:3px 8px;border-radius:99px;background:rgba(0,0,0,.4);border:1px solid var(--line)}
+.bk .ch span b{font-weight:700;color:var(--ink)}.bk .ch span.mx{border-color:var(--gold);color:var(--gold)}.bk .ch span.mx b{color:var(--gold)}
+.bk i.mt{display:none!important}
+.bk .msg{font-size:13px;color:var(--mute);padding:14px 4px}
+.bk .bb{margin-top:12px;width:100%}
 </style>
 <style id="warcss">
 #war{margin:12px 0 4px;padding:14px 16px;border-color:rgba(232,185,60,.35)}
@@ -1859,6 +1872,43 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
   function set(on){if(on)R.setAttribute("data-mint","1");else R.removeAttribute("data-mint");try{localStorage.setItem("bhMint",on?"1":"0")}catch(e){}lab()}
   try{if(localStorage.getItem("bhMint")==="1")R.setAttribute("data-mint","1")}catch(e){}
   lab();B.onclick=function(){set(R.getAttribute("data-mint")!=="1")};
+})();
+</script>
+<script id="flipjs">
+(function(){
+  var FL=new Set(),U=null,ST="idle";
+  function hasWA(x){return !!(x.phone||(typeof C!=="undefined"&&C[x.name]))}
+  function load(){if(ST!=="idle")return;ST="loading";
+    fetch("data/units.json?t="+Math.floor(Date.now()/12e4),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){U=j&&j.u?j.u:{};ST="done";render()}).catch(function(){U={};ST="done";render()})}
+  function chips(a){return '<div class="ch">'+a.map(function(r){return '<span class="'+(r[1]>=r[2]?"mx":"")+'">'+esc(r[0])+' <b>'+r[1]+(r[2]>r[1]?'/'+r[2]:'')+'</b></span>'}).join("")+'</div>'}
+  function back(x){
+    var tag=normTag(x.tag),u=U&&U[tag]||(U&&Object.keys(U).find(function(k){return normTag(k)===tag})?U[Object.keys(U).find(function(k){return normTag(k)===tag})]:null),b='';
+    if(ST!=="done")b='<div class="msg">Loading…</div>';
+    else if(!u||!(u.t&&u.t.length||u.s&&u.s.length||u.p&&u.p.length))b='<div class="msg">Troop data will appear after the next game data sync.</div>';
+    else{if(u.t.length)b+='<h4>Troops &amp; siege machines</h4>'+chips(u.t);if(u.s.length)b+='<h4>Spells</h4>'+chips(u.s);if(u.p.length)b+='<h4>Pets</h4>'+chips(u.p)}
+    return '<div class="bk"><i class="mt" data-more="'+x.id+'" hidden></i>'+b+'<button class="sm bb" data-flip="'+x.id+'">↻ Back to profile</button></div>';
+  }
+  var base=cardHtml;
+  cardHtml=function(x){
+    var h=base.apply(this,arguments);if(!hasWA(x))return h;
+    if(FL.has(x.id)){h=h.replace('<div class="card','<div class="card back hasfl');var i=h.lastIndexOf('</div>');return h.slice(0,i)+back(x)+h.slice(i)}
+    h=h.replace('<div class="card','<div class="card hasfl');
+    return h.replace('<button class="sm mt"','<button class="sm flipb" data-flip="'+x.id+'">↻ Troops, spells &amp; pets</button><button class="sm mt"');
+  };
+  function flip(id){
+    var c=document.querySelector('#grid .card:has(.mt[data-more="'+id+'"]),#grid .card:has(.bb[data-flip="'+id+'"])');
+    var go=function(){if(FL.has(id))FL.delete(id);else FL.add(id);if(FL.has(id))load();render();
+      var c2=document.querySelector('#grid .card.hasfl:has([data-flip="'+id+'"])');if(c2){c2.classList.add("fl");void c2.offsetWidth;requestAnimationFrame(function(){c2.classList.remove("fl")})}};
+    if(!c||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)){go();return}
+    c.classList.add("fl");setTimeout(go,200);
+  }
+  $("grid").addEventListener("click",function(e){
+    var t=e.target,b=t.closest&&t.closest("[data-flip]");
+    if(b){e.preventDefault();flip(+b.dataset.flip);return}
+    var c=t.closest&&t.closest(".card.hasfl");if(!c)return;
+    if(t.closest("button,a,input,select,textarea,label,.more,.soc"))return;
+    var m=c.querySelector("[data-flip]");if(m)flip(+m.dataset.flip);
+  });  render();
 })();
 </script>
 </body>
