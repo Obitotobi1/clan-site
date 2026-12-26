@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:31:04.910Z",
+ "updated": "2026-12-26T13:01:20.012Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T12:31:04.895Z",
+  "at": "2026-12-26T13:01:19.998Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -204,7 +204,7 @@
    "th": 19,
    "trophies": 770,
    "donated": 12839,
-   "received": 4118,
+   "received": 4123,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -410,7 +410,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 2236,
+   "donated": 2324,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -424,7 +424,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T11:01:17.570Z",
+   "active": "2026-12-26T13:01:19.999Z",
    "seen": true
   },
   {
@@ -432,9 +432,9 @@
    "name": "MD FORHAD",
    "role": "Member",
    "th": 17,
-   "trophies": 412,
-   "donated": 342,
-   "received": 274,
+   "trophies": 438,
+   "donated": 347,
+   "received": 362,
    "league": "Titan League 27",
    "heroes": {
     "king": 74,
@@ -447,7 +447,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-26T12:01:16.944Z",
+   "active": "2026-12-26T13:01:19.999Z",
    "seen": true
   },
   {
@@ -521,7 +521,7 @@
    "name": "Dominic Toretto",
    "role": "Member",
    "th": 18,
-   "trophies": 281,
+   "trophies": 345,
    "donated": 9,
    "received": 6631,
    "league": "Titan League 26",
@@ -531,12 +531,12 @@
     "warden": 7,
     "champion": 7,
     "prince": 41,
-    "duke": 5
+    "duke": 6
    },
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-26T09:31:08.978Z",
+   "active": "2026-12-26T13:01:19.999Z",
    "seen": true
   },
   {
@@ -694,7 +694,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-26T12:31:04.896Z",
+   "active": "2026-12-26T13:01:19.999Z",
    "seen": true
   },
   {
@@ -786,7 +786,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2026-12-26T12:31:04.896Z",
+   "active": "2026-12-26T13:01:19.999Z",
    "seen": true
   },
   {
