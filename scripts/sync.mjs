@@ -94,6 +94,14 @@ function collectItems(p) {
   add("spell", p.spells);
   return items;
 }
+// troops, spells and pets for the "flip card" back side: [name, level, max level]
+const PETS = new Set(["L.A.S.S.I", "Electro Owl", "Mighty Yak", "Unicorn", "Frosty", "Diggy", "Poison Lizard", "Phoenix", "Spirit Fox", "Angry Jelly", "Sneezy"]);
+function collectUnits(p) {
+  const pick = list => (list || []).filter(x => x && x.name && typeof x.level === "number" && (!x.village || x.village === "home"));
+  const row = x => [x.name, x.level, x.maxLevel || x.level];
+  const troops = pick(p.troops).filter(x => x.superTroopIsActive === undefined);
+  return { t: troops.filter(x => !PETS.has(x.name)).map(row), s: pick(p.spells).map(row), p: troops.filter(x => PETS.has(x.name)).map(row) };
+}
 const collectBoosts = p => (p.troops || []).filter(t => t.superTroopIsActive && t.name).map(t => t.name).sort();
 
 // Compare one player's last snapshot with the new one. Returns a list of changes.
@@ -134,10 +142,11 @@ console.log("Server IP:", ip0 ? mask(ip0) : "(unknown, will be read from the fir
 KEY = await getKey(ip0);
 console.log("::add-mask::" + KEY);
 const clan = await coc("/clans/" + enc(CLAN));
-const players = [], snaps = {}, parts = {};
+const players = [], snaps = {}, parts = {}, units = {};
 for (const m of clan.memberList || []) {
   let p = {};
   try { p = await coc("/players/" + enc(m.tag)); } catch (e) { console.warn("Skipped", m.tag, e.message); }
+  if (p.tag) units[m.tag] = collectUnits(p);
   if (p.tag) { snaps[m.tag] = { name: m.name, items: collectItems(p), boosts: collectBoosts(p) }; parts[m.tag] = activityParts(p, m, snaps[m.tag].items); }
   const heroes = {};
   for (const h of p.heroes || []) if (HERO[h.name] && (!h.village || h.village === "home")) heroes[HERO[h.name]] = h.level;
@@ -221,4 +230,8 @@ writeFileSync("data/items.json", "{\"updated\":\"" + now + "\",\"players\":{\n" 
 console.log("Upgrades found this run: " + events.length + (prevSnap ? "" : " (first run: baseline saved, nothing to compare yet)"));
 
 writeFileSync("data/clan.json", JSON.stringify({ updated: new Date().toISOString(), clan: { name: clan.name, tag: clan.tag, level: clan.clanLevel, members: clan.members }, war, players }, null, 1));
+let prevUnits = {};
+try { prevUnits = JSON.parse(readFileSync("data/units.json", "utf8")).u || {}; } catch (e) {}
+for (const m of clan.memberList || []) if (!units[m.tag] && prevUnits[m.tag]) units[m.tag] = prevUnits[m.tag];   // keep the last good copy if a player failed to load
+writeFileSync("data/units.json", JSON.stringify({ updated: new Date().toISOString(), u: units }));
 console.log("Saved " + players.length + " members.");
