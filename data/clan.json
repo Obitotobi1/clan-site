@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:01:20.012Z",
+ "updated": "2026-12-26T13:31:04.800Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T13:01:19.998Z",
+  "at": "2026-12-26T13:31:04.785Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -203,7 +203,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 770,
-   "donated": 12839,
+   "donated": 12988,
    "received": 4123,
    "league": "Legend League III",
    "heroes": {
@@ -217,7 +217,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T09:01:22.135Z",
+   "active": "2026-12-26T13:31:04.787Z",
    "seen": true
   },
   {
@@ -378,7 +378,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-26T12:01:16.944Z",
+   "active": "2026-12-26T13:31:04.787Z",
    "seen": true
   },
   {
@@ -432,9 +432,9 @@
    "name": "MD FORHAD",
    "role": "Member",
    "th": 17,
-   "trophies": 438,
+   "trophies": 470,
    "donated": 347,
-   "received": 362,
+   "received": 450,
    "league": "Titan League 27",
    "heroes": {
     "king": 74,
@@ -447,7 +447,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-26T13:01:19.999Z",
+   "active": "2026-12-26T13:31:04.787Z",
    "seen": true
   },
   {
@@ -494,6 +494,29 @@
    "seen": true
   },
   {
+   "tag": "#GQ2U8UG08",
+   "name": "Dominic Toretto",
+   "role": "Member",
+   "th": 18,
+   "trophies": 465,
+   "donated": 52,
+   "received": 6750,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 53,
+    "queen": 34,
+    "warden": 7,
+    "champion": 7,
+    "prince": 41,
+    "duke": 6
+   },
+   "wn": 4,
+   "wa": 8,
+   "wm": 2,
+   "active": "2026-12-26T13:31:04.787Z",
+   "seen": true
+  },
+  {
    "tag": "#P2202G89R",
    "name": "Iron fist",
    "role": "Co-Leader",
@@ -514,29 +537,6 @@
    "wa": 8,
    "wm": 2,
    "active": "2026-12-26T11:01:17.570Z",
-   "seen": true
-  },
-  {
-   "tag": "#GQ2U8UG08",
-   "name": "Dominic Toretto",
-   "role": "Member",
-   "th": 18,
-   "trophies": 345,
-   "donated": 9,
-   "received": 6631,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 53,
-    "queen": 34,
-    "warden": 7,
-    "champion": 7,
-    "prince": 41,
-    "duke": 6
-   },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
-   "active": "2026-12-26T13:01:19.999Z",
    "seen": true
   },
   {
@@ -694,7 +694,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-26T13:01:19.999Z",
+   "active": "2026-12-26T13:31:04.787Z",
    "seen": true
   },
   {
@@ -772,7 +772,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 70,
-   "donated": 994,
+   "donated": 1009,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
    "heroes": {
@@ -786,7 +786,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2026-12-26T13:01:19.999Z",
+   "active": "2026-12-26T13:31:04.787Z",
    "seen": true
   },
   {
@@ -830,7 +830,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T12:01:16.944Z",
+   "active": "2026-12-26T13:31:04.787Z",
    "seen": true
   },
   {
