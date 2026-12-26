@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:31:11.331Z",
+ "updated": "2026-12-26T16:01:19.101Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T15:31:11.316Z",
+  "at": "2026-12-26T16:01:18.791Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -204,7 +204,7 @@
    "th": 19,
    "trophies": 770,
    "donated": 12988,
-   "received": 4123,
+   "received": 4178,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -217,7 +217,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T13:31:04.787Z",
+   "active": "2026-12-26T16:01:18.861Z",
    "seen": true
   },
   {
@@ -424,7 +424,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T13:01:19.999Z",
+   "active": "2026-12-26T16:01:18.861Z",
    "seen": true
   },
   {
@@ -455,7 +455,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 16,
-   "trophies": 232,
+   "trophies": 247,
    "donated": 813,
    "received": 678,
    "league": "Titan League 27",
@@ -470,7 +470,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-26T04:52:28.702Z",
+   "active": "2026-12-26T16:01:18.861Z",
    "seen": true
   },
   {
@@ -544,7 +544,7 @@
    "name": "Kakashi Hatake",
    "role": "Elder",
    "th": 18,
-   "trophies": 46,
+   "trophies": 74,
    "donated": 0,
    "received": 435,
    "league": "Titan League 26",
@@ -568,7 +568,7 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 2223,
+   "donated": 2278,
    "received": 2174,
    "league": "Titan League 26",
    "heroes": {
@@ -582,7 +582,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-25T14:01:16.804Z",
+   "active": "2026-12-26T16:01:18.861Z",
    "seen": true
   },
   {
