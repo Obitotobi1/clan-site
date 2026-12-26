@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:31:04.110Z",
+ "updated": "2026-12-26T04:01:18.150Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-25T05:25:47Z",
   "end": "2026-12-26T05:25:47Z",
   "stars": 75,
-  "ostars": 58,
-  "at": "2026-12-26T03:31:03.666Z",
+  "ostars": 64,
+  "at": "2026-12-26T04:01:18.132Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -599,7 +599,7 @@
    "name": "VAMPIRE 3",
    "role": "Member",
    "th": 17,
-   "trophies": 90,
+   "trophies": 106,
    "donated": 0,
    "received": 0,
    "league": "Titan League 27",
