@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:01:18.833Z",
+ "updated": "2026-12-26T08:30:36.819Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T08:01:18.822Z",
+  "at": "2026-12-26T08:30:36.802Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -204,7 +204,7 @@
    "th": 19,
    "trophies": 770,
    "donated": 12839,
-   "received": 3999,
+   "received": 4117,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -248,7 +248,7 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 61,
+   "trophies": 73,
    "donated": 1113,
    "received": 3357,
    "league": "Electro League 33",
@@ -591,7 +591,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 528,
+   "donated": 646,
    "received": 679,
    "league": "Titan League 26",
    "heroes": {
@@ -605,7 +605,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-26T08:01:18.822Z",
+   "active": "2026-12-26T08:30:36.803Z",
    "seen": true
   },
   {
@@ -636,7 +636,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 403,
+   "trophies": 430,
    "donated": 55,
    "received": 0,
    "league": "Titan League 25",
@@ -648,7 +648,7 @@
     "prince": 61,
     "duke": 14
    },
-   "active": "2026-12-26T08:01:18.822Z",
+   "active": "2026-12-26T08:30:36.803Z",
    "seen": true
   },
   {
@@ -694,7 +694,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-25T11:01:23.212Z",
+   "active": "2026-12-26T08:30:36.803Z",
    "seen": true
   },
   {
