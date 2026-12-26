@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:31:11.128Z",
+ "updated": "2026-12-26T19:39:06.949Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T19:31:11.117Z",
+  "at": "2026-12-26T19:39:06.939Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -954,14 +954,14 @@
    "heroes": {
     "king": 50,
     "queen": 59,
-    "warden": 23,
+    "warden": 24,
     "champion": 12,
     "prince": 46
    },
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2026-12-26T09:01:22.135Z",
+   "active": "2026-12-26T19:39:06.940Z",
    "seen": true
   },
   {
