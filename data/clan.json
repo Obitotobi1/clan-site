@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:31:08.992Z",
+ "updated": "2026-12-26T10:01:26.814Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-26T09:31:08.976Z",
+  "at": "2026-12-26T10:01:26.803Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -410,7 +410,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 2143,
+   "donated": 2183,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -424,7 +424,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T09:31:08.978Z",
+   "active": "2026-12-26T10:01:26.804Z",
    "seen": true
   },
   {
@@ -500,7 +500,7 @@
    "th": 18,
    "trophies": 281,
    "donated": 9,
-   "received": 6576,
+   "received": 6616,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -628,7 +628,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-26T01:31:08.393Z",
+   "active": "2026-12-26T10:01:26.804Z",
    "seen": true
   },
   {
@@ -656,7 +656,7 @@
    "name": "IRFANz",
    "role": "Member",
    "th": 15,
-   "trophies": 309,
+   "trophies": 349,
    "donated": 0,
    "received": 1380,
    "league": "Titan League 25",
@@ -666,12 +666,12 @@
     "warden": 60,
     "champion": 31,
     "prince": 50,
-    "duke": 4
+    "duke": 5
    },
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-25T15:01:18.941Z",
+   "active": "2026-12-26T10:01:26.804Z",
    "seen": true
   },
   {
@@ -771,7 +771,7 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 30,
+   "trophies": 70,
    "donated": 994,
    "received": 2113,
    "league": "P.E.K.K.A League 22",
