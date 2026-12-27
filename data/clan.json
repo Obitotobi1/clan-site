@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:31:09.467Z",
+ "updated": "2026-12-27T07:01:19.913Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-26T06:22:44Z",
   "start": "2026-12-27T05:22:44Z",
   "end": "2026-12-28T05:22:44Z",
-  "stars": 9,
-  "ostars": 5,
-  "at": "2026-12-27T06:31:09.451Z",
+  "stars": 12,
+  "ostars": 8,
+  "at": "2026-12-27T07:01:19.892Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -137,6 +137,10 @@
     "name": "Ab Hi",
     "pos": 20,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -392,7 +396,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-27T06:31:09.452Z",
+   "active": "2026-12-27T07:01:19.893Z",
    "seen": true
   },
   {
@@ -484,7 +488,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-27T03:31:04.694Z",
+   "active": "2026-12-27T07:01:19.893Z",
    "seen": true
   },
   {
@@ -535,7 +539,7 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 416,
+   "trophies": 427,
    "donated": 1415,
    "received": 4081,
    "league": "Titan League 26",
