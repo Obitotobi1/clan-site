@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:01:19.309Z",
+ "updated": "2026-12-27T13:31:08.560Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 45,
   "ostars": 42,
-  "at": "2026-12-27T13:01:19.292Z",
+  "at": "2026-12-27T13:31:08.544Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -446,7 +446,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-27T11:01:18.502Z",
+   "active": "2026-12-27T13:31:08.545Z",
    "seen": true
   },
   {
@@ -650,7 +650,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-27T11:01:18.502Z",
+   "active": "2026-12-27T13:31:08.545Z",
    "seen": true
   },
   {
@@ -681,7 +681,7 @@
    "name": "SAYED 412",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 550,
+   "trophies": 577,
    "donated": 1212,
    "received": 1285,
    "league": "Titan League 25",
@@ -704,7 +704,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 430,
+   "trophies": 447,
    "donated": 83,
    "received": 0,
    "league": "Titan League 25",
