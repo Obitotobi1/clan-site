@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:31:11.773Z",
+ "updated": "2026-12-27T18:01:18.983Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-26T06:22:44Z",
   "start": "2026-12-27T05:22:44Z",
   "end": "2026-12-28T05:22:44Z",
-  "stars": 48,
+  "stars": 54,
   "ostars": 59,
-  "at": "2026-12-27T17:31:11.761Z",
+  "at": "2026-12-27T18:01:18.966Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -107,6 +107,10 @@
      [
       3,
       100
+     ],
+     [
+      3,
+      100
      ]
     ]
    },
@@ -148,6 +152,10 @@
     "name": "Pixel",
     "pos": 15,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -253,7 +261,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 950,
-   "donated": 16309,
+   "donated": 16394,
    "received": 1123,
    "league": "Legend League III",
    "heroes": {
@@ -267,7 +275,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-27T15:31:07.141Z",
+   "active": "2026-12-27T18:01:18.967Z",
    "seen": true
   },
   {
@@ -451,7 +459,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-27T14:01:15.716Z",
+   "active": "2026-12-27T18:01:18.967Z",
    "seen": true
   },
   {
@@ -459,7 +467,7 @@
    "name": "Arijit",
    "role": "Member",
    "th": 17,
-   "trophies": 166,
+   "trophies": 182,
    "donated": 75,
    "received": 854,
    "league": "Dragon League 28",
@@ -497,7 +505,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-27T17:31:11.762Z",
+   "active": "2026-12-27T18:01:18.967Z",
    "seen": true
   },
   {
@@ -711,7 +719,7 @@
    "th": 17,
    "trophies": 447,
    "donated": 83,
-   "received": 0,
+   "received": 85,
    "league": "Titan League 25",
    "heroes": {
     "king": 61,
@@ -721,7 +729,7 @@
     "prince": 61,
     "duke": 15
    },
-   "active": "2026-12-27T12:31:08.137Z",
+   "active": "2026-12-27T18:01:18.967Z",
    "seen": true
   },
   {
