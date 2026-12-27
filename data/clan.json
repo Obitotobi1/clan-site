@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:31:03.472Z",
+ "updated": "2026-12-27T10:01:20.889Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-26T06:22:44Z",
   "start": "2026-12-27T05:22:44Z",
   "end": "2026-12-28T05:22:44Z",
-  "stars": 30,
-  "ostars": 35,
-  "at": "2026-12-27T09:31:03.457Z",
+  "stars": 39,
+  "ostars": 41,
+  "at": "2026-12-27T10:01:20.760Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -94,7 +94,12 @@
     "tag": "#9P9U2LUQC",
     "name": "N0TIMEFORLOSERS",
     "pos": 10,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q009820CG",
@@ -112,7 +117,16 @@
     "tag": "#LCJ9R8RVL",
     "name": "Arijit",
     "pos": 13,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Y2VU2R0QQ",
@@ -272,7 +286,7 @@
    "th": 19,
    "trophies": 673,
    "donated": 3542,
-   "received": 7958,
+   "received": 7988,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -385,7 +399,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 659,
+   "trophies": 678,
    "donated": 1168,
    "received": 1427,
    "league": "Dragon League 30",
@@ -438,7 +452,7 @@
    "heroes": {
     "king": 93,
     "queen": 93,
-    "warden": 74,
+    "warden": 75,
     "champion": 50,
     "prince": 56,
     "duke": 20
@@ -446,7 +460,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-27T09:31:03.459Z",
+   "active": "2026-12-27T10:01:20.805Z",
    "seen": true
   },
   {
@@ -455,7 +469,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 2324,
+   "donated": 2354,
    "received": 118,
    "league": "Dragon League 28",
    "heroes": {
@@ -469,7 +483,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-27T01:31:21.623Z",
+   "active": "2026-12-27T10:01:20.805Z",
    "seen": true
   },
   {
@@ -706,7 +720,7 @@
    "received": 1433,
    "league": "Titan League 25",
    "heroes": {
-    "king": 82,
+    "king": 83,
     "queen": 85,
     "warden": 60,
     "champion": 31,
@@ -716,7 +730,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-26T15:12:54.062Z",
+   "active": "2026-12-27T10:01:20.805Z",
    "seen": true
   },
   {
@@ -875,7 +889,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-27T06:01:34.324Z",
+   "active": "2026-12-27T10:01:20.805Z",
    "seen": true
   },
   {
