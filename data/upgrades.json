@@ -1,4 +1,6 @@
-{"updated":"2026-12-27T16:01:32.860Z","events":[{"t":"2026-12-27T16:01:32.860Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"spell","v":"home","i":"Bat Spell","k":"up","f":3,"l":4},
+{"updated":"2026-12-27T16:31:05.497Z","events":[{"t":"2026-12-27T16:31:05.497Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"bb","i":"Battle Copter","k":"new","l":1},
+{"t":"2026-12-27T16:31:05.497Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"spell","v":"home","i":"Overgrowth Spell","k":"up","f":1,"l":2},
+{"t":"2026-12-27T16:01:32.860Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"spell","v":"home","i":"Bat Spell","k":"up","f":3,"l":4},
 {"t":"2026-12-27T15:31:07.141Z","tag":"#QPGQCCYCQ","n":"let me win","c":"hero","v":"home","i":"Barbarian King","k":"up","f":77,"l":78},
 {"t":"2026-12-27T14:01:15.716Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"hero","v":"home","i":"Barbarian King","k":"up","f":60,"l":61},
 {"t":"2026-12-27T14:01:15.716Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Stick Horse","k":"new","l":1},
@@ -395,6 +397,4 @@
 {"t":"2026-12-16T10:31:05.966Z","tag":"#G0QR98LPU","n":"Amado","c":"troop","v":"home","i":"Valkyrie","k":"up","f":2,"l":3},
 {"t":"2026-12-16T09:31:07.040Z","tag":"#GRR0CG22V","n":"los mega","c":"spell","v":"home","i":"Overgrowth Spell","k":"up","f":1,"l":2},
 {"t":"2026-12-16T09:01:24.433Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":9,"l":10},
-{"t":"2026-12-16T07:48:19.410Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Wizard","k":"up","f":11,"l":12},
-{"t":"2026-12-16T07:48:19.410Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Dragon","k":"up","f":13,"l":14},
-{"t":"2026-12-16T07:48:19.410Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"equip","v":"home","i":"Monolith Arrow","k":"up","f":15,"l":17}]}
+{"t":"2026-12-16T07:48:19.410Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Wizard","k":"up","f":11,"l":12}]}
