@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:01:16.957Z",
+ "updated": "2026-12-27T05:31:09.165Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -7,7 +7,7 @@
   "members": 40
  },
  "war": {
-  "state": "preparation",
+  "state": "inWar",
   "size": 25,
   "per": 2,
   "opp": "TANGKHUL VERGIN",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-27T05:01:16.940Z",
+  "at": "2026-12-27T05:31:09.152Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -786,7 +786,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2026-12-27T04:01:15.251Z",
+   "active": "2026-12-27T05:31:09.153Z",
    "seen": true
   },
   {
