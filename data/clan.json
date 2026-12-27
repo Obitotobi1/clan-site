@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:31:08.614Z",
+ "updated": "2026-12-27T08:01:31.961Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-26T06:22:44Z",
   "start": "2026-12-27T05:22:44Z",
   "end": "2026-12-28T05:22:44Z",
-  "stars": 12,
-  "ostars": 14,
-  "at": "2026-12-27T07:31:08.601Z",
+  "stars": 15,
+  "ostars": 32,
+  "at": "2026-12-27T08:01:31.949Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -46,7 +46,12 @@
     "tag": "#G8YRVQ8UR",
     "name": "Soumya 2008",
     "pos": 5,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q09URL09Q",
@@ -221,7 +226,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 791,
-   "donated": 12988,
+   "donated": 13064,
    "received": 4178,
    "league": "Legend League III",
    "heroes": {
@@ -235,7 +240,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-26T16:01:18.861Z",
+   "active": "2026-12-27T08:01:31.950Z",
    "seen": true
   },
   {
@@ -245,7 +250,7 @@
    "th": 19,
    "trophies": 673,
    "donated": 3542,
-   "received": 7801,
+   "received": 7918,
    "league": "Legend League III",
    "heroes": {
     "king": 92,
@@ -258,7 +263,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-27T06:01:34.324Z",
+   "active": "2026-12-27T08:01:31.950Z",
    "seen": true
   },
   {
@@ -609,7 +614,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 646,
+   "donated": 687,
    "received": 679,
    "league": "Titan League 26",
    "heroes": {
@@ -623,7 +628,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-26T15:01:20.331Z",
+   "active": "2026-12-27T08:01:31.950Z",
    "seen": true
   },
   {
