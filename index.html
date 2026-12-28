@@ -548,6 +548,7 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
     <label>Player tag<input id="ftg" placeholder="#XXXXXXXX"></label>
     <label>Town Hall<input id="fth" type="number" min="0" max="20"></label>
     <label>Phone (WhatsApp), with country code<input id="fph" inputmode="tel" placeholder="e.g. 919876543210"></label>
+    <label>Animated background file (GIF in the bg folder)<input id="fbg" placeholder="e.g. bg/obito.gif (leave empty for none)"></label>
     <div class="hxl">Hero levels (0 = not unlocked yet, shown black &amp; white)</div><label>Barbarian King<input id="fh_king" type="number" min="0" max="200"></label><label>Archer Queen<input id="fh_queen" type="number" min="0" max="200"></label><label>Minion Prince<input id="fh_prince" type="number" min="0" max="200"></label><label>Grand Warden<input id="fh_warden" type="number" min="0" max="200"></label><label>Royal Champion<input id="fh_champion" type="number" min="0" max="200"></label><label>Dragon Duke<input id="fh_duke" type="number" min="0" max="200"></label>
     <label class="w">Monthly note<textarea id="fno" rows="2"></textarea></label>
   </div>
@@ -675,12 +676,13 @@ function render(){
 function openForm(x){
   cur=x?x.id:null;$("dt").textContent=x?"Edit member":"Add member";
   const d=x||{name:"",role:"Member",last:"Recently",trust:0,activity:0,behaviour:"Not rated",attack:0,defense:0,donated:0,received:0,trophies:0,note:"",tag:"",th:0,league:""};
-  $("fn").value=d.name;$("fro").value=d.role;if(![...$("fls").options].some(o=>o.value===d.last||o.text===d.last)){const o=document.createElement("option");o.textContent=d.last;$("fls").appendChild(o)}$("fls").value=d.last;$("ftr").value=d.trust;$("fac").value=d.activity;$("fbe").value=d.behaviour;$("fat").value=d.attack;$("fde").value=d.defense;$("fdo").value=d.donated;$("frc").value=d.received;$("flg").value=d.league||"";$("fno").value=d.note;$("ftg").value=d.tag||"";$("fth").value=d.th||0;$("fph").value=d.phone||(x&&C[x.name])||"";HEROES.forEach(h=>{$("fh_"+h[0]).value=(d.heroes&&d.heroes[h[0]])||0});
+  $("fn").value=d.name;$("fro").value=d.role;if(![...$("fls").options].some(o=>o.value===d.last||o.text===d.last)){const o=document.createElement("option");o.textContent=d.last;$("fls").appendChild(o)}$("fls").value=d.last;$("ftr").value=d.trust;$("fac").value=d.activity;$("fbe").value=d.behaviour;$("fat").value=d.attack;$("fde").value=d.defense;$("fdo").value=d.donated;$("frc").value=d.received;$("flg").value=d.league||"";$("fno").value=d.note;$("ftg").value=d.tag||"";$("fth").value=d.th||0;$("fph").value=d.phone||(x&&C[x.name])||"";$("fbg").value=d.bgfile||"";HEROES.forEach(h=>{$("fh_"+h[0]).value=(d.heroes&&d.heroes[h[0]])||0});
   $("dm").showModal();
 }
 $("fs").onclick=()=>{
   const n=$("fn").value.trim();if(!n){$("fn").focus();return}
-  const d={name:n,role:$("fro").value,last:$("fls").value,trust:Math.min(100,Math.max(0,Math.round(+$("ftr").value||0))),activity:+$("fac").value,behaviour:$("fbe").value,attack:+$("fat").value,defense:+$("fde").value,donated:+$("fdo").value||0,received:+$("frc").value||0,league:$("flg").value,note:$("fno").value.trim(),tag:normTag($("ftg").value),th:Math.max(0,Math.min(20,Math.round(+$("fth").value||0))),phone:$("fph").value.replace(/\D/g,"").replace(/^0+/,"")};
+  const d={name:n,role:$("fro").value,last:$("fls").value,trust:Math.min(100,Math.max(0,Math.round(+$("ftr").value||0))),activity:+$("fac").value,behaviour:$("fbe").value,attack:+$("fat").value,defense:+$("fde").value,donated:+$("fdo").value||0,received:+$("frc").value||0,league:$("flg").value,note:$("fno").value.trim(),tag:normTag($("ftg").value),th:Math.max(0,Math.min(20,Math.round(+$("fth").value||0))),phone:$("fph").value.replace(/\D/g,"").replace(/^0+/,""),bgfile:$("fbg").value.trim()};
+  if(d.bgfile&&!/^bg\/[A-Za-z0-9._-]+\.(gif|webp|png|jpe?g)$/i.test(d.bgfile)){alert("The animated background must look like bg/name.gif (a file in the bg folder).");$("fbg").focus();return}
   if(d.phone&&(d.phone.length<8||d.phone.length>15)){alert("The phone number looks wrong. Use digits with the country code, for example 919876543210.");$("fph").focus();return}
   d.heroes=readHeroes();
   if(cur){Object.assign(S.members.find(x=>x.id===cur),d)}else{d.id=Date.now();d.rank=0;S.members.push(d)}
@@ -1780,7 +1782,8 @@ button.bs-ok:disabled,button.bs-er:disabled{opacity:1}
       var b=cs[i].querySelector(".mt[data-more]");if(!b)continue;
       var nm=cs[i].querySelector(".nm"),pp=window.PICS&&nm?window.PICS[nk(nm.textContent)]:null;
       if(pp&&!(pp.data&&OK.test(pp.data)))pp=null;
-      var gf=!RM&&GIFS[b.getAttribute("data-more")];if(gf&&!GOK.test(gf.u))gf=null;
+      var mid=b.getAttribute("data-more"),mm=typeof S!=="undefined"&&S.members?S.members.find(function(q){return String(q.id)===mid}):null;
+      var gf=!RM&&(GIFS[mid]||(mm&&mm.bgfile?{u:mm.bgfile,p:"center 30%",o:.92,b:1}:null));if(gf&&!GOK.test(gf.u))gf=null;
       var d=gf?{u:gf.u,p:gf.p||"center",o:gf.o||.92,b:gf.b||1}:pp?{u:pp.data,p:"center "+(+pp.y||50)+"%",o:.92,b:1}:PBG[b.getAttribute("data-more")];
       if(!d)continue;var sig=gf?"g"+gf.u:pp?"m"+pp.at:"s";if(cs[i].getAttribute("data-pg")===sig)continue;
       cs[i].setAttribute("data-pg",sig);
