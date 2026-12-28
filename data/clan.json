@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:31:09.882Z",
+ "updated": "2026-12-28T18:01:26.903Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T17:31:09.868Z",
+  "at": "2026-12-28T18:01:26.888Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -251,6 +251,29 @@
    "seen": true
   },
   {
+   "tag": "#G8YRVQ8UR",
+   "name": "Soumya 2008",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 12,
+   "donated": 0,
+   "received": 119,
+   "league": "Electro League 33",
+   "heroes": {
+    "king": 92,
+    "queen": 101,
+    "warden": 76,
+    "champion": 45,
+    "prince": 84,
+    "duke": 25
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 0,
+   "active": "2026-12-28T07:31:07.489Z",
+   "seen": true
+  },
+  {
    "tag": "#QPGQCCYCQ",
    "name": "let me win",
    "role": "Elder",
@@ -271,29 +294,6 @@
    "wa": 4,
    "wm": 1,
    "active": "2026-12-28T17:31:09.869Z",
-   "seen": true
-  },
-  {
-   "tag": "#G8YRVQ8UR",
-   "name": "Soumya 2008",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 0,
-   "received": 119,
-   "league": "Electro League 33",
-   "heroes": {
-    "king": 92,
-    "queen": 101,
-    "warden": 76,
-    "champion": 45,
-    "prince": 84,
-    "duke": 25
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 0,
-   "active": "2026-12-28T07:31:07.489Z",
    "seen": true
   },
   {
@@ -714,7 +714,7 @@
    "received": 0,
    "league": "Titan League 25",
    "heroes": {
-    "king": 83,
+    "king": 84,
     "queen": 85,
     "warden": 60,
     "champion": 31,
@@ -724,7 +724,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-28T17:31:09.869Z",
+   "active": "2026-12-28T18:01:26.889Z",
    "seen": true
   },
   {
