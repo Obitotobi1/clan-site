@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:01:26.903Z",
+ "updated": "2026-12-28T18:31:10.973Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T18:01:26.888Z",
+  "at": "2026-12-28T18:31:10.963Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -209,7 +209,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 0,
+   "trophies": 19,
    "donated": 194,
    "received": 0,
    "league": "Legend League III",
@@ -255,7 +255,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 12,
+   "trophies": 66,
    "donated": 0,
    "received": 119,
    "league": "Electro League 33",
@@ -270,7 +270,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T07:31:07.489Z",
+   "active": "2026-12-28T18:31:10.964Z",
    "seen": true
   },
   {
@@ -408,7 +408,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T12:01:22.778Z",
+   "active": "2026-12-28T18:31:10.964Z",
    "seen": true
   },
   {
