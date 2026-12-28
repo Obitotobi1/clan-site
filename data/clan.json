@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T15:31:14.665Z",
+ "updated": "2026-12-28T16:01:25.424Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 41
+  "members": 42
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T15:31:14.653Z",
+  "at": "2026-12-28T16:01:25.408Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -726,6 +726,26 @@
    "wm": 4,
    "active": "2026-12-28T15:31:14.654Z",
    "seen": true
+  },
+  {
+   "tag": "#2P90JQCQL",
+   "name": "Des1gner",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 71,
+    "queen": 75,
+    "warden": 50,
+    "champion": 38,
+    "prince": 49,
+    "duke": 9
+   },
+   "active": "2026-12-28T16:01:25.410Z",
+   "seen": false
   },
   {
    "tag": "#Y22QYC9CL",
