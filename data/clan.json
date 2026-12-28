@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:31:08.865Z",
+ "updated": "2026-12-28T05:01:22.811Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 75,
   "ostars": 61,
-  "at": "2026-12-28T04:31:08.848Z",
+  "at": "2026-12-28T05:01:22.796Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -37,7 +37,16 @@
     "tag": "#2PR8L0LL8",
     "name": "aakhilis",
     "pos": 2,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RLP9R8R0",
@@ -199,7 +208,16 @@
     "tag": "#GQ2U8UG08",
     "name": "Dominic Toretto",
     "pos": 17,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#289CQPC2Q",
@@ -316,7 +334,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 791,
-   "donated": 13123,
+   "donated": 13325,
    "received": 4183,
    "league": "Legend League III",
    "heroes": {
@@ -330,7 +348,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-28T04:31:08.849Z",
+   "active": "2026-12-28T05:01:22.797Z",
    "seen": true
   },
   {
@@ -338,7 +356,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 681,
+   "trophies": 696,
    "donated": 3542,
    "received": 8006,
    "league": "Legend League III",
@@ -399,7 +417,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 1,
-   "active": "2026-12-28T04:31:08.849Z",
+   "active": "2026-12-28T05:01:22.797Z",
    "seen": true
   },
   {
@@ -613,7 +631,7 @@
    "th": 18,
    "trophies": 465,
    "donated": 52,
-   "received": 6750,
+   "received": 6869,
    "league": "Titan League 26",
    "heroes": {
     "king": 53,
@@ -626,7 +644,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2026-12-27T19:31:09.970Z",
+   "active": "2026-12-28T05:01:22.797Z",
    "seen": true
   },
   {
@@ -909,7 +927,7 @@
    "th": 15,
    "trophies": 286,
    "donated": 99,
-   "received": 3439,
+   "received": 3522,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -921,7 +939,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-26T09:31:08.978Z",
+   "active": "2026-12-28T05:01:22.797Z",
    "seen": true
   },
   {
