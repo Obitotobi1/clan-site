@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:01:18.228Z",
+ "updated": "2026-12-28T08:31:05.534Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T08:01:18.211Z",
+  "at": "2026-12-28T08:31:05.421Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -500,7 +500,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-28T05:01:22.797Z",
+   "active": "2026-12-28T08:31:05.445Z",
    "seen": true
   },
   {
@@ -598,12 +598,12 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 0,
+   "donated": 82,
    "received": 0,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
-    "queen": 95,
+    "queen": 96,
     "warden": 71,
     "champion": 45,
     "prince": 80,
@@ -612,7 +612,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-27T14:01:15.716Z",
+   "active": "2026-12-28T08:31:05.445Z",
    "seen": true
   },
   {
@@ -829,7 +829,7 @@
    "th": 15,
    "trophies": 0,
    "donated": 0,
-   "received": 0,
+   "received": 82,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -841,7 +841,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 4,
-   "active": "2026-12-28T08:01:18.212Z",
+   "active": "2026-12-28T08:31:05.445Z",
    "seen": true
   },
   {
@@ -863,7 +863,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T05:31:11.312Z",
+   "active": "2026-12-28T08:31:05.445Z",
    "seen": true
   },
   {
