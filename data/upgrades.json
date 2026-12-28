@@ -1,4 +1,8 @@
-{"updated":"2026-12-28T12:31:10.219Z","events":[{"t":"2026-12-28T12:31:10.219Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"hero","v":"home","i":"Barbarian King","k":"up","f":61,"l":62},
+{"updated":"2026-12-28T13:01:25.459Z","events":[{"t":"2026-12-28T13:01:25.459Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"hero","v":"home","i":"Grand Warden","k":"up","f":55,"l":56},
+{"t":"2026-12-28T13:01:25.459Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"hero","v":"home","i":"Barbarian King","k":"up","f":85,"l":86},
+{"t":"2026-12-28T13:01:25.459Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"hero","v":"home","i":"Grand Warden","k":"up","f":64,"l":65},
+{"t":"2026-12-28T13:01:25.459Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"troop","v":"home","i":"Electro Dragon","k":"up","f":6,"l":7},
+{"t":"2026-12-28T12:31:10.219Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"hero","v":"home","i":"Barbarian King","k":"up","f":61,"l":62},
 {"t":"2026-12-28T12:31:10.219Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"hero","v":"home","i":"Grand Warden","k":"up","f":42,"l":43},
 {"t":"2026-12-28T12:01:22.778Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"hero","v":"home","i":"Grand Warden","k":"up","f":41,"l":42},
 {"t":"2026-12-28T11:01:25.033Z","tag":"#2UPJQLUQL","n":"matalu","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":17,"l":18},
@@ -393,8 +397,4 @@
 {"t":"2026-12-17T11:01:14.389Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Sneaky Goblin","k":"new","l":1},
 {"t":"2026-12-17T11:01:14.389Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1},
 {"t":"2026-12-17T10:28:21.954Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Dragon","k":"up","f":10,"l":11},
-{"t":"2026-12-17T09:31:00.707Z","tag":"#2RLP9R8R0","n":"Naruto Uzumaki","c":"troop","v":"home","i":"Giant Wizard Squad","k":"new","l":1},
-{"t":"2026-12-17T09:31:00.707Z","tag":"#2RLP9R8R0","n":"Naruto Uzumaki","c":"troop","v":"home","i":"Poison Lizard","k":"up","f":2,"l":3},
-{"t":"2026-12-17T09:31:00.707Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"hero","v":"home","i":"Archer Queen","k":"up","f":82,"l":83},
-{"t":"2026-12-17T09:31:00.707Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":10,"l":11},
-{"t":"2026-12-17T09:01:19.954Z","tag":"#Q2PRQ8UUL","n":"Tolendro","c":"hero","v":"home","i":"Barbarian King","k":"up","f":15,"l":16}]}
+{"t":"2026-12-17T09:31:00.707Z","tag":"#2RLP9R8R0","n":"Naruto Uzumaki","c":"troop","v":"home","i":"Giant Wizard Squad","k":"new","l":1}]}
