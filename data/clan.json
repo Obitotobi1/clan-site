@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T18:31:10.973Z",
+ "updated": "2026-12-28T19:01:25.772Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 42
+  "members": 43
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T18:31:10.963Z",
+  "at": "2026-12-28T19:01:25.760Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -210,12 +210,12 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 19,
-   "donated": 194,
+   "donated": 254,
    "received": 0,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
-    "queen": 111,
+    "queen": 112,
     "warden": 86,
     "champion": 56,
     "prince": 96,
@@ -224,7 +224,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T06:31:21.204Z",
+   "active": "2026-12-28T19:01:25.761Z",
    "seen": true
   },
   {
@@ -326,7 +326,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 0,
-   "received": 94,
+   "received": 154,
    "league": "Electro League 32",
    "heroes": {
     "king": 61,
@@ -339,7 +339,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T06:31:21.204Z",
+   "active": "2026-12-28T19:01:25.761Z",
    "seen": true
   },
   {
@@ -394,7 +394,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 0,
+   "donated": 57,
    "received": 0,
    "league": "Dragon League 28",
    "heroes": {
@@ -408,7 +408,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T18:31:10.964Z",
+   "active": "2026-12-28T19:01:25.761Z",
    "seen": true
   },
   {
@@ -634,6 +634,26 @@
    "wm": 0,
    "active": "2026-12-28T14:31:11.928Z",
    "seen": true
+  },
+  {
+   "tag": "#Q0CPJJ8RJ",
+   "name": "BERT RALSUN",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 57,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 87,
+    "queen": 95,
+    "warden": 70,
+    "champion": 38,
+    "prince": 45,
+    "duke": 15
+   },
+   "active": "2026-12-28T19:01:25.761Z",
+   "seen": false
   },
   {
    "tag": "#Y2VU2R0QQ",
