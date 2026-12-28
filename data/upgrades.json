@@ -1,4 +1,9 @@
-{"updated":"2026-12-28T14:31:11.928Z","events":[{"t":"2026-12-28T13:31:16.925Z","tag":"#PJCRRUPLJ","n":"Emperor ABHINAV","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":11,"l":12},
+{"updated":"2026-12-28T15:01:25.722Z","events":[{"t":"2026-12-28T15:01:25.722Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":8,"l":9},
+{"t":"2026-12-28T15:01:25.722Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Rocket Backpack","k":"up","f":22,"l":23},
+{"t":"2026-12-28T15:01:25.722Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":14,"l":16},
+{"t":"2026-12-28T15:01:25.722Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"hero","v":"home","i":"Minion Prince","k":"up","f":68,"l":69},
+{"t":"2026-12-28T15:01:25.722Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Valkyrie","k":"up","f":10,"l":11},
+{"t":"2026-12-28T13:31:16.925Z","tag":"#PJCRRUPLJ","n":"Emperor ABHINAV","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":11,"l":12},
 {"t":"2026-12-28T13:31:16.925Z","tag":"#PJCRRUPLJ","n":"Emperor ABHINAV","c":"spell","v":"home","i":"Heroic Spell","k":"up","f":1,"l":2},
 {"t":"2026-12-28T13:01:25.459Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"hero","v":"home","i":"Grand Warden","k":"up","f":55,"l":56},
 {"t":"2026-12-28T13:01:25.459Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"hero","v":"home","i":"Barbarian King","k":"up","f":85,"l":86},
@@ -392,9 +397,4 @@
 {"t":"2026-12-17T14:31:02.031Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"hero","v":"bb","i":"Battle Copter","k":"up","f":27,"l":28},
 {"t":"2026-12-17T14:31:02.031Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"troop","v":"bb","i":"Drop Ship","k":"up","f":19,"l":20},
 {"t":"2026-12-17T13:01:17.141Z","tag":"#GCCU92Q20","n":"zayan","c":"equip","v":"home","i":"Giant Gauntlet","k":"up","f":7,"l":9},
-{"t":"2026-12-17T13:01:17.141Z","tag":"#GCCU92Q20","n":"zayan","c":"equip","v":"home","i":"Frozen Arrow","k":"up","f":6,"l":12},
-{"t":"2026-12-17T13:01:17.141Z","tag":"#GCCU92Q20","n":"zayan","c":"equip","v":"home","i":"Rage Vial","k":"up","f":1,"l":5},
-{"t":"2026-12-17T12:31:04.376Z","tag":"#Q009820CG","n":"ἶω ᵂᵒˡᶠ 亗","c":"equip","v":"home","i":"Blizzard Axe","k":"new","l":14},
-{"t":"2026-12-17T11:01:14.389Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Super Wall Breaker","k":"new","l":1},
-{"t":"2026-12-17T11:01:14.389Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Sneaky Goblin","k":"new","l":1},
-{"t":"2026-12-17T11:01:14.389Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1}]}
+{"t":"2026-12-17T13:01:17.141Z","tag":"#GCCU92Q20","n":"zayan","c":"equip","v":"home","i":"Frozen Arrow","k":"up","f":6,"l":12}]}
