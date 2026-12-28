@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:01:18.126Z",
+ "updated": "2026-12-28T22:31:11.952Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T22:01:18.107Z",
+  "at": "2026-12-28T22:31:11.938Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -343,6 +343,29 @@
    "seen": true
   },
   {
+   "tag": "#2RLP9R8R0",
+   "name": "Naruto Uzumaki",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 14,
+   "donated": 55,
+   "received": 0,
+   "league": "Electro League 31",
+   "heroes": {
+    "king": 90,
+    "queen": 96,
+    "warden": 72,
+    "champion": 35,
+    "prince": 61,
+    "duke": 12
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 0,
+   "active": "2026-12-28T13:01:25.459Z",
+   "seen": true
+  },
+  {
    "tag": "#Q009820CG",
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
@@ -363,29 +386,6 @@
    "wa": 6,
    "wm": 4,
    "active": "2026-12-26T10:31:06.287Z",
-   "seen": true
-  },
-  {
-   "tag": "#2RLP9R8R0",
-   "name": "Naruto Uzumaki",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 55,
-   "received": 0,
-   "league": "Electro League 31",
-   "heroes": {
-    "king": 90,
-    "queen": 96,
-    "warden": 72,
-    "champion": 35,
-    "prince": 61,
-    "duke": 12
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 0,
-   "active": "2026-12-28T13:01:25.459Z",
    "seen": true
   },
   {
