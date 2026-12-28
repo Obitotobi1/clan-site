@@ -1,4 +1,5 @@
-{"updated":"2026-12-28T11:31:09.660Z","events":[{"t":"2026-12-28T11:01:25.033Z","tag":"#2UPJQLUQL","n":"matalu","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":17,"l":18},
+{"updated":"2026-12-28T12:01:22.778Z","events":[{"t":"2026-12-28T12:01:22.778Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"hero","v":"home","i":"Grand Warden","k":"up","f":41,"l":42},
+{"t":"2026-12-28T11:01:25.033Z","tag":"#2UPJQLUQL","n":"matalu","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":17,"l":18},
 {"t":"2026-12-28T11:01:25.033Z","tag":"#2UPJQLUQL","n":"matalu","c":"troop","v":"home","i":"Ice Golem","k":"up","f":8,"l":9},
 {"t":"2026-12-28T10:31:10.563Z","tag":"#2RLP9R8R0","n":"Naruto Uzumaki","c":"equip","v":"home","i":"Dark Crown","k":"up","f":17,"l":20},
 {"t":"2026-12-28T10:01:16.242Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"spell","v":"home","i":"Totem Spell","k":"up","f":2,"l":3},
@@ -396,5 +397,4 @@
 {"t":"2026-12-17T09:31:00.707Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":10,"l":11},
 {"t":"2026-12-17T09:01:19.954Z","tag":"#Q2PRQ8UUL","n":"Tolendro","c":"hero","v":"home","i":"Barbarian King","k":"up","f":15,"l":16},
 {"t":"2026-12-17T09:01:19.954Z","tag":"#Q2PRQ8UUL","n":"Tolendro","c":"hero","v":"home","i":"Minion Prince","k":"up","f":7,"l":8},
-{"t":"2026-12-17T09:01:19.954Z","tag":"#Q2PRQ8UUL","n":"Tolendro","c":"troop","v":"home","i":"Giant","k":"up","f":5,"l":6},
-{"t":"2026-12-17T06:31:05.703Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":2,"l":3}]}
+{"t":"2026-12-17T09:01:19.954Z","tag":"#Q2PRQ8UUL","n":"Tolendro","c":"troop","v":"home","i":"Giant","k":"up","f":5,"l":6}]}
