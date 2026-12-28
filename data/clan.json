@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:01:25.772Z",
+ "updated": "2026-12-28T19:31:22.629Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T19:01:25.760Z",
+  "at": "2026-12-28T19:31:22.616Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -209,7 +209,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 19,
+   "trophies": 168,
    "donated": 254,
    "received": 0,
    "league": "Legend League III",
@@ -224,7 +224,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T19:01:25.761Z",
+   "active": "2026-12-28T19:31:22.617Z",
    "seen": true
   },
   {
@@ -232,7 +232,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 0,
+   "trophies": 15,
    "donated": 325,
    "received": 181,
    "league": "Legend League III",
@@ -297,6 +297,29 @@
    "seen": true
   },
   {
+   "tag": "#Q09URL09Q",
+   "name": "Pain Tendo",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 40,
+   "donated": 0,
+   "received": 154,
+   "league": "Electro League 32",
+   "heroes": {
+    "king": 61,
+    "queen": 75,
+    "warden": 53,
+    "champion": 20,
+    "prince": 51,
+    "duke": 19
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 0,
+   "active": "2026-12-28T19:31:22.617Z",
+   "seen": true
+  },
+  {
    "tag": "#8QGC2QCR",
    "name": "Obito Uchiha",
    "role": "Leader",
@@ -317,29 +340,6 @@
    "wa": 10,
    "wm": 4,
    "active": "2026-12-28T15:31:14.654Z",
-   "seen": true
-  },
-  {
-   "tag": "#Q09URL09Q",
-   "name": "Pain Tendo",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 0,
-   "received": 154,
-   "league": "Electro League 32",
-   "heroes": {
-    "king": 61,
-    "queen": 75,
-    "warden": 53,
-    "champion": 20,
-    "prince": 51,
-    "duke": 19
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 0,
-   "active": "2026-12-28T19:01:25.761Z",
    "seen": true
   },
   {
