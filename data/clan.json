@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:01:22.811Z",
+ "updated": "2026-12-28T05:31:11.324Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -7,7 +7,7 @@
   "members": 40
  },
  "war": {
-  "state": "inWar",
+  "state": "warEnded",
   "size": 25,
   "per": 2,
   "opp": "TANGKHUL VERGIN",
@@ -16,7 +16,7 @@
   "end": "2026-12-28T05:22:44Z",
   "stars": 75,
   "ostars": 61,
-  "at": "2026-12-28T05:01:22.796Z",
+  "at": "2026-12-28T05:31:11.311Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -311,8 +311,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 967,
-   "donated": 16518,
-   "received": 1123,
+   "donated": 0,
+   "received": 0,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -322,8 +322,8 @@
     "prince": 96,
     "duke": 30
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 0,
    "active": "2026-12-27T19:01:21.329Z",
    "seen": true
@@ -334,8 +334,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 791,
-   "donated": 13325,
-   "received": 4183,
+   "donated": 0,
+   "received": 1,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -345,33 +345,10 @@
     "prince": 64,
     "duke": 19
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 0,
    "active": "2026-12-28T05:01:22.797Z",
-   "seen": true
-  },
-  {
-   "tag": "#G8YRVQ8UR",
-   "name": "Soumya 2008",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 696,
-   "donated": 3542,
-   "received": 8006,
-   "league": "Legend League III",
-   "heroes": {
-    "king": 92,
-    "queen": 101,
-    "warden": 76,
-    "champion": 45,
-    "prince": 84,
-    "duke": 25
-   },
-   "wn": 4,
-   "wa": 8,
-   "wm": 0,
-   "active": "2026-12-27T15:01:22.953Z",
    "seen": true
   },
   {
@@ -380,8 +357,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 153,
-   "donated": 1113,
-   "received": 3481,
+   "donated": 0,
+   "received": 0,
    "league": "Electro League 33",
    "heroes": {
     "king": 61,
@@ -391,8 +368,8 @@
     "prince": 51,
     "duke": 19
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 0,
    "active": "2026-12-27T19:01:21.329Z",
    "seen": true
@@ -403,8 +380,8 @@
    "role": "Elder",
    "th": 19,
    "trophies": 0,
-   "donated": 122,
-   "received": 59,
+   "donated": 0,
+   "received": 0,
    "league": "Electro League 33",
    "heroes": {
     "king": 78,
@@ -414,33 +391,33 @@
     "prince": 70,
     "duke": 19
    },
-   "wn": 1,
-   "wa": 2,
+   "wn": 2,
+   "wa": 4,
    "wm": 1,
    "active": "2026-12-28T05:01:22.797Z",
    "seen": true
   },
   {
-   "tag": "#Q009820CG",
-   "name": "ἶω ᵂᵒˡᶠ 亗",
+   "tag": "#G8YRVQ8UR",
+   "name": "Soumya 2008",
    "role": "Co-Leader",
-   "th": 17,
-   "trophies": 240,
-   "donated": 1534,
-   "received": 3019,
-   "league": "Electro League 32",
+   "th": 19,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Electro League 33",
    "heroes": {
-    "king": 99,
-    "queen": 100,
-    "warden": 75,
-    "champion": 46,
-    "prince": 61,
-    "duke": 17
+    "king": 92,
+    "queen": 101,
+    "warden": 76,
+    "champion": 45,
+    "prince": 84,
+    "duke": 25
    },
-   "wn": 2,
-   "wa": 4,
-   "wm": 2,
-   "active": "2026-12-26T10:31:06.287Z",
+   "wn": 5,
+   "wa": 10,
+   "wm": 0,
+   "active": "2026-12-28T05:31:11.312Z",
    "seen": true
   },
   {
@@ -449,8 +426,8 @@
    "role": "Leader",
    "th": 19,
    "trophies": 0,
-   "donated": 4757,
-   "received": 1429,
+   "donated": 0,
+   "received": 0,
    "league": "Electro League 32",
    "heroes": {
     "king": 75,
@@ -460,10 +437,33 @@
     "prince": 55,
     "duke": 7
    },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
    "active": "2026-12-26T11:01:17.570Z",
+   "seen": true
+  },
+  {
+   "tag": "#Q009820CG",
+   "name": "ἶω ᵂᵒˡᶠ 亗",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Electro League 31",
+   "heroes": {
+    "king": 99,
+    "queen": 100,
+    "warden": 75,
+    "champion": 46,
+    "prince": 61,
+    "duke": 17
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 4,
+   "active": "2026-12-26T10:31:06.287Z",
    "seen": true
   },
   {
@@ -472,8 +472,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 678,
-   "donated": 1183,
-   "received": 1427,
+   "donated": 0,
+   "received": 0,
    "league": "Dragon League 30",
    "heroes": {
     "king": 90,
@@ -483,8 +483,8 @@
     "prince": 61,
     "duke": 12
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 0,
    "active": "2026-12-28T04:01:19.341Z",
    "seen": true
@@ -495,8 +495,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 262,
-   "donated": 1418,
-   "received": 652,
+   "donated": 0,
+   "received": 0,
    "league": "Dragon League 28",
    "heroes": {
     "king": 84,
@@ -506,33 +506,10 @@
     "prince": 65,
     "duke": 24
    },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
    "active": "2026-12-27T18:31:13.593Z",
-   "seen": true
-  },
-  {
-   "tag": "#LCJ9R8RVL",
-   "name": "Arijit",
-   "role": "Member",
-   "th": 17,
-   "trophies": 182,
-   "donated": 75,
-   "received": 854,
-   "league": "Dragon League 28",
-   "heroes": {
-    "king": 93,
-    "queen": 93,
-    "warden": 75,
-    "champion": 50,
-    "prince": 56,
-    "duke": 20
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-27T10:01:20.805Z",
    "seen": true
   },
   {
@@ -541,8 +518,8 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 2354,
-   "received": 118,
+   "donated": 0,
+   "received": 0,
    "league": "Dragon League 28",
    "heroes": {
     "king": 73,
@@ -552,8 +529,8 @@
     "prince": 55,
     "duke": 14
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 0,
    "active": "2026-12-27T23:01:18.834Z",
    "seen": true
@@ -564,8 +541,8 @@
    "role": "Member",
    "th": 17,
    "trophies": 486,
-   "donated": 352,
-   "received": 538,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 27",
    "heroes": {
     "king": 74,
@@ -575,8 +552,8 @@
     "prince": 61,
     "duke": 8
    },
-   "wn": 1,
-   "wa": 2,
+   "wn": 2,
+   "wa": 4,
    "wm": 0,
    "active": "2026-12-27T21:01:20.756Z",
    "seen": true
@@ -587,8 +564,8 @@
    "role": "Elder",
    "th": 17,
    "trophies": 247,
-   "donated": 813,
-   "received": 874,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 27",
    "heroes": {
     "king": 71,
@@ -598,8 +575,8 @@
     "prince": 37,
     "duke": 12
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 2,
    "active": "2026-12-28T02:31:05.649Z",
    "seen": true
@@ -629,10 +606,10 @@
    "name": "Dominic Toretto",
    "role": "Member",
    "th": 18,
-   "trophies": 465,
-   "donated": 52,
-   "received": 6869,
-   "league": "Titan League 26",
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
    "heroes": {
     "king": 53,
     "queen": 34,
@@ -641,10 +618,33 @@
     "prince": 41,
     "duke": 6
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 2,
    "active": "2026-12-28T05:01:22.797Z",
+   "seen": true
+  },
+  {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 93,
+    "queen": 93,
+    "warden": 75,
+    "champion": 50,
+    "prince": 56,
+    "duke": 20
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 0,
+   "active": "2026-12-27T10:01:20.805Z",
    "seen": true
   },
   {
@@ -653,8 +653,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 427,
-   "donated": 1415,
-   "received": 4081,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -664,33 +664,10 @@
     "prince": 77,
     "duke": 5
    },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
    "active": "2026-12-26T15:01:20.331Z",
-   "seen": true
-  },
-  {
-   "tag": "#Y2VU2R0QQ",
-   "name": "Kakashi Hatake",
-   "role": "Elder",
-   "th": 18,
-   "trophies": 74,
-   "donated": 0,
-   "received": 435,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 60,
-    "queen": 62,
-    "warden": 45,
-    "champion": 13,
-    "prince": 43,
-    "duke": 5
-   },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
-   "active": "2026-12-23T17:31:08.989Z",
    "seen": true
   },
   {
@@ -699,8 +676,8 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 2396,
-   "received": 2174,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -717,13 +694,36 @@
    "seen": true
   },
   {
+   "tag": "#Y2VU2R0QQ",
+   "name": "Kakashi Hatake",
+   "role": "Elder",
+   "th": 18,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 60,
+    "queen": 62,
+    "warden": 45,
+    "champion": 13,
+    "prince": 43,
+    "duke": 5
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
+   "active": "2026-12-23T17:31:08.989Z",
+   "seen": true
+  },
+  {
    "tag": "#PJCRRUPLJ",
    "name": "Emperor ABHINAV",
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 687,
-   "received": 679,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 26",
    "heroes": {
     "king": 88,
@@ -736,7 +736,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 2,
-   "active": "2026-12-27T19:01:21.329Z",
+   "active": "2026-12-28T05:31:11.312Z",
    "seen": true
   },
   {
@@ -745,8 +745,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 577,
-   "donated": 1300,
-   "received": 1285,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 25",
    "heroes": {
     "king": 85,
@@ -768,8 +768,8 @@
    "role": "Member",
    "th": 17,
    "trophies": 447,
-   "donated": 83,
-   "received": 85,
+   "donated": 0,
+   "received": 0,
    "league": "Titan League 25",
    "heroes": {
     "king": 61,
@@ -779,7 +779,10 @@
     "prince": 61,
     "duke": 15
    },
-   "active": "2026-12-27T18:01:18.967Z",
+   "wn": 1,
+   "wa": 2,
+   "wm": 0,
+   "active": "2026-12-28T05:31:11.312Z",
    "seen": true
   },
   {
@@ -789,7 +792,7 @@
    "th": 15,
    "trophies": 434,
    "donated": 0,
-   "received": 1433,
+   "received": 0,
    "league": "Titan League 25",
    "heroes": {
     "king": 83,
@@ -811,8 +814,8 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 440,
-   "received": 467,
+   "donated": 0,
+   "received": 0,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 61,
@@ -834,7 +837,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 376,
+   "donated": 0,
    "received": 0,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -857,8 +860,8 @@
    "role": "Member",
    "th": 16,
    "trophies": 482,
-   "donated": 2038,
-   "received": 2160,
+   "donated": 0,
+   "received": 0,
    "league": "P.E.K.K.A League 23",
    "heroes": {
     "king": 85,
@@ -868,9 +871,9 @@
     "prince": 68,
     "duke": 1
    },
-   "wn": 2,
-   "wa": 4,
-   "wm": 2,
+   "wn": 3,
+   "wa": 6,
+   "wm": 4,
    "active": "2026-12-28T04:31:08.849Z",
    "seen": true
   },
@@ -880,8 +883,8 @@
    "role": "Member",
    "th": 16,
    "trophies": 45,
-   "donated": 179,
-   "received": 331,
+   "donated": 0,
+   "received": 0,
    "league": "P.E.K.K.A League 23",
    "heroes": {
     "king": 87,
@@ -903,8 +906,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 290,
-   "donated": 1009,
-   "received": 2113,
+   "donated": 0,
+   "received": 0,
    "league": "P.E.K.K.A League 22",
    "heroes": {
     "king": 70,
@@ -914,8 +917,8 @@
     "prince": 49,
     "duke": 1
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 1,
    "active": "2026-12-27T13:01:19.293Z",
    "seen": true
@@ -926,8 +929,8 @@
    "role": "Member",
    "th": 15,
    "trophies": 286,
-   "donated": 99,
-   "received": 3522,
+   "donated": 0,
+   "received": 0,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -936,9 +939,9 @@
     "champion": 14,
     "prince": 48
    },
-   "wn": 3,
-   "wa": 6,
-   "wm": 2,
+   "wn": 4,
+   "wa": 8,
+   "wm": 4,
    "active": "2026-12-28T05:01:22.797Z",
    "seen": true
   },
@@ -948,8 +951,8 @@
    "role": "Elder",
    "th": 14,
    "trophies": 252,
-   "donated": 457,
-   "received": 543,
+   "donated": 1,
+   "received": 0,
    "league": "Valkyrie League 15",
    "heroes": {
     "king": 76,
@@ -958,10 +961,10 @@
     "champion": 30,
     "prince": 52
    },
-   "wn": 4,
-   "wa": 8,
+   "wn": 5,
+   "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T04:31:08.849Z",
+   "active": "2026-12-28T05:31:11.312Z",
    "seen": true
   },
   {
@@ -970,8 +973,8 @@
    "role": "Member",
    "th": 15,
    "trophies": 0,
-   "donated": 32,
-   "received": 332,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 70,
@@ -990,8 +993,8 @@
    "role": "Member",
    "th": 16,
    "trophies": 0,
-   "donated": 40,
-   "received": 637,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 58,
@@ -1013,8 +1016,8 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 39,
-   "received": 87,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 49,
@@ -1036,8 +1039,8 @@
    "role": "Elder",
    "th": 17,
    "trophies": 0,
-   "donated": 52,
-   "received": 279,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 56,
@@ -1047,9 +1050,9 @@
     "prince": 49,
     "duke": 3
    },
-   "wn": 4,
-   "wa": 8,
-   "wm": 0,
+   "wn": 5,
+   "wa": 10,
+   "wm": 1,
    "active": "2026-12-28T04:01:19.341Z",
    "seen": true
   },
@@ -1059,8 +1062,8 @@
    "role": "Member",
    "th": 17,
    "trophies": 0,
-   "donated": 68,
-   "received": 88,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 51,
@@ -1079,8 +1082,8 @@
    "role": "Elder",
    "th": 13,
    "trophies": 0,
-   "donated": 32,
-   "received": 154,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 50,
@@ -1089,9 +1092,9 @@
     "champion": 12,
     "prince": 46
    },
-   "wn": 4,
-   "wa": 8,
-   "wm": 1,
+   "wn": 5,
+   "wa": 10,
+   "wm": 3,
    "active": "2026-12-27T16:01:32.860Z",
    "seen": true
   },
@@ -1102,7 +1105,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 0,
-   "received": 582,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 64,
@@ -1112,9 +1115,9 @@
     "prince": 49,
     "duke": 3
    },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
+   "wn": 3,
+   "wa": 6,
+   "wm": 2,
    "active": "2026-12-26T18:31:09.194Z",
    "seen": true
   },
@@ -1124,8 +1127,8 @@
    "role": "Member",
    "th": 15,
    "trophies": 0,
-   "donated": 3,
-   "received": 551,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 63,
@@ -1144,8 +1147,8 @@
    "role": "Member",
    "th": 19,
    "trophies": 0,
-   "donated": 2,
-   "received": 624,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 84,
@@ -1155,9 +1158,9 @@
     "prince": 63,
     "duke": 4
    },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
    "active": "2026-12-25T21:01:13.913Z",
    "seen": true
   },
@@ -1168,7 +1171,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 0,
-   "received": 556,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 65,
@@ -1190,8 +1193,8 @@
    "role": "Member",
    "th": 14,
    "trophies": 0,
-   "donated": 87,
-   "received": 153,
+   "donated": 0,
+   "received": 0,
    "league": "Unranked",
    "heroes": {
     "king": 62,

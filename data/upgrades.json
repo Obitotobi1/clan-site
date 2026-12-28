@@ -1,4 +1,6 @@
-{"updated":"2026-12-28T05:01:22.797Z","events":[{"t":"2026-12-28T05:01:22.797Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"boost","v":"home","i":"Super Barbarian","k":"boost"},
+{"updated":"2026-12-28T05:31:11.312Z","events":[{"t":"2026-12-28T05:31:11.312Z","tag":"#PJCRRUPLJ","n":"Emperor ABHINAV","c":"troop","v":"home","i":"Sneezy","k":"up","f":6,"l":7},
+{"t":"2026-12-28T05:31:11.312Z","tag":"#LJP9L8VCQ","n":"Pixel","c":"hero","v":"bb","i":"Battle Copter","k":"up","f":24,"l":25},
+{"t":"2026-12-28T05:01:22.797Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"boost","v":"home","i":"Super Barbarian","k":"boost"},
 {"t":"2026-12-28T05:01:22.797Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"boost","v":"home","i":"Super Wall Breaker","k":"boost"},
 {"t":"2026-12-28T04:31:08.849Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":11,"l":13},
 {"t":"2026-12-28T04:01:19.341Z","tag":"#2RLP9R8R0","n":"Naruto Uzumaki","c":"troop","v":"home","i":"Minion Squad","k":"new","l":1},
@@ -395,6 +397,4 @@
 {"t":"2026-12-16T17:01:31.938Z","tag":"#9P9U2LUQC","n":"N0TIMEFORLOSERS","c":"troop","v":"home","i":"Thrower","k":"up","f":2,"l":3},
 {"t":"2026-12-16T17:01:31.938Z","tag":"#9P9U2LUQC","n":"N0TIMEFORLOSERS","c":"troop","v":"home","i":"Sky Wagon","k":"up","f":1,"l":2},
 {"t":"2026-12-16T16:31:13.654Z","tag":"#2RUGCLRV9","n":"heikak","c":"troop","v":"home","i":"Dragon Rider","k":"up","f":3,"l":4},
-{"t":"2026-12-16T15:01:35.933Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Super Witch","k":"new","l":1},
-{"t":"2026-12-16T15:01:35.933Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Super Yeti","k":"new","l":1},
-{"t":"2026-12-16T15:01:35.933Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"equip","v":"home","i":"Rocket Spear","k":"up","f":20,"l":23}]}
+{"t":"2026-12-16T15:01:35.933Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Super Witch","k":"new","l":1}]}
