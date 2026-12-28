@@ -418,6 +418,7 @@ html[data-theme="light"] #embers{opacity:.55}html[data-theme="light"] #emberGlow
 .bk .msg{font-size:13px;color:var(--mute);padding:14px 4px}
 .bk .bb{margin-top:12px;width:100%}
 .ch span img.ui{width:30px;height:20px;border-radius:4px;margin:-1px 0 -1px -5px;object-fit:cover}
+.blink{flex-wrap:wrap}.bact{display:flex;gap:6px;flex-wrap:wrap}.bthumb{flex-basis:100%;width:100%;max-height:170px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
 </style>
 <style id="warcss">
 #war{margin:12px 0 4px;padding:14px 16px;border-color:rgba(232,185,60,.35)}
@@ -892,23 +893,55 @@ $("lu").addEventListener("click",e=>{
 const BTH=[9,10,11,12,13,14,15,16,17,18,19];let bSel=19;
 function bGet(t){const b=(S.bases&&S.bases[t])||{};return{home:b.home||[],war:b.war||[]}}
 function bSafe(u){u=String(u||"").trim();if(!u)return"";if(!/^[a-z][a-z0-9+.-]*:/i.test(u))u="https://"+u;return /^https?:\/\//i.test(u)?u:""}
+const BP={};let bpLoaded=false;
+try{const c=JSON.parse(localStorage.getItem("bpics_v1")||"{}");for(const k in c)if(c[k]&&c[k].data)BP[k]=c[k]}catch(e){}
+function bpKeep(){try{localStorage.setItem("bpics_v1",JSON.stringify(BP))}catch(e){}}
+async function bpLoad(){
+  const have={};for(const k in BP)have["base:"+k]=BP[k].at;
+  try{const r=await prApi({action:"basePics",have});const p=r.pics||{};
+    for(const key in p){const id=key.slice(5);if(p[key].data)BP[id]={data:p[key].data,at:p[key].at};else if(BP[id])BP[id].at=p[key].at}
+    for(const id in BP)if(!p["base:"+id])delete BP[id];
+    bpKeep();bpLoaded=true;if($("dBase").open)renderBases()}catch(e){}
+}
+function bpShrink(file){return new Promise((res,rej)=>{
+  const u=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{URL.revokeObjectURL(u);const w=im.naturalWidth,h=im.naturalHeight;if(!w||!h){rej(new Error("Could not read that picture."));return}
+    const T=[[760,.7],[680,.62],[620,.56],[560,.52],[500,.48],[440,.44],[380,.4]];
+    for(const t of T){const sc=Math.min(1,t[0]/w,t[0]*1.4/h),c=document.createElement("canvas");c.width=Math.max(1,Math.round(w*sc));c.height=Math.max(1,Math.round(h*sc));
+      c.getContext("2d").drawImage(im,0,0,c.width,c.height);const d=c.toDataURL("image/jpeg",t[1]);if(d.length<=48000){res(d);return}}
+    rej(new Error("That screenshot is too detailed. Try cropping it to just the base."))};
+  im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error("I can't read that file. Use a normal picture (JPG or PNG)."))};im.src=u})}
 function renderBases(){
   const b=bGet(bSel);
   const tabs=BTH.map(t=>{const g=bGet(t),n=g.home.length+g.war.length;return '<button class="bth'+(t===bSel?' on':'')+(n?'':' none')+'" data-bth="'+t+'" title="Town Hall '+t+'">'+(THI[t]?'<img src="'+THI[t]+'" alt="">':'')+'<span>TH'+t+'</span>'+(n?'<i>'+n+'</i>':'')+'</button>'}).join("");
   const sec=(k,label)=>{const arr=b[k];
     return '<div class="bsec"><b>'+label+'</b>'
-     +(arr.length?arr.map((x,i)=>'<div class="blink"><a href="'+esc(x.u)+'" target="_blank" rel="noopener noreferrer">'+esc(x.t||("Layout "+(i+1)))+' ↗</a>'+(edit?'<button class="sm" data-bdel="'+k+'" data-i="'+i+'" aria-label="Delete">✕</button>':'')+'</div>').join(""):'<div class="hint" style="margin:6px 0 0">No layout added yet for TH'+bSel+'.</div>')
+     +(arr.length?arr.map((x,i)=>{const pc=x.i&&BP[x.i]&&BP[x.i].data;return '<div class="blink"><a href="'+esc(x.u)+'" target="_blank" rel="noopener noreferrer">'+esc(x.t||("Layout "+(i+1)))+' ↗</a>'+(edit?'<span class="bact"><button class="sm" data-bpic="'+k+'" data-i="'+i+'">📷 '+(pc?'Replace':'Add')+' screenshot</button>'+(pc?'<button class="sm" data-bpdel="'+k+'" data-i="'+i+'">Remove picture</button>':'')+'<button class="sm" data-bdel="'+k+'" data-i="'+i+'" aria-label="Delete">✕</button></span>':'')+(pc?'<img class="bthumb" data-bimg="'+x.i+'" alt="Base screenshot" src="'+pc+'">':'')+'</div>'}).join(""):'<div class="hint" style="margin:6px 0 0">No layout added yet for TH'+bSel+'.</div>')
      +(edit?'<div class="bform"><input data-bt="'+k+'" maxlength="40" placeholder="Name (e.g. Anti 3-star)"><input data-bu="'+k+'" placeholder="Paste layout link"><button class="pri sm" data-badd="'+k+'">Add</button></div>':'')+'</div>'};
   $("baseBody").innerHTML='<div class="bths">'+tabs+'</div><div style="font-weight:800;font-size:17px;color:var(--gold)">Town Hall '+bSel+'</div>'+sec("home","Home base layouts")+sec("war","War base layouts");
   const bt=$("baseBody").querySelector(".bths"),on=bt.querySelector(".on");if(on)bt.scrollLeft=on.offsetLeft-bt.clientWidth/2+on.offsetWidth/2;
 }
-$("bBases").onclick=()=>{$("dBase").showModal();renderBases()};
+$("bBases").onclick=()=>{$("dBase").showModal();renderBases();bpLoad()};
 $("bbClose").onclick=()=>$("dBase").close();
-$("baseBody").addEventListener("click",e=>{
+$("baseBody").addEventListener("click",async e=>{
+  const im=e.target.closest("[data-bimg]");
+  if(im){const d=document.createElement("dialog");d.style.cssText="max-width:96vw;padding:10px";d.innerHTML='<img alt="Base screenshot" style="max-width:100%;max-height:82vh;display:block;margin:0 auto;border-radius:8px"><div style="text-align:center;margin-top:8px"><button class="sm">Close</button></div>';d.querySelector("img").src=im.src;d.querySelector("button").onclick=()=>{d.close();d.remove()};d.addEventListener("click",ev=>{if(ev.target===d){d.close();d.remove()}});document.body.appendChild(d);d.showModal();return}
   const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.bpic||t.dataset.bpdel){
+    if(!PR.admin){toast("Open edit mode with the leader key first.",true);return}
+    const gg=(S.bases&&S.bases[bSel])||{},ar=(gg[t.dataset.bpic||t.dataset.bpdel]||[]),it=ar[+t.dataset.i];if(!it)return;
+    if(t.dataset.bpdel){if(!it.i||!confirm("Remove this screenshot?"))return;
+      try{await prApi({action:"baseDel",id:it.i,adminKey:PR.admin});delete BP[it.i];bpKeep();renderBases()}catch(er){alert(er.message)}return}
+    const fi=document.createElement("input");fi.type="file";fi.accept="image/*";
+    fi.onchange=async()=>{const f=fi.files&&fi.files[0];if(!f)return;
+      try{t.disabled=true;t.textContent="Saving…";const data=await bpShrink(f);
+        if(!it.i){it.i=Math.random().toString(36).slice(2,10);save()}
+        await prApi({action:"baseSet",id:it.i,data,adminKey:PR.admin});BP[it.i]={data,at:String(Date.now())};bpKeep();renderBases();toast("Screenshot saved")}
+      catch(er){alert(er.message);renderBases()}};
+    fi.click();return}
   if(t.dataset.bth){bSel=+t.dataset.bth;renderBases();return}
   S.bases=S.bases||{};const g=S.bases[bSel]=S.bases[bSel]||{home:[],war:[]};g.home=g.home||[];g.war=g.war||[];
-  if(t.dataset.bdel){if(!confirm("Delete this link?"))return;g[t.dataset.bdel].splice(+t.dataset.i,1);save();renderBases();return}
+  if(t.dataset.bdel){if(!confirm("Delete this link?"))return;{const dl=g[t.dataset.bdel].splice(+t.dataset.i,1)[0];if(dl&&dl.i&&PR.admin){delete BP[dl.i];bpKeep();prApi({action:"baseDel",id:dl.i,adminKey:PR.admin}).catch(()=>{})}}save();renderBases();return}
   if(t.dataset.badd){const k=t.dataset.badd,row=t.parentElement,nm=row.querySelector("[data-bt]").value.trim(),u=bSafe(row.querySelector("[data-bu]").value);
     if(!u){alert("Please paste a valid link (it must start with http:// or https://).");return}
     if(g[k].length>=20){alert("Maximum 20 links per list.");return}
