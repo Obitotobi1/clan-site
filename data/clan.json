@@ -1,12 +1,208 @@
 {
- "updated": "2026-12-28T06:31:21.215Z",
+ "updated": "2026-12-28T07:01:17.282Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
   "members": 40
  },
- "war": null,
+ "war": {
+  "state": "preparation",
+  "size": 30,
+  "per": 2,
+  "opp": "⭐萌新之友⭐",
+  "prep": "2026-12-28T06:58:53Z",
+  "start": "2026-12-29T05:58:53Z",
+  "end": "2026-12-30T05:58:53Z",
+  "stars": 0,
+  "ostars": 0,
+  "at": "2026-12-28T07:01:17.272Z",
+  "members": [
+   {
+    "tag": "#2PQR0YR8Q",
+    "name": "Itachi Uchiha",
+    "pos": 1,
+    "a": []
+   },
+   {
+    "tag": "#2PR8L0LL8",
+    "name": "aakhilis",
+    "pos": 2,
+    "a": []
+   },
+   {
+    "tag": "#2RLP9R8R0",
+    "name": "Naruto Uzumaki",
+    "pos": 3,
+    "a": []
+   },
+   {
+    "tag": "#QPGQCCYCQ",
+    "name": "let me win",
+    "pos": 4,
+    "a": []
+   },
+   {
+    "tag": "#G8YRVQ8UR",
+    "name": "Soumya 2008",
+    "pos": 5,
+    "a": []
+   },
+   {
+    "tag": "#Q09URL09Q",
+    "name": "Pain Tendo",
+    "pos": 6,
+    "a": []
+   },
+   {
+    "tag": "#8QGC2QCR",
+    "name": "Obito Uchiha",
+    "pos": 7,
+    "a": []
+   },
+   {
+    "tag": "#2RUGCLRV9",
+    "name": "heikak",
+    "pos": 8,
+    "a": []
+   },
+   {
+    "tag": "#Q92QCVRQR",
+    "name": "wasim",
+    "pos": 9,
+    "a": []
+   },
+   {
+    "tag": "#2UPJQLUQL",
+    "name": "matalu",
+    "pos": 10,
+    "a": []
+   },
+   {
+    "tag": "#9P9U2LUQC",
+    "name": "N0TIMEFORLOSERS",
+    "pos": 11,
+    "a": []
+   },
+   {
+    "tag": "#Q009820CG",
+    "name": "ἶω ᵂᵒˡᶠ 亗",
+    "pos": 12,
+    "a": []
+   },
+   {
+    "tag": "#QURLVQY8L",
+    "name": "SAYED 412",
+    "pos": 13,
+    "a": []
+   },
+   {
+    "tag": "#LRQYLCGYJ",
+    "name": "MD FORHAD",
+    "pos": 14,
+    "a": []
+   },
+   {
+    "tag": "#LCJ9R8RVL",
+    "name": "Arijit",
+    "pos": 15,
+    "a": []
+   },
+   {
+    "tag": "#Y2VU2R0QQ",
+    "name": "Kakashi Hatake",
+    "pos": 16,
+    "a": []
+   },
+   {
+    "tag": "#LJP9L8VCQ",
+    "name": "Pixel",
+    "pos": 17,
+    "a": []
+   },
+   {
+    "tag": "#P2202G89R",
+    "name": "Iron fist",
+    "pos": 18,
+    "a": []
+   },
+   {
+    "tag": "#GQ2U8UG08",
+    "name": "Dominic Toretto",
+    "pos": 19,
+    "a": []
+   },
+   {
+    "tag": "#QURRVYL8U",
+    "name": "SONU YADAV | IW",
+    "pos": 20,
+    "a": []
+   },
+   {
+    "tag": "#8JGLG88L9",
+    "name": "Ab Hi",
+    "pos": 21,
+    "a": []
+   },
+   {
+    "tag": "#289CQPC2Q",
+    "name": "vin - clawX",
+    "pos": 22,
+    "a": []
+   },
+   {
+    "tag": "#P0GGCQL0P",
+    "name": "ÏRŌN FÎ$T4555",
+    "pos": 23,
+    "a": []
+   },
+   {
+    "tag": "#LUPY8RJGG",
+    "name": "Minato Namikaze",
+    "pos": 24,
+    "a": []
+   },
+   {
+    "tag": "#LU2C90LR0",
+    "name": "Nagato",
+    "pos": 25,
+    "a": []
+   },
+   {
+    "tag": "#2LVYGLPVL",
+    "name": "Madara Uchiha",
+    "pos": 26,
+    "a": []
+   },
+   {
+    "tag": "#LP89U9P0C",
+    "name": "Shisui Uchiha",
+    "pos": 27,
+    "a": []
+   },
+   {
+    "tag": "#GRR0CG22V",
+    "name": "los mega",
+    "pos": 28,
+    "a": []
+   },
+   {
+    "tag": "#2C92YCLYL",
+    "name": "HENBA ELANGBAM",
+    "pos": 29,
+    "a": []
+   },
+   {
+    "tag": "#Q90C8P00V",
+    "name": "Shikamaru Nara",
+    "pos": 30,
+    "a": []
+   }
+  ],
+  "teamSize": 30,
+  "opponent": "⭐萌新之友⭐",
+  "endTime": "20261230T055853.000Z"
+ },
  "players": [
   {
    "tag": "#2PQR0YR8Q",
@@ -97,7 +293,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T05:31:11.312Z",
+   "active": "2026-12-28T07:01:17.273Z",
    "seen": true
   },
   {
@@ -281,7 +477,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-27T18:31:13.593Z",
+   "active": "2026-12-28T07:01:17.273Z",
    "seen": true
   },
   {
@@ -439,7 +635,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-28T06:31:21.204Z",
+   "active": "2026-12-28T07:01:17.273Z",
    "seen": true
   },
   {
@@ -864,7 +1060,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-25T21:01:13.913Z",
+   "active": "2026-12-28T07:01:17.273Z",
    "seen": true
   },
   {
