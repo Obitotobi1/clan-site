@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:31:12.206Z",
+ "updated": "2026-12-29T21:01:19.531Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
   "stars": 90,
-  "ostars": 70,
-  "at": "2026-12-29T20:31:12.191Z",
+  "ostars": 73,
+  "at": "2026-12-29T21:01:19.517Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -576,7 +576,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 57,
+   "donated": 157,
    "received": 0,
    "league": "Dragon League 28",
    "heroes": {
@@ -590,7 +590,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T17:01:19.845Z",
+   "active": "2026-12-29T21:01:19.518Z",
    "seen": true
   },
   {
@@ -847,7 +847,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 41,
-   "received": 0,
+   "received": 100,
    "league": "Titan League 26",
    "heroes": {
     "king": 85,
@@ -860,7 +860,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-29T13:31:07.534Z",
+   "active": "2026-12-29T21:01:19.518Z",
    "seen": true
   },
   {
@@ -868,7 +868,7 @@
    "name": "Des1gner",
    "role": "Member",
    "th": 17,
-   "trophies": 95,
+   "trophies": 111,
    "donated": 0,
    "received": 118,
    "league": "Titan League 25",
