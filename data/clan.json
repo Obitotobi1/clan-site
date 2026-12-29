@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:31:04.041Z",
+ "updated": "2026-12-29T08:01:20.819Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 11,
+  "stars": 17,
   "ostars": 0,
-  "at": "2026-12-29T07:31:04.023Z",
+  "at": "2026-12-29T08:01:20.801Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -208,7 +208,16 @@
     "tag": "#2C92YCLYL",
     "name": "HENBA ELANGBAM",
     "pos": 29,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q90C8P00V",
@@ -251,7 +260,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 87,
-   "donated": 444,
+   "donated": 522,
    "received": 181,
    "league": "Legend League III",
    "heroes": {
@@ -265,7 +274,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T07:31:04.024Z",
+   "active": "2026-12-29T08:01:20.802Z",
    "seen": true
   },
   {
@@ -275,7 +284,7 @@
    "th": 19,
    "trophies": 106,
    "donated": 57,
-   "received": 238,
+   "received": 357,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -495,7 +504,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T07:01:21.040Z",
+   "active": "2026-12-29T08:01:20.802Z",
    "seen": true
   },
   {
@@ -705,7 +714,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 0,
-   "donated": 0,
+   "donated": 41,
    "received": 0,
    "league": "Titan League 26",
    "heroes": {
@@ -719,7 +728,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-28T10:01:16.242Z",
+   "active": "2026-12-29T08:01:20.802Z",
    "seen": true
   },
   {
@@ -742,7 +751,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-28T18:01:26.889Z",
+   "active": "2026-12-29T08:01:20.802Z",
    "seen": true
   },
   {
@@ -921,7 +930,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T05:31:10.951Z",
+   "active": "2026-12-29T08:01:20.802Z",
    "seen": true
   },
   {
