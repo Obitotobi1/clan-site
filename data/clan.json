@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:01:15.646Z",
+ "updated": "2026-12-29T15:31:09.974Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 68,
+  "stars": 74,
   "ostars": 66,
-  "at": "2026-12-29T15:01:15.637Z",
+  "at": "2026-12-29T15:31:09.959Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -179,7 +179,16 @@
     "tag": "#LCJ9R8RVL",
     "name": "Arijit",
     "pos": 15,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Y2VU2R0QQ",
@@ -557,7 +566,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 17,
-   "trophies": 159,
+   "trophies": 185,
    "donated": 331,
    "received": 83,
    "league": "Titan League 27",
@@ -599,6 +608,29 @@
    "seen": true
   },
   {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 58,
+   "donated": 118,
+   "received": 118,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 93,
+    "queen": 93,
+    "warden": 75,
+    "champion": 50,
+    "prince": 57,
+    "duke": 20
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 0,
+   "active": "2026-12-29T15:31:09.960Z",
+   "seen": true
+  },
+  {
    "tag": "#2RUGCLRV9",
    "name": "heikak",
    "role": "Co-Leader",
@@ -619,29 +651,6 @@
    "wa": 10,
    "wm": 4,
    "active": "2026-12-29T13:31:07.534Z",
-   "seen": true
-  },
-  {
-   "tag": "#LCJ9R8RVL",
-   "name": "Arijit",
-   "role": "Member",
-   "th": 17,
-   "trophies": 30,
-   "donated": 118,
-   "received": 118,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 93,
-    "queen": 93,
-    "warden": 75,
-    "champion": 50,
-    "prince": 57,
-    "duke": 20
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 0,
-   "active": "2026-12-29T11:31:04.972Z",
    "seen": true
   },
   {
