@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:21:55.613Z",
+ "updated": "2026-12-29T02:31:12.235Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-29T02:21:55.600Z",
+  "at": "2026-12-29T02:31:12.220Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -458,6 +458,29 @@
    "seen": true
   },
   {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 24,
+   "donated": 83,
+   "received": 87,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 49,
+    "prince": 77,
+    "duke": 5
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
+   "active": "2026-12-28T13:01:25.459Z",
+   "seen": true
+  },
+  {
    "tag": "#8JGLG88L9",
    "name": "Ab Hi",
    "role": "Elder",
@@ -477,7 +500,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T02:21:55.601Z",
+   "active": "2026-12-29T02:31:12.221Z",
    "seen": true
   },
   {
@@ -524,29 +547,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-28T16:31:17.907Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 0,
-   "donated": 83,
-   "received": 87,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 49,
-    "prince": 77,
-    "duke": 5
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 4,
-   "active": "2026-12-28T13:01:25.459Z",
    "seen": true
   },
   {
