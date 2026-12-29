@@ -1,4 +1,8 @@
-{"updated":"2026-12-29T03:31:08.823Z","events":[{"t":"2026-12-29T03:31:08.823Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"spell","v":"home","i":"Angry Spell","k":"new","l":1},
+{"updated":"2026-12-29T04:01:17.655Z","events":[{"t":"2026-12-29T04:01:17.655Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Meteor Staff","k":"up","f":18,"l":19},
+{"t":"2026-12-29T04:01:17.655Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":16,"l":17},
+{"t":"2026-12-29T04:01:17.655Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"hero","v":"home","i":"Archer Queen","k":"up","f":83,"l":84},
+{"t":"2026-12-29T04:01:17.655Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"troop","v":"home","i":"Unicorn","k":"up","f":4,"l":5},
+{"t":"2026-12-29T03:31:08.823Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"spell","v":"home","i":"Angry Spell","k":"new","l":1},
 {"t":"2026-12-29T01:31:17.411Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":13,"l":14},
 {"t":"2026-12-28T19:01:25.761Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"hero","v":"home","i":"Archer Queen","k":"up","f":111,"l":112},
 {"t":"2026-12-28T19:01:25.761Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"troop","v":"home","i":"Mighty Yak","k":"up","f":6,"l":7},
@@ -393,8 +397,4 @@
 {"t":"2026-12-18T03:01:13.095Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"bb","i":"Battle Machine","k":"up","f":19,"l":20},
 {"t":"2026-12-18T03:01:13.095Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":11,"l":12},
 {"t":"2026-12-18T03:01:13.095Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"home","i":"Angry Jelly","k":"up","f":1,"l":2},
-{"t":"2026-12-18T02:01:27.749Z","tag":"#2UPJQLUQL","n":"matalu","c":"troop","v":"home","i":"Electro Owl","k":"up","f":11,"l":12},
-{"t":"2026-12-18T01:01:30.866Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":9,"l":10},
-{"t":"2026-12-17T21:01:17.336Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"bb","i":"Beta Minion","k":"up","f":12,"l":13},
-{"t":"2026-12-17T20:31:05.901Z","tag":"#L2Y2UVPYG","n":"ASurAn","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":1,"l":10},
-{"t":"2026-12-17T20:01:11.857Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":8,"l":9}]}
+{"t":"2026-12-18T02:01:27.749Z","tag":"#2UPJQLUQL","n":"matalu","c":"troop","v":"home","i":"Electro Owl","k":"up","f":11,"l":12}]}
