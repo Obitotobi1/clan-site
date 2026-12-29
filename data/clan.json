@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:01:25.349Z",
+ "updated": "2026-12-29T14:31:12.836Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 65,
   "ostars": 58,
-  "at": "2026-12-29T14:01:25.337Z",
+  "at": "2026-12-29T14:31:12.820Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -345,9 +345,9 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 87,
+   "trophies": 127,
    "donated": 599,
-   "received": 181,
+   "received": 269,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -360,7 +360,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T14:01:25.338Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -410,6 +410,29 @@
    "seen": true
   },
   {
+   "tag": "#8QGC2QCR",
+   "name": "Obito Uchiha",
+   "role": "Leader",
+   "th": 19,
+   "trophies": 473,
+   "donated": 431,
+   "received": 0,
+   "league": "Electro League 32",
+   "heroes": {
+    "king": 75,
+    "queen": 81,
+    "warden": 56,
+    "champion": 21,
+    "prince": 55,
+    "duke": 7
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
+   "active": "2026-12-29T14:31:12.822Z",
+   "seen": true
+  },
+  {
    "tag": "#Q09URL09Q",
    "name": "Pain Tendo",
    "role": "Co-Leader",
@@ -430,29 +453,6 @@
    "wa": 10,
    "wm": 0,
    "active": "2026-12-29T12:01:15.272Z",
-   "seen": true
-  },
-  {
-   "tag": "#8QGC2QCR",
-   "name": "Obito Uchiha",
-   "role": "Leader",
-   "th": 19,
-   "trophies": 139,
-   "donated": 285,
-   "received": 0,
-   "league": "Electro League 32",
-   "heroes": {
-    "king": 75,
-    "queen": 81,
-    "warden": 56,
-    "champion": 21,
-    "prince": 55,
-    "duke": 7
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 4,
-   "active": "2026-12-29T14:01:25.338Z",
    "seen": true
   },
   {
@@ -567,7 +567,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T14:01:25.338Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -577,7 +577,7 @@
    "th": 17,
    "trophies": 81,
    "donated": 168,
-   "received": 351,
+   "received": 439,
    "league": "Titan League 27",
    "heroes": {
     "king": 95,
@@ -590,7 +590,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T09:01:20.122Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -714,7 +714,7 @@
    "heroes": {
     "king": 61,
     "queen": 69,
-    "warden": 58,
+    "warden": 59,
     "champion": 43,
     "prince": 61,
     "duke": 15
@@ -722,7 +722,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-29T07:31:04.024Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -822,7 +822,7 @@
    "name": "Des1gner",
    "role": "Member",
    "th": 17,
-   "trophies": 28,
+   "trophies": 55,
    "donated": 0,
    "received": 118,
    "league": "Titan League 25",
@@ -857,7 +857,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-29T09:31:03.445Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -903,7 +903,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-29T14:01:25.338Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -1003,7 +1003,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 19,
-   "donated": 148,
+   "donated": 178,
    "received": 0,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -1016,7 +1016,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T14:01:25.338Z",
+   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {

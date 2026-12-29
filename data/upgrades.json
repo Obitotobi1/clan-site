@@ -1,4 +1,7 @@
-{"updated":"2026-12-29T14:01:25.338Z","events":[{"t":"2026-12-29T14:01:25.338Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":11,"l":17},
+{"updated":"2026-12-29T14:31:12.822Z","events":[{"t":"2026-12-29T14:31:12.822Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"home","i":"Yeti","k":"up","f":1,"l":2},
+{"t":"2026-12-29T14:31:12.822Z","tag":"#LJP9L8VCQ","n":"Pixel","c":"hero","v":"home","i":"Grand Warden","k":"up","f":58,"l":59},
+{"t":"2026-12-29T14:31:12.822Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"troop","v":"home","i":"Furnace","k":"new","l":1},
+{"t":"2026-12-29T14:01:25.338Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":11,"l":17},
 {"t":"2026-12-29T14:01:25.338Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"home","i":"Dragon","k":"up","f":10,"l":11},
 {"t":"2026-12-29T13:31:07.534Z","tag":"#2RUGCLRV9","n":"heikak","c":"boost","v":"home","i":"Sneaky Goblin","k":"boost"},
 {"t":"2026-12-29T13:31:07.534Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"equip","v":"home","i":"Fireball","k":"up","f":17,"l":20},
@@ -394,7 +397,4 @@
 {"t":"2026-12-18T19:31:03.174Z","tag":"#GQ2U8UG08","n":"Dominic Toretto","c":"equip","v":"home","i":"Revenge Deck","k":"up","f":8,"l":14},
 {"t":"2026-12-18T19:01:21.529Z","tag":"#P2202G89R","n":"Iron fist","c":"equip","v":"home","i":"Electro Fangs","k":"new","l":1},
 {"t":"2026-12-18T19:01:21.529Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Dragon Rider","k":"up","f":2,"l":3},
-{"t":"2026-12-18T19:01:21.529Z","tag":"#GRR0CG22V","n":"los mega","c":"equip","v":"home","i":"Blizzard Axe","k":"new","l":17},
-{"t":"2026-12-18T19:01:21.529Z","tag":"#L2Y2UVPYG","n":"ASurAn","c":"hero","v":"home","i":"Grand Warden","k":"up","f":60,"l":61},
-{"t":"2026-12-18T15:01:37.627Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":1,"l":2},
-{"t":"2026-12-18T14:31:07.575Z","tag":"#Q2PRQ8UUL","n":"Tolendro","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1}]}
+{"t":"2026-12-18T19:01:21.529Z","tag":"#GRR0CG22V","n":"los mega","c":"equip","v":"home","i":"Blizzard Axe","k":"new","l":17}]}
