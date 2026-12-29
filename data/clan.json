@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:01:37.185Z",
+ "updated": "2026-12-29T16:31:10.784Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 74,
   "ostars": 66,
-  "at": "2026-12-29T16:01:37.173Z",
+  "at": "2026-12-29T16:31:10.771Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -336,7 +336,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 555,
+   "trophies": 582,
    "donated": 744,
    "received": 78,
    "league": "Legend League III",
@@ -489,7 +489,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T13:01:20.652Z",
+   "active": "2026-12-29T16:31:10.772Z",
    "seen": true
   },
   {
@@ -654,6 +654,26 @@
    "seen": true
   },
   {
+   "tag": "#2P0JVU8JV",
+   "name": "UMER 777",
+   "role": "Member",
+   "th": 17,
+   "trophies": 15,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 100,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 85,
+    "duke": 20
+   },
+   "active": "2026-12-28T15:31:14.654Z",
+   "seen": false
+  },
+  {
    "tag": "#GQ2U8UG08",
    "name": "Dominic Toretto",
    "role": "Member",
@@ -675,26 +695,6 @@
    "wm": 2,
    "active": "2026-12-28T12:31:10.219Z",
    "seen": true
-  },
-  {
-   "tag": "#2P0JVU8JV",
-   "name": "UMER 777",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 100,
-    "queen": 100,
-    "warden": 75,
-    "champion": 50,
-    "prince": 85,
-    "duke": 20
-   },
-   "active": "2026-12-28T15:31:14.654Z",
-   "seen": false
   },
   {
    "tag": "#Q0CPJJ8RJ",
@@ -836,7 +836,7 @@
    "name": "Des1gner",
    "role": "Member",
    "th": 17,
-   "trophies": 55,
+   "trophies": 95,
    "donated": 0,
    "received": 118,
    "league": "Titan League 25",
@@ -848,7 +848,7 @@
     "prince": 49,
     "duke": 10
    },
-   "active": "2026-12-29T15:01:15.638Z",
+   "active": "2026-12-29T16:31:10.772Z",
    "seen": true
   },
   {
@@ -1030,7 +1030,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T16:01:37.174Z",
+   "active": "2026-12-29T16:31:10.772Z",
    "seen": true
   },
   {
