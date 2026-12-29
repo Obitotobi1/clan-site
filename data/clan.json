@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:31:10.784Z",
+ "updated": "2026-12-29T17:01:19.860Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 74,
+  "stars": 90,
   "ostars": 66,
-  "at": "2026-12-29T16:31:10.771Z",
+  "at": "2026-12-29T17:01:19.844Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -67,7 +67,16 @@
     "tag": "#QPGQCCYCQ",
     "name": "let me win",
     "pos": 4,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#G8YRVQ8UR",
@@ -88,7 +97,16 @@
     "tag": "#Q09URL09Q",
     "name": "Pain Tendo",
     "pos": 6,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#8QGC2QCR",
@@ -111,7 +129,16 @@
     "tag": "#Q92QCVRQR",
     "name": "wasim",
     "pos": 9,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2UPJQLUQL",
@@ -194,7 +221,12 @@
     "tag": "#Y2VU2R0QQ",
     "name": "Kakashi Hatake",
     "pos": 16,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LJP9L8VCQ",
@@ -337,7 +369,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 582,
-   "donated": 744,
+   "donated": 809,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -351,7 +383,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T12:31:06.572Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -361,7 +393,7 @@
    "th": 19,
    "trophies": 127,
    "donated": 599,
-   "received": 269,
+   "received": 274,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -420,7 +452,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 1,
-   "active": "2026-12-28T17:31:09.869Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -453,7 +485,7 @@
    "th": 19,
    "trophies": 188,
    "donated": 48,
-   "received": 367,
+   "received": 427,
    "league": "Electro League 32",
    "heroes": {
     "king": 61,
@@ -466,7 +498,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T12:01:15.272Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -558,7 +590,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T09:31:03.445Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -581,7 +613,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T14:31:12.822Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -782,7 +814,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-28T07:01:17.273Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -1030,7 +1062,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T16:31:10.772Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -1227,7 +1259,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-28T07:01:17.273Z",
+   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
