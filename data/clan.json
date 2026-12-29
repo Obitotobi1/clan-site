@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:31:09.974Z",
+ "updated": "2026-12-29T16:01:37.185Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 74,
   "ostars": 66,
-  "at": "2026-12-29T15:31:09.959Z",
+  "at": "2026-12-29T16:01:37.173Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -585,6 +585,29 @@
    "seen": true
   },
   {
+   "tag": "#2RUGCLRV9",
+   "name": "heikak",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 96,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 84,
+    "queen": 96,
+    "warden": 64,
+    "champion": 37,
+    "prince": 65,
+    "duke": 24
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
+   "active": "2026-12-29T13:31:07.534Z",
+   "seen": true
+  },
+  {
    "tag": "#P2202G89R",
    "name": "Iron fist",
    "role": "Co-Leader",
@@ -628,29 +651,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-29T15:31:09.960Z",
-   "seen": true
-  },
-  {
-   "tag": "#2RUGCLRV9",
-   "name": "heikak",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 54,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 84,
-    "queen": 96,
-    "warden": 64,
-    "champion": 37,
-    "prince": 65,
-    "duke": 24
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 4,
-   "active": "2026-12-29T13:31:07.534Z",
    "seen": true
   },
   {
@@ -971,7 +971,7 @@
    "name": "SONU YADAV | IW",
    "role": "Member",
    "th": 16,
-   "trophies": 56,
+   "trophies": 70,
    "donated": 0,
    "received": 0,
    "league": "P.E.K.K.A League 22",
@@ -1030,7 +1030,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T15:01:15.638Z",
+   "active": "2026-12-29T16:01:37.174Z",
    "seen": true
   },
   {
