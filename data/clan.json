@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:31:10.247Z",
+ "updated": "2026-12-29T07:01:21.054Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-29T06:31:10.232Z",
+  "at": "2026-12-29T07:01:21.039Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -470,14 +470,14 @@
     "king": 84,
     "queen": 96,
     "warden": 64,
-    "champion": 36,
+    "champion": 37,
     "prince": 65,
     "duke": 24
    },
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-28T21:01:22.146Z",
+   "active": "2026-12-29T07:01:21.040Z",
    "seen": true
   },
   {
@@ -609,7 +609,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-28T08:50:43.672Z",
+   "active": "2026-12-29T07:01:21.040Z",
    "seen": true
   },
   {
@@ -867,7 +867,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 0,
+   "trophies": 29,
    "donated": 0,
    "received": 165,
    "league": "Golem League 19",
