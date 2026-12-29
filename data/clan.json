@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:31:08.871Z",
+ "updated": "2026-12-29T00:01:26.265Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-28T23:31:08.858Z",
+  "at": "2026-12-29T00:01:26.250Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -570,6 +570,26 @@
    "seen": false
   },
   {
+   "tag": "#Q0CPJJ8RJ",
+   "name": "BERT RALSUN",
+   "role": "Member",
+   "th": 17,
+   "trophies": 9,
+   "donated": 0,
+   "received": 57,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 87,
+    "queen": 95,
+    "warden": 70,
+    "champion": 38,
+    "prince": 45,
+    "duke": 15
+   },
+   "active": "2026-12-28T19:01:25.761Z",
+   "seen": false
+  },
+  {
    "tag": "#LJP9L8VCQ",
    "name": "Pixel",
    "role": "Member",
@@ -634,26 +654,6 @@
    "wm": 0,
    "active": "2026-12-28T23:31:08.859Z",
    "seen": true
-  },
-  {
-   "tag": "#Q0CPJJ8RJ",
-   "name": "BERT RALSUN",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 57,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 87,
-    "queen": 95,
-    "warden": 70,
-    "champion": 38,
-    "prince": 45,
-    "duke": 15
-   },
-   "active": "2026-12-28T19:01:25.761Z",
-   "seen": false
   },
   {
    "tag": "#Y2VU2R0QQ",
@@ -768,6 +768,29 @@
    "seen": false
   },
   {
+   "tag": "#P0GGCQL0P",
+   "name": "ÏRŌN FÎ$T4555",
+   "role": "Member",
+   "th": 16,
+   "trophies": 29,
+   "donated": 20,
+   "received": 0,
+   "league": "P.E.K.K.A League 24",
+   "heroes": {
+    "king": 86,
+    "queen": 95,
+    "warden": 65,
+    "champion": 45,
+    "prince": 69,
+    "duke": 1
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 4,
+   "active": "2026-12-28T15:01:25.722Z",
+   "seen": true
+  },
+  {
    "tag": "#Y22QYC9CL",
    "name": "Lord Tachanka",
    "role": "Elder",
@@ -811,29 +834,6 @@
    "wa": 4,
    "wm": 3,
    "active": "2026-12-28T12:01:22.778Z",
-   "seen": true
-  },
-  {
-   "tag": "#P0GGCQL0P",
-   "name": "ÏRŌN FÎ$T4555",
-   "role": "Member",
-   "th": 16,
-   "trophies": 0,
-   "donated": 20,
-   "received": 0,
-   "league": "P.E.K.K.A League 24",
-   "heroes": {
-    "king": 86,
-    "queen": 95,
-    "warden": 65,
-    "champion": 45,
-    "prince": 69,
-    "duke": 1
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 4,
-   "active": "2026-12-28T15:01:25.722Z",
    "seen": true
   },
   {
