@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:31:04.243Z",
+ "updated": "2026-12-29T09:01:20.140Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 26,
-  "ostars": 8,
-  "at": "2026-12-29T08:31:04.227Z",
+  "stars": 33,
+  "ostars": 13,
+  "at": "2026-12-29T09:01:20.121Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -146,6 +146,10 @@
      [
       3,
       100
+     ],
+     [
+      1,
+      96
      ]
     ]
    },
@@ -169,6 +173,10 @@
      [
       3,
       100
+     ],
+     [
+      3,
+      100
      ]
     ]
    },
@@ -183,6 +191,10 @@
     "name": "ÏRŌN FÎ$T4555",
     "pos": 23,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -251,7 +263,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 418,
+   "trophies": 428,
    "donated": 467,
    "received": 0,
    "league": "Legend League III",
@@ -297,7 +309,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 106,
+   "trophies": 146,
    "donated": 57,
    "received": 357,
    "league": "Electro League 33",
@@ -312,7 +324,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T07:31:04.024Z",
+   "active": "2026-12-29T09:01:20.122Z",
    "seen": true
   },
   {
@@ -481,8 +493,8 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 17,
-   "trophies": 149,
-   "donated": 88,
+   "trophies": 159,
+   "donated": 258,
    "received": 83,
    "league": "Titan League 27",
    "heroes": {
@@ -496,7 +508,30 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T08:31:04.228Z",
+   "active": "2026-12-29T09:01:20.122Z",
+   "seen": true
+  },
+  {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 60,
+   "donated": 168,
+   "received": 351,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 49,
+    "prince": 77,
+    "duke": 5
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
+   "active": "2026-12-29T09:01:20.122Z",
    "seen": true
   },
   {
@@ -515,29 +550,6 @@
     "champion": 37,
     "prince": 65,
     "duke": 24
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 4,
-   "active": "2026-12-29T08:31:04.228Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 35,
-   "donated": 168,
-   "received": 263,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 49,
-    "prince": 77,
-    "duke": 5
    },
    "wn": 5,
    "wa": 10,
@@ -747,6 +759,26 @@
    "seen": true
   },
   {
+   "tag": "#2P90JQCQL",
+   "name": "Des1gner",
+   "role": "Member",
+   "th": 17,
+   "trophies": 28,
+   "donated": 0,
+   "received": 118,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 71,
+    "queen": 75,
+    "warden": 50,
+    "champion": 38,
+    "prince": 49,
+    "duke": 9
+   },
+   "active": "2026-12-28T16:01:25.410Z",
+   "seen": false
+  },
+  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Member",
@@ -770,33 +802,13 @@
    "seen": true
   },
   {
-   "tag": "#2P90JQCQL",
-   "name": "Des1gner",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 118,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 71,
-    "queen": 75,
-    "warden": 50,
-    "champion": 38,
-    "prince": 49,
-    "duke": 9
-   },
-   "active": "2026-12-28T16:01:25.410Z",
-   "seen": false
-  },
-  {
    "tag": "#P0GGCQL0P",
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
    "trophies": 218,
    "donated": 20,
-   "received": 166,
+   "received": 248,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 86,
@@ -809,7 +821,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 4,
-   "active": "2026-12-29T08:31:04.228Z",
+   "active": "2026-12-29T09:01:20.122Z",
    "seen": true
   },
   {
