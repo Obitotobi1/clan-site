@@ -1,4 +1,6 @@
-{"updated":"2026-12-29T11:01:43.012Z","events":[{"t":"2026-12-29T07:01:21.040Z","tag":"#2RUGCLRV9","n":"heikak","c":"hero","v":"home","i":"Royal Champion","k":"up","f":36,"l":37},
+{"updated":"2026-12-29T11:31:04.972Z","events":[{"t":"2026-12-29T11:31:04.972Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"troop","v":"home","i":"Wall Breaker","k":"up","f":12,"l":13},
+{"t":"2026-12-29T11:31:04.972Z","tag":"#LCJ9R8RVL","n":"Arijit","c":"hero","v":"home","i":"Minion Prince","k":"up","f":56,"l":57},
+{"t":"2026-12-29T07:01:21.040Z","tag":"#2RUGCLRV9","n":"heikak","c":"hero","v":"home","i":"Royal Champion","k":"up","f":36,"l":37},
 {"t":"2026-12-29T05:31:10.951Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"equip","v":"home","i":"Monolith Arrow","k":"up","f":14,"l":17},
 {"t":"2026-12-29T05:31:10.951Z","tag":"#P2202G89R","n":"Iron fist","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":9,"l":22},
 {"t":"2026-12-29T04:01:17.655Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Meteor Staff","k":"up","f":18,"l":19},
@@ -395,6 +397,4 @@
 {"t":"2026-12-18T10:01:12.949Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"troop","v":"home","i":"Log Launcher","k":"up","f":1,"l":2},
 {"t":"2026-12-18T08:01:20.993Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"bb","i":"Raged Barbarian","k":"up","f":17,"l":18},
 {"t":"2026-12-18T08:01:20.993Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Balloon Squad","k":"new","l":1},
-{"t":"2026-12-18T06:01:30.147Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Angry Jelly","k":"up","f":2,"l":3},
-{"t":"2026-12-18T04:31:06.133Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Fireball","k":"up","f":13,"l":14},
-{"t":"2026-12-18T03:01:13.095Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"bb","i":"Battle Machine","k":"up","f":19,"l":20}]}
+{"t":"2026-12-18T06:01:30.147Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Angry Jelly","k":"up","f":2,"l":3}]}
