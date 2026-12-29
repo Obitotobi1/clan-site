@@ -689,6 +689,10 @@ $("fs").onclick=()=>{
   save();$("dm").close();render();
 };
 $("fc").onclick=()=>$("dm").close();
+$("fmrBody").addEventListener("click",e=>{
+  const t=e.target.closest("[data-fmb]");if(!t||!edit)return;
+  const mm=S.members.find(x=>x.id==t.dataset.fmb);if(mm){mm.former=false;save();render()}
+});
 $("grid").onclick=e=>{
   const t=e.target;
   const hb=t.closest&&t.closest("[data-h]");
