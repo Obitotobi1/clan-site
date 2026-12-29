@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:01:21.054Z",
+ "updated": "2026-12-29T07:31:04.041Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 0,
+  "stars": 11,
   "ostars": 0,
-  "at": "2026-12-29T07:01:21.039Z",
+  "at": "2026-12-29T07:31:04.023Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -46,7 +46,16 @@
     "tag": "#G8YRVQ8UR",
     "name": "Soumya 2008",
     "pos": 5,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q09URL09Q",
@@ -118,7 +127,16 @@
     "tag": "#LJP9L8VCQ",
     "name": "Pixel",
     "pos": 17,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      2,
+      76
+     ]
+    ]
    },
    {
     "tag": "#P2202G89R",
@@ -233,7 +251,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 87,
-   "donated": 325,
+   "donated": 444,
    "received": 181,
    "league": "Legend League III",
    "heroes": {
@@ -247,7 +265,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T05:31:10.951Z",
+   "active": "2026-12-29T07:31:04.024Z",
    "seen": true
   },
   {
@@ -257,7 +275,7 @@
    "th": 19,
    "trophies": 106,
    "donated": 57,
-   "received": 119,
+   "received": 238,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -270,7 +288,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T04:31:09.342Z",
+   "active": "2026-12-29T07:31:04.024Z",
    "seen": true
   },
   {
@@ -609,7 +627,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-29T07:01:21.040Z",
+   "active": "2026-12-29T07:31:04.024Z",
    "seen": true
   },
   {
@@ -844,7 +862,7 @@
    "name": "SONU YADAV | IW",
    "role": "Member",
    "th": 16,
-   "trophies": 27,
+   "trophies": 56,
    "donated": 0,
    "received": 0,
    "league": "P.E.K.K.A League 22",
