@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:31:06.581Z",
+ "updated": "2026-12-29T13:01:20.666Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 56,
-  "ostars": 52,
-  "at": "2026-12-29T12:31:06.571Z",
+  "stars": 59,
+  "ostars": 53,
+  "at": "2026-12-29T13:01:20.651Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -136,6 +136,10 @@
     "name": "SAYED 412",
     "pos": 13,
     "a": [
+     [
+      3,
+      100
+     ],
      [
       3,
       100
@@ -309,7 +313,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 537,
+   "trophies": 555,
    "donated": 744,
    "received": 78,
    "league": "Legend League III",
@@ -333,7 +337,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 87,
-   "donated": 522,
+   "donated": 584,
    "received": 181,
    "league": "Legend League III",
    "heroes": {
@@ -347,7 +351,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T08:01:20.802Z",
+   "active": "2026-12-29T13:01:20.652Z",
    "seen": true
   },
   {
@@ -448,7 +452,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 274,
-   "donated": 55,
+   "donated": 88,
    "received": 0,
    "league": "Electro League 31",
    "heroes": {
@@ -462,7 +466,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T12:31:06.572Z",
+   "active": "2026-12-29T13:01:20.652Z",
    "seen": true
   },
   {
@@ -493,9 +497,9 @@
    "name": "MD FORHAD",
    "role": "Elder",
    "th": 17,
-   "trophies": 227,
+   "trophies": 286,
    "donated": 5,
-   "received": 357,
+   "received": 508,
    "league": "Dragon League 28",
    "heroes": {
     "king": 74,
@@ -503,12 +507,12 @@
     "warden": 75,
     "champion": 50,
     "prince": 61,
-    "duke": 9
+    "duke": 10
    },
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-29T12:31:06.572Z",
+   "active": "2026-12-29T13:01:20.652Z",
    "seen": true
   },
   {
@@ -796,12 +800,12 @@
     "warden": 62,
     "champion": 35,
     "prince": 56,
-    "duke": 12
+    "duke": 13
    },
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-29T12:31:06.572Z",
+   "active": "2026-12-29T13:01:20.652Z",
    "seen": true
   },
   {
@@ -936,7 +940,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 1,
-   "active": "2026-12-29T12:31:06.572Z",
+   "active": "2026-12-29T13:01:20.652Z",
    "seen": true
   },
   {
@@ -990,7 +994,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 19,
-   "donated": 92,
+   "donated": 148,
    "received": 0,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -1003,7 +1007,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T10:31:05.554Z",
+   "active": "2026-12-29T13:01:20.652Z",
    "seen": true
   },
   {
