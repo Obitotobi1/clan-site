@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:31:04.989Z",
+ "updated": "2026-12-29T12:01:15.287Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,15 +14,24 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 40,
-  "ostars": 41,
-  "at": "2026-12-29T11:31:04.970Z",
+  "stars": 49,
+  "ostars": 43,
+  "at": "2026-12-29T12:01:15.271Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
     "name": "Itachi Uchiha",
     "pos": 1,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2PR8L0LL8",
@@ -94,7 +103,12 @@
     "tag": "#2UPJQLUQL",
     "name": "matalu",
     "pos": 10,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#9P9U2LUQC",
@@ -123,7 +137,12 @@
     "tag": "#LRQYLCGYJ",
     "name": "MD FORHAD",
     "pos": 14,
-    "a": []
+    "a": [
+     [
+      2,
+      96
+     ]
+    ]
    },
    {
     "tag": "#LCJ9R8RVL",
@@ -277,9 +296,9 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 445,
-   "donated": 467,
-   "received": 0,
+   "trophies": 485,
+   "donated": 626,
+   "received": 78,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -292,7 +311,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T06:31:10.233Z",
+   "active": "2026-12-29T12:01:15.272Z",
    "seen": true
   },
   {
@@ -325,7 +344,7 @@
    "th": 19,
    "trophies": 146,
    "donated": 57,
-   "received": 429,
+   "received": 444,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -370,7 +389,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 188,
-   "donated": 0,
+   "donated": 48,
    "received": 367,
    "league": "Electro League 32",
    "heroes": {
@@ -384,7 +403,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T05:31:10.951Z",
+   "active": "2026-12-29T12:01:15.272Z",
    "seen": true
   },
   {
@@ -415,7 +434,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 76,
+   "trophies": 252,
    "donated": 55,
    "received": 0,
    "league": "Electro League 31",
@@ -430,7 +449,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T11:31:04.972Z",
+   "active": "2026-12-29T12:01:15.272Z",
    "seen": true
   },
   {
@@ -486,7 +505,7 @@
    "th": 17,
    "trophies": 0,
    "donated": 5,
-   "received": 111,
+   "received": 166,
    "league": "Dragon League 28",
    "heroes": {
     "king": 74,
@@ -568,7 +587,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T08:31:04.228Z",
+   "active": "2026-12-29T12:01:15.272Z",
    "seen": true
   },
   {
@@ -686,8 +705,8 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 165,
-   "received": 0,
+   "donated": 195,
+   "received": 89,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -700,7 +719,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-29T08:31:04.228Z",
+   "active": "2026-12-29T12:01:15.272Z",
    "seen": true
   },
   {
@@ -858,7 +877,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-28T12:31:10.219Z",
+   "active": "2026-12-29T12:01:15.272Z",
    "seen": true
   },
   {
