@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T04:31:09.354Z",
+ "updated": "2026-12-29T05:01:14.412Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 43
+  "members": 42
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-29T04:31:09.341Z",
+  "at": "2026-12-29T05:01:14.304Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -297,6 +297,29 @@
    "seen": true
   },
   {
+   "tag": "#8QGC2QCR",
+   "name": "Obito Uchiha",
+   "role": "Leader",
+   "th": 19,
+   "trophies": 99,
+   "donated": 139,
+   "received": 0,
+   "league": "Electro League 32",
+   "heroes": {
+    "king": 75,
+    "queen": 81,
+    "warden": 56,
+    "champion": 21,
+    "prince": 55,
+    "duke": 7
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 4,
+   "active": "2026-12-29T05:01:14.345Z",
+   "seen": true
+  },
+  {
    "tag": "#Q09URL09Q",
    "name": "Pain Tendo",
    "role": "Co-Leader",
@@ -320,34 +343,11 @@
    "seen": true
   },
   {
-   "tag": "#8QGC2QCR",
-   "name": "Obito Uchiha",
-   "role": "Leader",
-   "th": 19,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Electro League 32",
-   "heroes": {
-    "king": 75,
-    "queen": 81,
-    "warden": 56,
-    "champion": 21,
-    "prince": 55,
-    "duke": 7
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 4,
-   "active": "2026-12-28T15:31:14.654Z",
-   "seen": true
-  },
-  {
    "tag": "#2RLP9R8R0",
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 14,
+   "trophies": 36,
    "donated": 55,
    "received": 0,
    "league": "Electro League 31",
@@ -485,9 +485,9 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 24,
-   "donated": 83,
-   "received": 87,
+   "trophies": 35,
+   "donated": 85,
+   "received": 175,
    "league": "Titan League 27",
    "heroes": {
     "king": 95,
@@ -500,7 +500,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-28T13:01:25.459Z",
+   "active": "2026-12-29T05:01:14.345Z",
    "seen": true
   },
   {
@@ -574,7 +574,7 @@
    "name": "BERT RALSUN",
    "role": "Member",
    "th": 17,
-   "trophies": 9,
+   "trophies": 49,
    "donated": 0,
    "received": 57,
    "league": "Titan League 26",
@@ -586,8 +586,8 @@
     "prince": 45,
     "duke": 15
    },
-   "active": "2026-12-28T19:01:25.761Z",
-   "seen": false
+   "active": "2026-12-29T05:01:14.345Z",
+   "seen": true
   },
   {
    "tag": "#LJP9L8VCQ",
@@ -610,26 +610,6 @@
    "wa": 2,
    "wm": 0,
    "active": "2026-12-28T08:50:43.672Z",
-   "seen": true
-  },
-  {
-   "tag": "#8VUV82PYP",
-   "name": "VAMPIRE 3",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 77,
-    "queen": 95,
-    "warden": 61,
-    "champion": 37,
-    "prince": 62,
-    "duke": 16
-   },
-   "active": "2026-12-25T17:01:23.593Z",
    "seen": true
   },
   {
@@ -772,9 +752,9 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 29,
+   "trophies": 208,
    "donated": 20,
-   "received": 0,
+   "received": 83,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 86,
@@ -787,7 +767,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 4,
-   "active": "2026-12-28T15:01:25.722Z",
+   "active": "2026-12-29T05:01:14.345Z",
    "seen": true
   },
   {
@@ -910,7 +890,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 19,
-   "donated": 62,
+   "donated": 92,
    "received": 0,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -923,7 +903,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T04:01:17.655Z",
+   "active": "2026-12-29T05:01:14.345Z",
    "seen": true
   },
   {
