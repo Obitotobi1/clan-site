@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:31:12.836Z",
+ "updated": "2026-12-29T15:01:15.646Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 65,
-  "ostars": 58,
-  "at": "2026-12-29T14:31:12.820Z",
+  "stars": 68,
+  "ostars": 66,
+  "at": "2026-12-29T15:01:15.637Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -94,7 +94,12 @@
     "tag": "#8QGC2QCR",
     "name": "Obito Uchiha",
     "pos": 7,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2RUGCLRV9",
@@ -368,7 +373,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 214,
+   "trophies": 254,
    "donated": 57,
    "received": 533,
    "league": "Electro League 33",
@@ -383,7 +388,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T14:01:25.338Z",
+   "active": "2026-12-29T15:01:15.638Z",
    "seen": true
   },
   {
@@ -414,7 +419,7 @@
    "name": "Obito Uchiha",
    "role": "Leader",
    "th": 19,
-   "trophies": 473,
+   "trophies": 513,
    "donated": 431,
    "received": 0,
    "league": "Electro League 32",
@@ -429,7 +434,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T14:31:12.822Z",
+   "active": "2026-12-29T15:01:15.638Z",
    "seen": true
   },
   {
@@ -832,9 +837,9 @@
     "warden": 50,
     "champion": 38,
     "prince": 49,
-    "duke": 9
+    "duke": 10
    },
-   "active": "2026-12-29T13:31:07.534Z",
+   "active": "2026-12-29T15:01:15.638Z",
    "seen": true
   },
   {
@@ -980,7 +985,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 29,
+   "trophies": 69,
    "donated": 0,
    "received": 165,
    "league": "Golem League 19",
@@ -1016,7 +1021,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T14:31:12.822Z",
+   "active": "2026-12-29T15:01:15.638Z",
    "seen": true
   },
   {
