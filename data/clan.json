@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:01:20.140Z",
+ "updated": "2026-12-29T09:31:03.457Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 33,
-  "ostars": 13,
-  "at": "2026-12-29T09:01:20.121Z",
+  "stars": 35,
+  "ostars": 22,
+  "at": "2026-12-29T09:31:03.444Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -91,7 +91,12 @@
     "tag": "#9P9U2LUQC",
     "name": "N0TIMEFORLOSERS",
     "pos": 11,
-    "a": []
+    "a": [
+     [
+      2,
+      92
+     ]
+    ]
    },
    {
     "tag": "#Q009820CG",
@@ -311,7 +316,7 @@
    "th": 19,
    "trophies": 146,
    "donated": 57,
-   "received": 357,
+   "received": 429,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -379,7 +384,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 99,
-   "donated": 139,
+   "donated": 211,
    "received": 0,
    "league": "Electro League 32",
    "heroes": {
@@ -393,7 +398,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T05:01:14.345Z",
+   "active": "2026-12-29T09:31:03.445Z",
    "seen": true
   },
   {
@@ -462,7 +467,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T19:01:25.761Z",
+   "active": "2026-12-29T09:31:03.445Z",
    "seen": true
   },
   {
@@ -798,7 +803,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-29T08:01:20.802Z",
+   "active": "2026-12-29T09:31:03.445Z",
    "seen": true
   },
   {
