@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:01:15.287Z",
+ "updated": "2026-12-29T12:31:06.581Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 49,
-  "ostars": 43,
-  "at": "2026-12-29T12:01:15.271Z",
+  "stars": 56,
+  "ostars": 52,
+  "at": "2026-12-29T12:31:06.571Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -107,6 +107,10 @@
      [
       3,
       100
+     ],
+     [
+      3,
+      100
      ]
     ]
    },
@@ -131,7 +135,12 @@
     "tag": "#QURLVQY8L",
     "name": "SAYED 412",
     "pos": 13,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LRQYLCGYJ",
@@ -141,6 +150,10 @@
      [
       2,
       96
+     ],
+     [
+      3,
+      100
      ]
     ]
    },
@@ -296,8 +309,8 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 485,
-   "donated": 626,
+   "trophies": 537,
+   "donated": 744,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -311,7 +324,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T12:01:15.272Z",
+   "active": "2026-12-29T12:31:06.572Z",
    "seen": true
   },
   {
@@ -342,7 +355,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 146,
+   "trophies": 174,
    "donated": 57,
    "received": 444,
    "league": "Electro League 33",
@@ -434,7 +447,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 252,
+   "trophies": 274,
    "donated": 55,
    "received": 0,
    "league": "Electro League 31",
@@ -449,7 +462,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T12:01:15.272Z",
+   "active": "2026-12-29T12:31:06.572Z",
    "seen": true
   },
   {
@@ -476,6 +489,29 @@
    "seen": true
   },
   {
+   "tag": "#LRQYLCGYJ",
+   "name": "MD FORHAD",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 227,
+   "donated": 5,
+   "received": 357,
+   "league": "Dragon League 28",
+   "heroes": {
+    "king": 74,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 61,
+    "duke": 9
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-29T12:31:06.572Z",
+   "seen": true
+  },
+  {
    "tag": "#9P9U2LUQC",
    "name": "N0TIMEFORLOSERS",
    "role": "Elder",
@@ -499,35 +535,12 @@
    "seen": true
   },
   {
-   "tag": "#LRQYLCGYJ",
-   "name": "MD FORHAD",
-   "role": "Elder",
-   "th": 17,
-   "trophies": 0,
-   "donated": 5,
-   "received": 166,
-   "league": "Dragon League 28",
-   "heroes": {
-    "king": 74,
-    "queen": 100,
-    "warden": 75,
-    "champion": 50,
-    "prince": 61,
-    "duke": 9
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-29T11:31:04.972Z",
-   "seen": true
-  },
-  {
    "tag": "#8JGLG88L9",
    "name": "Ab Hi",
    "role": "Elder",
    "th": 17,
    "trophies": 159,
-   "donated": 258,
+   "donated": 331,
    "received": 83,
    "league": "Titan League 27",
    "heroes": {
@@ -541,7 +554,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T09:01:20.122Z",
+   "active": "2026-12-29T12:31:06.572Z",
    "seen": true
   },
   {
@@ -719,7 +732,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-29T12:01:15.272Z",
+   "active": "2026-12-29T12:31:06.572Z",
    "seen": true
   },
   {
@@ -780,7 +793,7 @@
    "heroes": {
     "king": 85,
     "queen": 85,
-    "warden": 61,
+    "warden": 62,
     "champion": 35,
     "prince": 56,
     "duke": 12
@@ -788,7 +801,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-29T08:01:20.802Z",
+   "active": "2026-12-29T12:31:06.572Z",
    "seen": true
   },
   {
@@ -923,7 +936,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 1,
-   "active": "2026-12-29T06:31:10.233Z",
+   "active": "2026-12-29T12:31:06.572Z",
    "seen": true
   },
   {

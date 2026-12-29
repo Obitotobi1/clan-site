@@ -1,4 +1,6 @@
-{"updated":"2026-12-29T12:01:15.272Z","events":[{"t":"2026-12-29T12:01:15.272Z","tag":"#2RUGCLRV9","n":"heikak","c":"troop","v":"home","i":"Sneaky Goblin","k":"new","l":1},
+{"updated":"2026-12-29T12:31:06.572Z","events":[{"t":"2026-12-29T12:31:06.572Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"hero","v":"home","i":"Grand Warden","k":"up","f":61,"l":62},
+{"t":"2026-12-29T12:31:06.572Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Electro Owl","k":"up","f":2,"l":3},
+{"t":"2026-12-29T12:01:15.272Z","tag":"#2RUGCLRV9","n":"heikak","c":"troop","v":"home","i":"Sneaky Goblin","k":"new","l":1},
 {"t":"2026-12-29T12:01:15.272Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"spell","v":"home","i":"Revive Spell","k":"up","f":1,"l":2},
 {"t":"2026-12-29T11:31:04.972Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"troop","v":"home","i":"Wall Breaker","k":"up","f":12,"l":13},
 {"t":"2026-12-29T11:31:04.972Z","tag":"#LCJ9R8RVL","n":"Arijit","c":"hero","v":"home","i":"Minion Prince","k":"up","f":56,"l":57},
@@ -395,6 +397,4 @@
 {"t":"2026-12-18T11:01:31.699Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"troop","v":"home","i":"Miner","k":"up","f":7,"l":8},
 {"t":"2026-12-18T10:31:07.399Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Snake Bracelet","k":"up","f":26,"l":27},
 {"t":"2026-12-18T10:31:07.399Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":13,"l":14},
-{"t":"2026-12-18T10:31:07.399Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Healing Tome","k":"up","f":8,"l":11},
-{"t":"2026-12-18T10:01:12.949Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"troop","v":"home","i":"Log Launcher","k":"up","f":1,"l":2},
-{"t":"2026-12-18T08:01:20.993Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"bb","i":"Raged Barbarian","k":"up","f":17,"l":18}]}
+{"t":"2026-12-18T10:31:07.399Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Healing Tome","k":"up","f":8,"l":11}]}
