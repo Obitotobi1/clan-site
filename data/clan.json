@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:01:20.819Z",
+ "updated": "2026-12-29T08:31:04.243Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-28T06:58:53Z",
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
-  "stars": 17,
-  "ostars": 0,
-  "at": "2026-12-29T08:01:20.801Z",
+  "stars": 26,
+  "ostars": 8,
+  "at": "2026-12-29T08:31:04.227Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -142,7 +142,12 @@
     "tag": "#P2202G89R",
     "name": "Iron fist",
     "pos": 18,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#GQ2U8UG08",
@@ -160,7 +165,12 @@
     "tag": "#8JGLG88L9",
     "name": "Ab Hi",
     "pos": 21,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#289CQPC2Q",
@@ -172,7 +182,12 @@
     "tag": "#P0GGCQL0P",
     "name": "ÏRŌN FÎ$T4555",
     "pos": 23,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LUPY8RJGG",
@@ -466,9 +481,9 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 17,
-   "trophies": 109,
-   "donated": 0,
-   "received": 0,
+   "trophies": 149,
+   "donated": 88,
+   "received": 83,
    "league": "Titan League 27",
    "heroes": {
     "king": 71,
@@ -481,7 +496,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T04:01:17.655Z",
+   "active": "2026-12-29T08:31:04.228Z",
    "seen": true
   },
   {
@@ -504,7 +519,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T08:01:20.802Z",
+   "active": "2026-12-29T08:31:04.228Z",
    "seen": true
   },
   {
@@ -513,8 +528,8 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 35,
-   "donated": 85,
-   "received": 175,
+   "donated": 168,
+   "received": 263,
    "league": "Titan League 27",
    "heroes": {
     "king": 95,
@@ -527,7 +542,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T05:31:10.951Z",
+   "active": "2026-12-29T08:31:04.228Z",
    "seen": true
   },
   {
@@ -645,7 +660,7 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 82,
+   "donated": 165,
    "received": 0,
    "league": "Titan League 26",
    "heroes": {
@@ -659,7 +674,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-28T23:31:08.859Z",
+   "active": "2026-12-29T08:31:04.228Z",
    "seen": true
   },
   {
@@ -779,9 +794,9 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 208,
+   "trophies": 218,
    "donated": 20,
-   "received": 83,
+   "received": 166,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 86,
@@ -794,7 +809,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 4,
-   "active": "2026-12-29T05:01:14.345Z",
+   "active": "2026-12-29T08:31:04.228Z",
    "seen": true
   },
   {
@@ -848,7 +863,7 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 25,
+   "trophies": 46,
    "donated": 0,
    "received": 0,
    "league": "P.E.K.K.A League 23",
