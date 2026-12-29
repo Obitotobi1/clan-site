@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:01:14.412Z",
+ "updated": "2026-12-29T05:31:10.965Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-29T05:01:14.304Z",
+  "at": "2026-12-29T05:31:10.950Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -232,7 +232,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 15,
+   "trophies": 87,
    "donated": 325,
    "received": 181,
    "league": "Legend League III",
@@ -247,7 +247,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-28T12:31:10.219Z",
+   "active": "2026-12-29T05:31:10.951Z",
    "seen": true
   },
   {
@@ -297,6 +297,29 @@
    "seen": true
   },
   {
+   "tag": "#Q09URL09Q",
+   "name": "Pain Tendo",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 188,
+   "donated": 0,
+   "received": 245,
+   "league": "Electro League 32",
+   "heroes": {
+    "king": 61,
+    "queen": 75,
+    "warden": 53,
+    "champion": 20,
+    "prince": 51,
+    "duke": 19
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 0,
+   "active": "2026-12-29T05:31:10.951Z",
+   "seen": true
+  },
+  {
    "tag": "#8QGC2QCR",
    "name": "Obito Uchiha",
    "role": "Leader",
@@ -317,29 +340,6 @@
    "wa": 10,
    "wm": 4,
    "active": "2026-12-29T05:01:14.345Z",
-   "seen": true
-  },
-  {
-   "tag": "#Q09URL09Q",
-   "name": "Pain Tendo",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 68,
-   "donated": 0,
-   "received": 245,
-   "league": "Electro League 32",
-   "heroes": {
-    "king": 61,
-    "queen": 75,
-    "warden": 53,
-    "champion": 20,
-    "prince": 51,
-    "duke": 19
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 0,
-   "active": "2026-12-28T19:57:29.606Z",
    "seen": true
   },
   {
@@ -500,7 +500,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-29T05:01:14.345Z",
+   "active": "2026-12-29T05:31:10.951Z",
    "seen": true
   },
   {
@@ -903,7 +903,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T05:01:14.345Z",
+   "active": "2026-12-29T05:31:10.951Z",
    "seen": true
   },
   {
