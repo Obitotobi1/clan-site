@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:01:26.349Z",
+ "updated": "2026-12-30T19:31:10.354Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T19:01:26.333Z",
+  "at": "2026-12-30T19:31:10.340Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -224,7 +224,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T19:01:26.334Z",
+   "active": "2026-12-30T19:31:10.341Z",
    "seen": true
   },
   {
@@ -339,7 +339,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T19:01:26.334Z",
+   "active": "2026-12-30T19:31:10.341Z",
    "seen": true
   },
   {
@@ -609,7 +609,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 5,
-   "active": "2026-12-30T14:31:14.923Z",
+   "active": "2026-12-30T19:31:10.341Z",
    "seen": true
   },
   {
@@ -629,7 +629,7 @@
     "prince": 45,
     "duke": 15
    },
-   "active": "2026-12-30T16:01:24.577Z",
+   "active": "2026-12-30T19:31:10.341Z",
    "seen": true
   },
   {
@@ -660,7 +660,7 @@
    "name": "wasim",
    "role": "Member",
    "th": 19,
-   "trophies": 24,
+   "trophies": 64,
    "donated": 1,
    "received": 0,
    "league": "Titan League 26",
@@ -729,7 +729,7 @@
    "name": "Des1gner",
    "role": "Member",
    "th": 17,
-   "trophies": 128,
+   "trophies": 150,
    "donated": 0,
    "received": 118,
    "league": "Titan League 25",
