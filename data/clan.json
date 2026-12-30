@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T09:31:11.314Z",
+ "updated": "2026-12-30T10:01:20.150Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 42
+  "members": 43
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T09:31:11.303Z",
+  "at": "2026-12-30T10:01:20.044Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -232,9 +232,9 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 173,
+   "trophies": 187,
    "donated": 1087,
-   "received": 393,
+   "received": 398,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -279,7 +279,7 @@
    "role": "Elder",
    "th": 19,
    "trophies": 0,
-   "donated": 111,
+   "donated": 161,
    "received": 0,
    "league": "Electro League 33",
    "heroes": {
@@ -293,7 +293,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-30T03:31:21.964Z",
+   "active": "2026-12-30T10:01:20.091Z",
    "seen": true
   },
   {
@@ -394,7 +394,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 286,
-   "donated": 5,
+   "donated": 11,
    "received": 563,
    "league": "Dragon League 28",
    "heroes": {
@@ -408,7 +408,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T05:31:05.041Z",
+   "active": "2026-12-30T10:01:20.091Z",
    "seen": true
   },
   {
@@ -431,7 +431,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-29T21:01:19.518Z",
+   "active": "2026-12-30T10:01:20.091Z",
    "seen": true
   },
   {
@@ -440,7 +440,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 226,
-   "donated": 331,
+   "donated": 367,
    "received": 83,
    "league": "Titan League 27",
    "heroes": {
@@ -454,7 +454,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 2,
-   "active": "2026-12-30T06:01:19.440Z",
+   "active": "2026-12-30T10:01:20.091Z",
    "seen": true
   },
   {
@@ -481,6 +481,29 @@
    "seen": true
   },
   {
+   "tag": "#2RUGCLRV9",
+   "name": "heikak",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 125,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 84,
+    "queen": 96,
+    "warden": 64,
+    "champion": 37,
+    "prince": 65,
+    "duke": 24
+   },
+   "wn": 6,
+   "wa": 12,
+   "wm": 6,
+   "active": "2026-12-29T13:31:07.534Z",
+   "seen": true
+  },
+  {
    "tag": "#2P0JVU8JV",
    "name": "UMER 777",
    "role": "Member",
@@ -498,29 +521,6 @@
     "duke": 20
    },
    "active": "2026-12-29T18:01:21.762Z",
-   "seen": true
-  },
-  {
-   "tag": "#2RUGCLRV9",
-   "name": "heikak",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 96,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 84,
-    "queen": 96,
-    "warden": 64,
-    "champion": 37,
-    "prince": 65,
-    "duke": 24
-   },
-   "wn": 6,
-   "wa": 12,
-   "wm": 6,
-   "active": "2026-12-29T13:31:07.534Z",
    "seen": true
   },
   {
@@ -702,6 +702,26 @@
    "seen": true
   },
   {
+   "tag": "#LVCQGYJ28",
+   "name": "KzL318",
+   "role": "Member",
+   "th": 17,
+   "trophies": 244,
+   "donated": 0,
+   "received": 87,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 74,
+    "queen": 81,
+    "warden": 55,
+    "champion": 40,
+    "prince": 52,
+    "duke": 10
+   },
+   "active": "2026-12-30T10:01:20.091Z",
+   "seen": false
+  },
+  {
    "tag": "#2P90JQCQL",
    "name": "Des1gner",
    "role": "Member",
@@ -726,7 +746,7 @@
    "name": "IRFANz",
    "role": "Member",
    "th": 15,
-   "trophies": 13,
+   "trophies": 27,
    "donated": 0,
    "received": 0,
    "league": "Titan League 25",
@@ -741,7 +761,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-29T20:31:12.192Z",
+   "active": "2026-12-30T10:01:20.091Z",
    "seen": true
   },
   {
