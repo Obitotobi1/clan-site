@@ -1,4 +1,7 @@
-{"updated":"2026-12-30T18:31:08.969Z","events":[{"t":"2026-12-30T17:31:12.679Z","tag":"#Q92QCVRQR","n":"wasim","c":"troop","v":"home","i":"Dragon","k":"up","f":12,"l":13},
+{"updated":"2026-12-30T19:01:26.334Z","events":[{"t":"2026-12-30T19:01:26.334Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"troop","v":"home","i":"Yeti","k":"up","f":7,"l":8},
+{"t":"2026-12-30T19:01:26.334Z","tag":"#P2202G89R","n":"Iron fist","c":"troop","v":"home","i":"Meteor Golem","k":"new","l":1},
+{"t":"2026-12-30T19:01:26.334Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"troop","v":"bb","i":"Raged Barbarian","k":"up","f":14,"l":15},
+{"t":"2026-12-30T17:31:12.679Z","tag":"#Q92QCVRQR","n":"wasim","c":"troop","v":"home","i":"Dragon","k":"up","f":12,"l":13},
 {"t":"2026-12-30T17:01:31.494Z","tag":"#Q92QCVRQR","n":"wasim","c":"equip","v":"home","i":"Revenge Deck","k":"up","f":14,"l":17},
 {"t":"2026-12-30T16:31:06.741Z","tag":"#QPGQCCYCQ","n":"let me win","c":"equip","v":"home","i":"Giant Gauntlet","k":"up","f":20,"l":23},
 {"t":"2026-12-30T16:01:24.577Z","tag":"#2RUGCLRV9","n":"heikak","c":"spell","v":"home","i":"Revive Spell","k":"up","f":3,"l":4},
@@ -394,7 +397,4 @@
 {"t":"2026-12-20T07:31:04.789Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":11,"l":12},
 {"t":"2026-12-20T07:01:17.260Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"equip","v":"home","i":"Frost Flake","k":"up","f":17,"l":20},
 {"t":"2026-12-20T05:01:17.872Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"troop","v":"home","i":"Diggy","k":"up","f":13,"l":14},
-{"t":"2026-12-20T05:01:17.872Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"spell","v":"home","i":"Heroic Spell","k":"new","l":1},
-{"t":"2026-12-20T05:01:17.872Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"home","i":"Wizard","k":"up","f":9,"l":10},
-{"t":"2026-12-20T03:31:19.257Z","tag":"#QURRVYL8U","n":"SONU YADAV | IW","c":"spell","v":"home","i":"Overgrowth Spell","k":"up","f":3,"l":4},
-{"t":"2026-12-20T02:01:23.336Z","tag":"#L2Y2UVPYG","n":"ASurAn","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1}]}
+{"t":"2026-12-20T05:01:17.872Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"spell","v":"home","i":"Heroic Spell","k":"new","l":1}]}

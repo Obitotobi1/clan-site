@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:31:08.983Z",
+ "updated": "2026-12-30T19:01:26.349Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T18:31:08.968Z",
+  "at": "2026-12-30T19:01:26.333Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -210,7 +210,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 628,
-   "donated": 1136,
+   "donated": 1460,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -224,7 +224,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T14:01:21.115Z",
+   "active": "2026-12-30T19:01:26.334Z",
    "seen": true
   },
   {
@@ -324,9 +324,9 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 278,
+   "trophies": 348,
    "donated": 48,
-   "received": 645,
+   "received": 798,
    "league": "Electro League 32",
    "heroes": {
     "king": 61,
@@ -339,7 +339,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T13:31:12.372Z",
+   "active": "2026-12-30T19:01:26.334Z",
    "seen": true
   },
   {
@@ -462,9 +462,9 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 193,
+   "trophies": 233,
    "donated": 251,
-   "received": 615,
+   "received": 703,
    "league": "Titan League 27",
    "heroes": {
     "king": 95,
@@ -477,7 +477,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 4,
-   "active": "2026-12-30T13:01:32.222Z",
+   "active": "2026-12-30T19:01:26.334Z",
    "seen": true
   },
   {
@@ -656,6 +656,29 @@
    "seen": true
   },
   {
+   "tag": "#Q92QCVRQR",
+   "name": "wasim",
+   "role": "Member",
+   "th": 19,
+   "trophies": 24,
+   "donated": 1,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 84,
+    "queen": 86,
+    "warden": 61,
+    "champion": 31,
+    "prince": 63,
+    "duke": 4
+   },
+   "wn": 6,
+   "wa": 12,
+   "wm": 4,
+   "active": "2026-12-30T19:01:26.334Z",
+   "seen": true
+  },
+  {
    "tag": "#2UPJQLUQL",
    "name": "matalu",
    "role": "Co-Leader",
@@ -698,7 +721,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-30T14:31:14.923Z",
+   "active": "2026-12-30T19:01:26.334Z",
    "seen": true
   },
   {
@@ -769,9 +792,9 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 363,
+   "trophies": 458,
    "donated": 108,
-   "received": 497,
+   "received": 580,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 86,
@@ -784,7 +807,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 4,
-   "active": "2026-12-30T13:01:32.222Z",
+   "active": "2026-12-30T19:01:26.334Z",
    "seen": true
   },
   {
@@ -907,7 +930,7 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 139,
+   "trophies": 162,
    "donated": 0,
    "received": 331,
    "league": "Golem League 19",
@@ -1096,29 +1119,6 @@
    },
    "active": "2026-12-16T06:03:57.761Z",
    "seen": false
-  },
-  {
-   "tag": "#Q92QCVRQR",
-   "name": "wasim",
-   "role": "Member",
-   "th": 19,
-   "trophies": 0,
-   "donated": 1,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 84,
-    "queen": 86,
-    "warden": 61,
-    "champion": 31,
-    "prince": 63,
-    "duke": 4
-   },
-   "wn": 6,
-   "wa": 12,
-   "wm": 4,
-   "active": "2026-12-30T18:31:08.969Z",
-   "seen": true
   },
   {
    "tag": "#2LVYGLPVL",
