@@ -1,4 +1,5 @@
-{"updated":"2026-12-30T02:01:16.248Z","events":[{"t":"2026-12-29T21:01:19.518Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"troop","v":"home","i":"Sneezy","k":"up","f":1,"l":2},
+{"updated":"2026-12-30T02:31:08.550Z","events":[{"t":"2026-12-30T02:31:08.550Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"troop","v":"home","i":"Spirit Fox","k":"up","f":6,"l":7},
+{"t":"2026-12-29T21:01:19.518Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"troop","v":"home","i":"Sneezy","k":"up","f":1,"l":2},
 {"t":"2026-12-29T19:31:08.750Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Unicorn","k":"up","f":11,"l":12},
 {"t":"2026-12-29T19:31:08.750Z","tag":"#Q009820CG","n":"ἶω ᵂᵒˡᶠ 亗","c":"troop","v":"home","i":"Golem Witch Squad","k":"new","l":1},
 {"t":"2026-12-29T18:31:11.096Z","tag":"#Q0CPJJ8RJ","n":"BERT RALSUN","c":"equip","v":"home","i":"Dark Crown","k":"up","f":15,"l":16},
@@ -396,5 +397,4 @@
 {"t":"2026-12-19T04:31:02.894Z","tag":"#YVUGJ9CLP","n":"Super star","c":"equip","v":"home","i":"Electro Fangs","k":"new","l":1},
 {"t":"2026-12-19T03:31:08.028Z","tag":"#P2202G89R","n":"Iron fist","c":"troop","v":"home","i":"Healer","k":"up","f":9,"l":10},
 {"t":"2026-12-19T03:01:20.728Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"home","i":"Grand Warden","k":"up","f":24,"l":25},
-{"t":"2026-12-19T03:01:20.728Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Electro Boots","k":"up","f":6,"l":7},
-{"t":"2026-12-19T03:01:20.728Z","tag":"#LRVP28U2Y","n":"mr. warrior","c":"hero","v":"home","i":"Grand Warden","k":"up","f":60,"l":61}]}
+{"t":"2026-12-19T03:01:20.728Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Electro Boots","k":"up","f":6,"l":7}]}

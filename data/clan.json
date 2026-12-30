@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:01:16.262Z",
+ "updated": "2026-12-30T02:31:08.564Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 90,
   "ostars": 77,
-  "at": "2026-12-30T02:01:16.247Z",
+  "at": "2026-12-30T02:31:08.549Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -416,7 +416,7 @@
    "th": 19,
    "trophies": 254,
    "donated": 67,
-   "received": 533,
+   "received": 574,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -567,7 +567,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-29T13:01:20.652Z",
+   "active": "2026-12-30T02:31:08.550Z",
    "seen": true
   },
   {
@@ -613,7 +613,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-29T23:01:27.443Z",
+   "active": "2026-12-30T02:31:08.550Z",
    "seen": true
   },
   {
@@ -753,8 +753,8 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 23,
-   "donated": 0,
+   "trophies": 83,
+   "donated": 41,
    "received": 0,
    "league": "Titan League 26",
    "heroes": {
@@ -768,7 +768,7 @@
    "wn": 1,
    "wa": 2,
    "wm": 0,
-   "active": "2026-12-29T14:31:12.822Z",
+   "active": "2026-12-30T02:31:08.550Z",
    "seen": true
   },
   {
