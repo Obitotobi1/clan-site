@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T08:31:09.128Z",
+ "updated": "2026-12-30T09:01:22.963Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 41
+  "members": 42
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T08:31:09.118Z",
+  "at": "2026-12-30T09:01:22.951Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -570,6 +570,26 @@
    "seen": true
   },
   {
+   "tag": "#LC20GRU98",
+   "name": "KARAN",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 98,
+    "queen": 97,
+    "warden": 70,
+    "champion": 46,
+    "prince": 51,
+    "duke": 16
+   },
+   "active": "2026-12-30T09:01:22.952Z",
+   "seen": false
+  },
+  {
    "tag": "#Q0CPJJ8RJ",
    "name": "BERT RALSUN",
    "role": "Member",
@@ -619,7 +639,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 306,
-   "received": 178,
+   "received": 232,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -632,7 +652,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T08:31:09.119Z",
+   "active": "2026-12-30T09:01:22.952Z",
    "seen": true
   },
   {
@@ -664,7 +684,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 0,
-   "donated": 41,
+   "donated": 75,
    "received": 118,
    "league": "Titan League 26",
    "heroes": {
@@ -678,7 +698,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2026-12-29T21:01:19.518Z",
+   "active": "2026-12-30T09:01:22.952Z",
    "seen": true
   },
   {
@@ -799,7 +819,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 46,
-   "donated": 15,
+   "donated": 35,
    "received": 0,
    "league": "P.E.K.K.A League 23",
    "heroes": {
@@ -813,7 +833,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 3,
-   "active": "2026-12-30T07:01:28.800Z",
+   "active": "2026-12-30T09:01:22.952Z",
    "seen": true
   },
   {
@@ -844,7 +864,7 @@
    "name": "SONU YADAV | IW",
    "role": "Member",
    "th": 16,
-   "trophies": 89,
+   "trophies": 109,
    "donated": 0,
    "received": 0,
    "league": "P.E.K.K.A League 22",
@@ -911,7 +931,7 @@
    "name": "Shikamaru Nara",
    "role": "Elder",
    "th": 13,
-   "trophies": 40,
+   "trophies": 59,
    "donated": 0,
    "received": 0,
    "league": "Wizard League 11",
