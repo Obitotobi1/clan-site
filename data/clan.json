@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:01:22.801Z",
+ "updated": "2026-12-30T23:31:16.245Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T23:01:22.785Z",
+  "at": "2026-12-30T23:31:16.232Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -270,7 +270,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T16:01:24.577Z",
+   "active": "2026-12-30T23:31:16.233Z",
    "seen": true
   },
   {
@@ -551,7 +551,7 @@
    "name": "Dominic Toretto",
    "role": "Member",
    "th": 18,
-   "trophies": 52,
+   "trophies": 63,
    "donated": 0,
    "received": 476,
    "league": "Titan League 27",
@@ -679,6 +679,26 @@
    "seen": true
   },
   {
+   "tag": "#QQP8C8JYQ",
+   "name": "NerKoTix10",
+   "role": "Member",
+   "th": 17,
+   "trophies": 19,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 99,
+    "queen": 98,
+    "warden": 71,
+    "champion": 45,
+    "prince": 80,
+    "duke": 16
+   },
+   "active": "2026-12-30T23:31:16.233Z",
+   "seen": true
+  },
+  {
    "tag": "#2UPJQLUQL",
    "name": "matalu",
    "role": "Co-Leader",
@@ -723,26 +743,6 @@
    "wm": 2,
    "active": "2026-12-30T19:01:26.334Z",
    "seen": true
-  },
-  {
-   "tag": "#QQP8C8JYQ",
-   "name": "NerKoTix10",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 98,
-    "queen": 97,
-    "warden": 71,
-    "champion": 45,
-    "prince": 80,
-    "duke": 16
-   },
-   "active": "2026-12-30T23:01:22.786Z",
-   "seen": false
   },
   {
    "tag": "#2P90JQCQL",
