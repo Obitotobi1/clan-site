@@ -1,4 +1,6 @@
-{"updated":"2026-12-30T13:31:12.372Z","events":[{"t":"2026-12-30T12:31:28.574Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Angry Jelly","k":"up","f":5,"l":6},
+{"updated":"2026-12-30T14:01:21.115Z","events":[{"t":"2026-12-30T14:01:21.115Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Electro Boots","k":"up","f":10,"l":12},
+{"t":"2026-12-30T14:01:21.115Z","tag":"#Y2VU2R0QQ","n":"Kakashi Hatake","c":"equip","v":"home","i":"Monolith Arrow","k":"new","l":1},
+{"t":"2026-12-30T12:31:28.574Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Angry Jelly","k":"up","f":5,"l":6},
 {"t":"2026-12-30T12:31:28.574Z","tag":"#Q0CPJJ8RJ","n":"BERT RALSUN","c":"hero","v":"home","i":"Barbarian King","k":"up","f":87,"l":88},
 {"t":"2026-12-30T12:01:39.710Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"spell","v":"home","i":"Totem Spell","k":"up","f":2,"l":3},
 {"t":"2026-12-30T11:31:08.789Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"hero","v":"home","i":"Archer Queen","k":"up","f":101,"l":102},
@@ -395,6 +397,4 @@
 {"t":"2026-12-19T21:01:15.580Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"spell","v":"home","i":"Totem Spell","k":"up","f":1,"l":2},
 {"t":"2026-12-19T20:29:38.166Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"hero","v":"home","i":"Archer Queen","k":"up","f":83,"l":84},
 {"t":"2026-12-19T18:31:10.315Z","tag":"#QURRVYL8U","n":"SONU YADAV | IW","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":11,"l":12},
-{"t":"2026-12-19T18:01:19.013Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"equip","v":"home","i":"Heroic Torch","k":"up","f":17,"l":20},
-{"t":"2026-12-19T17:35:01.445Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"equip","v":"home","i":"Revenge Deck","k":"up","f":17,"l":20},
-{"t":"2026-12-19T16:31:07.818Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Electro Boots","k":"up","f":7,"l":8}]}
+{"t":"2026-12-19T18:01:19.013Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"equip","v":"home","i":"Heroic Torch","k":"up","f":17,"l":20}]}

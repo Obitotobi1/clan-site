@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:31:12.384Z",
+ "updated": "2026-12-30T14:01:21.128Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T13:31:12.371Z",
+  "at": "2026-12-30T14:01:21.114Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -210,7 +210,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 597,
-   "donated": 988,
+   "donated": 1136,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -224,7 +224,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T13:31:12.372Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
@@ -316,7 +316,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 5,
-   "active": "2026-12-30T04:31:18.535Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
@@ -326,7 +326,7 @@
    "th": 19,
    "trophies": 278,
    "donated": 48,
-   "received": 621,
+   "received": 645,
    "league": "Electro League 32",
    "heroes": {
     "king": 61,
@@ -349,7 +349,7 @@
    "th": 19,
    "trophies": 293,
    "donated": 267,
-   "received": 0,
+   "received": 124,
    "league": "Electro League 31",
    "heroes": {
     "king": 90,
@@ -362,7 +362,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T09:31:11.304Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
@@ -454,7 +454,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 2,
-   "active": "2026-12-30T11:01:22.979Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
@@ -543,7 +543,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-30T13:01:32.222Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
@@ -588,6 +588,29 @@
    },
    "active": "2026-12-30T09:01:22.952Z",
    "seen": false
+  },
+  {
+   "tag": "#Y2VU2R0QQ",
+   "name": "Kakashi Hatake",
+   "role": "Elder",
+   "th": 18,
+   "trophies": 195,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 60,
+    "queen": 62,
+    "warden": 45,
+    "champion": 13,
+    "prince": 43,
+    "duke": 5
+   },
+   "wn": 6,
+   "wa": 12,
+   "wm": 5,
+   "active": "2026-12-30T14:01:21.115Z",
+   "seen": true
   },
   {
    "tag": "#Q0CPJJ8RJ",
@@ -653,29 +676,6 @@
    "wa": 6,
    "wm": 0,
    "active": "2026-12-30T09:01:22.952Z",
-   "seen": true
-  },
-  {
-   "tag": "#Y2VU2R0QQ",
-   "name": "Kakashi Hatake",
-   "role": "Elder",
-   "th": 18,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 60,
-    "queen": 62,
-    "warden": 45,
-    "champion": 13,
-    "prince": 43,
-    "duke": 5
-   },
-   "wn": 6,
-   "wa": 12,
-   "wm": 5,
-   "active": "2026-12-29T17:01:19.845Z",
    "seen": true
   },
   {
@@ -807,7 +807,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-30T12:31:28.574Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
@@ -943,7 +943,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T09:31:11.304Z",
+   "active": "2026-12-30T14:01:21.115Z",
    "seen": true
   },
   {
