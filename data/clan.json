@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:31:07.413Z",
+ "updated": "2026-12-30T07:01:28.815Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T06:31:07.398Z",
+  "at": "2026-12-30T07:01:28.799Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -458,6 +458,29 @@
    "seen": true
   },
   {
+   "tag": "#P2202G89R",
+   "name": "Iron fist",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 132,
+   "donated": 168,
+   "received": 527,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 95,
+    "queen": 95,
+    "warden": 71,
+    "champion": 49,
+    "prince": 77,
+    "duke": 5
+   },
+   "wn": 6,
+   "wa": 12,
+   "wm": 4,
+   "active": "2026-12-30T07:01:28.800Z",
+   "seen": true
+  },
+  {
    "tag": "#2P0JVU8JV",
    "name": "UMER 777",
    "role": "Member",
@@ -498,29 +521,6 @@
    "wa": 12,
    "wm": 6,
    "active": "2026-12-29T13:31:07.534Z",
-   "seen": true
-  },
-  {
-   "tag": "#P2202G89R",
-   "name": "Iron fist",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 92,
-   "donated": 168,
-   "received": 439,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 95,
-    "queen": 95,
-    "warden": 71,
-    "champion": 49,
-    "prince": 77,
-    "duke": 5
-   },
-   "wn": 6,
-   "wa": 12,
-   "wm": 4,
-   "active": "2026-12-29T14:31:12.822Z",
    "seen": true
   },
   {
@@ -729,9 +729,9 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 218,
-   "donated": 20,
-   "received": 248,
+   "trophies": 258,
+   "donated": 108,
+   "received": 295,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 86,
@@ -744,7 +744,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 4,
-   "active": "2026-12-29T09:01:20.122Z",
+   "active": "2026-12-30T07:01:28.800Z",
    "seen": true
   },
   {
@@ -799,7 +799,7 @@
    "role": "Co-Leader",
    "th": 17,
    "trophies": 46,
-   "donated": 0,
+   "donated": 15,
    "received": 0,
    "league": "P.E.K.K.A League 23",
    "heroes": {
@@ -813,7 +813,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 3,
-   "active": "2026-12-29T13:01:20.652Z",
+   "active": "2026-12-30T07:01:28.800Z",
    "seen": true
   },
   {
@@ -890,7 +890,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 19,
-   "donated": 178,
+   "donated": 210,
    "received": 0,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -903,7 +903,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T06:31:07.399Z",
+   "active": "2026-12-30T07:01:28.800Z",
    "seen": true
   },
   {
