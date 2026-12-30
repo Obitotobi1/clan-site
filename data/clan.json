@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T13:01:32.235Z",
+ "updated": "2026-12-30T13:31:12.384Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 44
+  "members": 43
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T13:01:32.221Z",
+  "at": "2026-12-30T13:31:12.371Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -210,7 +210,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 597,
-   "donated": 864,
+   "donated": 988,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -224,7 +224,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T05:31:05.041Z",
+   "active": "2026-12-30T13:31:12.372Z",
    "seen": true
   },
   {
@@ -293,7 +293,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-30T13:01:32.222Z",
+   "active": "2026-12-30T13:31:12.372Z",
    "seen": true
   },
   {
@@ -324,9 +324,9 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 238,
+   "trophies": 278,
    "donated": 48,
-   "received": 427,
+   "received": 621,
    "league": "Electro League 32",
    "heroes": {
     "king": 61,
@@ -339,7 +339,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-29T17:01:19.845Z",
+   "active": "2026-12-30T13:31:12.372Z",
    "seen": true
   },
   {
@@ -417,7 +417,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 163,
+   "donated": 233,
    "received": 0,
    "league": "Dragon League 28",
    "heroes": {
@@ -431,7 +431,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-30T10:31:12.707Z",
+   "active": "2026-12-30T13:31:12.372Z",
    "seen": true
   },
   {
@@ -699,26 +699,6 @@
    "wa": 6,
    "wm": 2,
    "active": "2026-12-30T09:01:22.952Z",
-   "seen": true
-  },
-  {
-   "tag": "#LVCQGYJ28",
-   "name": "KzL318",
-   "role": "Member",
-   "th": 17,
-   "trophies": 309,
-   "donated": 0,
-   "received": 127,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 74,
-    "queen": 81,
-    "warden": 55,
-    "champion": 40,
-    "prince": 52,
-    "duke": 10
-   },
-   "active": "2026-12-30T10:31:12.707Z",
    "seen": true
   },
   {
