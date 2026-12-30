@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:01:31.509Z",
+ "updated": "2026-12-30T17:31:12.698Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T17:01:31.493Z",
+  "at": "2026-12-30T17:31:12.678Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -209,7 +209,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 597,
+   "trophies": 628,
    "donated": 1136,
    "received": 78,
    "league": "Legend League III",
@@ -234,7 +234,7 @@
    "th": 19,
    "trophies": 352,
    "donated": 1423,
-   "received": 572,
+   "received": 577,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -394,7 +394,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 300,
-   "donated": 42,
+   "donated": 47,
    "received": 681,
    "league": "Dragon League 28",
    "heroes": {
@@ -408,7 +408,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T11:01:22.979Z",
+   "active": "2026-12-30T17:31:12.679Z",
    "seen": true
   },
   {
@@ -769,7 +769,7 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 347,
+   "trophies": 363,
    "donated": 108,
    "received": 497,
    "league": "P.E.K.K.A League 24",
@@ -807,7 +807,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-30T14:01:21.115Z",
+   "active": "2026-12-30T17:31:12.679Z",
    "seen": true
   },
   {
@@ -1117,7 +1117,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 4,
-   "active": "2026-12-30T17:01:31.494Z",
+   "active": "2026-12-30T17:31:12.679Z",
    "seen": true
   },
   {
