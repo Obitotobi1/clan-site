@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:01:20.150Z",
+ "updated": "2026-12-30T10:31:12.726Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T10:01:20.044Z",
+  "at": "2026-12-30T10:31:12.706Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -394,11 +394,11 @@
    "role": "Elder",
    "th": 17,
    "trophies": 286,
-   "donated": 11,
+   "donated": 42,
    "received": 563,
    "league": "Dragon League 28",
    "heroes": {
-    "king": 74,
+    "king": 75,
     "queen": 100,
     "warden": 75,
     "champion": 50,
@@ -408,7 +408,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T10:01:20.091Z",
+   "active": "2026-12-30T10:31:12.707Z",
    "seen": true
   },
   {
@@ -417,7 +417,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 157,
+   "donated": 163,
    "received": 0,
    "league": "Dragon League 28",
    "heroes": {
@@ -431,7 +431,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-30T10:01:20.091Z",
+   "active": "2026-12-30T10:31:12.707Z",
    "seen": true
   },
   {
@@ -481,6 +481,26 @@
    "seen": true
   },
   {
+   "tag": "#2P0JVU8JV",
+   "name": "UMER 777",
+   "role": "Member",
+   "th": 17,
+   "trophies": 131,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 100,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 85,
+    "duke": 20
+   },
+   "active": "2026-12-29T18:01:21.762Z",
+   "seen": true
+  },
+  {
    "tag": "#2RUGCLRV9",
    "name": "heikak",
    "role": "Co-Leader",
@@ -501,26 +521,6 @@
    "wa": 12,
    "wm": 6,
    "active": "2026-12-29T13:31:07.534Z",
-   "seen": true
-  },
-  {
-   "tag": "#2P0JVU8JV",
-   "name": "UMER 777",
-   "role": "Member",
-   "th": 17,
-   "trophies": 120,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 100,
-    "queen": 100,
-    "warden": 75,
-    "champion": 50,
-    "prince": 85,
-    "duke": 20
-   },
-   "active": "2026-12-29T18:01:21.762Z",
    "seen": true
   },
   {
@@ -629,7 +629,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-30T03:01:20.710Z",
+   "active": "2026-12-30T10:31:12.707Z",
    "seen": true
   },
   {
@@ -706,9 +706,9 @@
    "name": "KzL318",
    "role": "Member",
    "th": 17,
-   "trophies": 244,
+   "trophies": 309,
    "donated": 0,
-   "received": 87,
+   "received": 124,
    "league": "Titan League 25",
    "heroes": {
     "king": 74,
@@ -718,8 +718,8 @@
     "prince": 52,
     "duke": 10
    },
-   "active": "2026-12-30T10:01:20.091Z",
-   "seen": false
+   "active": "2026-12-30T10:31:12.707Z",
+   "seen": true
   },
   {
    "tag": "#2P90JQCQL",

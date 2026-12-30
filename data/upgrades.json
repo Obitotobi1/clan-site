@@ -1,4 +1,6 @@
-{"updated":"2026-12-30T10:01:20.091Z","events":[{"t":"2026-12-30T10:01:20.091Z","tag":"#QPGQCCYCQ","n":"let me win","c":"equip","v":"home","i":"Vampstache","k":"up","f":17,"l":18},
+{"updated":"2026-12-30T10:31:12.707Z","events":[{"t":"2026-12-30T10:31:12.707Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"hero","v":"home","i":"Barbarian King","k":"up","f":74,"l":75},
+{"t":"2026-12-30T10:31:12.707Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"spell","v":"home","i":"Earthquake Spell","k":"up","f":5,"l":6},
+{"t":"2026-12-30T10:01:20.091Z","tag":"#QPGQCCYCQ","n":"let me win","c":"equip","v":"home","i":"Vampstache","k":"up","f":17,"l":18},
 {"t":"2026-12-30T10:01:20.091Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Meteor Staff","k":"up","f":19,"l":20},
 {"t":"2026-12-30T08:01:22.512Z","tag":"#G0QV9VRRQ","n":"ἶω ᵂᵒˡᶠ 亗 2.ø","c":"equip","v":"home","i":"Action Figure","k":"up","f":5,"l":11},
 {"t":"2026-12-30T08:01:22.512Z","tag":"#G0QV9VRRQ","n":"ἶω ᵂᵒˡᶠ 亗 2.ø","c":"equip","v":"home","i":"Rage Gem","k":"up","f":17,"l":18},
@@ -395,6 +397,4 @@
 {"t":"2026-12-19T15:31:09.650Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"troop","v":"home","i":"Goblin","k":"up","f":8,"l":9},
 {"t":"2026-12-19T14:01:24.152Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"troop","v":"home","i":"Baby Dragon","k":"up","f":9,"l":10},
 {"t":"2026-12-19T13:31:11.382Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"troop","v":"bb","i":"Raged Barbarian","k":"up","f":11,"l":12},
-{"t":"2026-12-19T12:31:05.481Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Electro Owl","k":"new","l":1},
-{"t":"2026-12-19T12:31:05.481Z","tag":"#LU2C90LR0","n":"Nagato","c":"hero","v":"bb","i":"Battle Machine","k":"up","f":11,"l":12},
-{"t":"2026-12-19T10:31:09.286Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":3,"l":4}]}
+{"t":"2026-12-19T12:31:05.481Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Electro Owl","k":"new","l":1}]}
