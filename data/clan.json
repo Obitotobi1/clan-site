@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:31:06.756Z",
+ "updated": "2026-12-30T17:01:31.509Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T16:31:06.739Z",
+  "at": "2026-12-30T17:01:31.493Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -234,7 +234,7 @@
    "th": 19,
    "trophies": 352,
    "donated": 1423,
-   "received": 453,
+   "received": 572,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -347,7 +347,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 320,
+   "trophies": 413,
    "donated": 267,
    "received": 124,
    "league": "Electro League 31",
@@ -362,7 +362,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T14:01:21.115Z",
+   "active": "2026-12-30T17:01:31.494Z",
    "seen": true
   },
   {
@@ -370,9 +370,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 139,
-   "donated": 0,
-   "received": 0,
+   "trophies": 179,
+   "donated": 1,
+   "received": 88,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -385,7 +385,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2026-12-30T13:01:32.222Z",
+   "active": "2026-12-30T17:01:31.494Z",
    "seen": true
   },
   {
@@ -393,7 +393,7 @@
    "name": "MD FORHAD",
    "role": "Elder",
    "th": 17,
-   "trophies": 286,
+   "trophies": 300,
    "donated": 42,
    "received": 681,
    "league": "Dragon League 28",
@@ -661,7 +661,7 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 306,
+   "donated": 511,
    "received": 267,
    "league": "Titan League 26",
    "heroes": {
@@ -675,7 +675,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T09:01:22.952Z",
+   "active": "2026-12-30T17:01:31.494Z",
    "seen": true
   },
   {
@@ -706,7 +706,7 @@
    "name": "Des1gner",
    "role": "Member",
    "th": 17,
-   "trophies": 111,
+   "trophies": 128,
    "donated": 0,
    "received": 118,
    "league": "Titan League 25",
@@ -761,7 +761,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-30T15:01:24.249Z",
+   "active": "2026-12-30T17:01:31.494Z",
    "seen": true
   },
   {
@@ -1103,7 +1103,7 @@
    "role": "Member",
    "th": 19,
    "trophies": 0,
-   "donated": 0,
+   "donated": 1,
    "received": 0,
    "league": "Unranked",
    "heroes": {
@@ -1117,7 +1117,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 4,
-   "active": "2026-12-29T17:01:19.845Z",
+   "active": "2026-12-30T17:01:31.494Z",
    "seen": true
   },
   {
