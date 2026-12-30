@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:01:22.526Z",
+ "updated": "2026-12-30T08:31:09.128Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T08:01:22.511Z",
+  "at": "2026-12-30T08:31:09.118Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -348,7 +348,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 293,
-   "donated": 176,
+   "donated": 232,
    "received": 0,
    "league": "Electro League 31",
    "heroes": {
@@ -362,7 +362,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-29T18:31:11.096Z",
+   "active": "2026-12-30T08:31:09.119Z",
    "seen": true
   },
   {
@@ -618,8 +618,8 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 253,
-   "received": 89,
+   "donated": 306,
+   "received": 178,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -632,7 +632,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T08:01:22.512Z",
+   "active": "2026-12-30T08:31:09.119Z",
    "seen": true
   },
   {
@@ -890,7 +890,7 @@
    "role": "Elder",
    "th": 14,
    "trophies": 19,
-   "donated": 210,
+   "donated": 243,
    "received": 0,
    "league": "Valkyrie League 15",
    "heroes": {
@@ -903,7 +903,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T07:01:28.800Z",
+   "active": "2026-12-30T08:31:09.119Z",
    "seen": true
   },
   {
@@ -935,7 +935,7 @@
    "th": 15,
    "trophies": 0,
    "donated": 0,
-   "received": 30,
+   "received": 83,
    "league": "Unranked",
    "heroes": {
     "king": 70,
