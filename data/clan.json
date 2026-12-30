@@ -1,123 +1,64 @@
 {
- "updated": "2026-12-30T06:01:19.449Z",
+ "updated": "2026-12-30T06:31:07.413Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 42
+  "members": 41
  },
  "war": {
-  "state": "warEnded",
+  "state": "preparation",
   "size": 30,
   "per": 2,
-  "opp": "⭐萌新之友⭐",
-  "prep": "2026-12-28T06:58:53Z",
-  "start": "2026-12-29T05:58:53Z",
-  "end": "2026-12-30T05:58:53Z",
-  "stars": 90,
-  "ostars": 84,
-  "at": "2026-12-30T06:01:19.439Z",
+  "opp": "وایکینگ ها",
+  "prep": "2026-12-30T06:29:23Z",
+  "start": "2026-12-31T05:29:23Z",
+  "end": "2027-01-01T05:29:23Z",
+  "stars": 0,
+  "ostars": 0,
+  "at": "2026-12-30T06:31:07.398Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
     "name": "Itachi Uchiha",
     "pos": 1,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#2PR8L0LL8",
     "name": "aakhilis",
     "pos": 2,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#2RLP9R8R0",
     "name": "Naruto Uzumaki",
     "pos": 3,
-    "a": [
-     [
-      2,
-      98
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#QPGQCCYCQ",
     "name": "let me win",
     "pos": 4,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#G8YRVQ8UR",
     "name": "Soumya 2008",
     "pos": 5,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#Q09URL09Q",
     "name": "Pain Tendo",
     "pos": 6,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#8QGC2QCR",
     "name": "Obito Uchiha",
     "pos": 7,
-    "a": [
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#2RUGCLRV9",
@@ -126,168 +67,86 @@
     "a": []
    },
    {
-    "tag": "#Q92QCVRQR",
-    "name": "wasim",
-    "pos": 9,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
     "tag": "#2UPJQLUQL",
     "name": "matalu",
-    "pos": 10,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "pos": 9,
+    "a": []
    },
    {
     "tag": "#9P9U2LUQC",
     "name": "N0TIMEFORLOSERS",
-    "pos": 11,
-    "a": [
-     [
-      2,
-      92
-     ]
-    ]
+    "pos": 10,
+    "a": []
    },
    {
-    "tag": "#Q009820CG",
-    "name": "ἶω ᵂᵒˡᶠ 亗",
-    "pos": 12,
+    "tag": "#2P0JVU8JV",
+    "name": "UMER 777",
+    "pos": 11,
     "a": []
    },
    {
     "tag": "#QURLVQY8L",
     "name": "SAYED 412",
-    "pos": 13,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "pos": 12,
+    "a": []
    },
    {
     "tag": "#LRQYLCGYJ",
     "name": "MD FORHAD",
+    "pos": 13,
+    "a": []
+   },
+   {
+    "tag": "#Q0CPJJ8RJ",
+    "name": "BERT RALSUN",
     "pos": 14,
-    "a": [
-     [
-      2,
-      96
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#LCJ9R8RVL",
     "name": "Arijit",
     "pos": 15,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#Y2VU2R0QQ",
     "name": "Kakashi Hatake",
     "pos": 16,
-    "a": [
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#LJP9L8VCQ",
     "name": "Pixel",
     "pos": 17,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      2,
-      76
-     ]
-    ]
+    "a": []
+   },
+   {
+    "tag": "#Y22QYC9CL",
+    "name": "Lord Tachanka",
+    "pos": 18,
+    "a": []
    },
    {
     "tag": "#P2202G89R",
     "name": "Iron fist",
-    "pos": 18,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      1,
-      96
-     ]
-    ]
-   },
-   {
-    "tag": "#GQ2U8UG08",
-    "name": "Dominic Toretto",
     "pos": 19,
     "a": []
    },
    {
-    "tag": "#QURRVYL8U",
-    "name": "SONU YADAV | IW",
+    "tag": "#2P90JQCQL",
+    "name": "Des1gner",
     "pos": 20,
+    "a": []
+   },
+   {
+    "tag": "#GQ2U8UG08",
+    "name": "Dominic Toretto",
+    "pos": 21,
     "a": []
    },
    {
     "tag": "#8JGLG88L9",
     "name": "Ab Hi",
-    "pos": 21,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
-   },
-   {
-    "tag": "#289CQPC2Q",
-    "name": "vin - clawX",
     "pos": 22,
     "a": []
    },
@@ -295,16 +154,7 @@
     "tag": "#P0GGCQL0P",
     "name": "ÏRŌN FÎ$T4555",
     "pos": 23,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#LUPY8RJGG",
@@ -319,14 +169,14 @@
     "a": []
    },
    {
-    "tag": "#2LVYGLPVL",
-    "name": "Madara Uchiha",
+    "tag": "#LP89U9P0C",
+    "name": "Shisui Uchiha",
     "pos": 26,
     "a": []
    },
    {
-    "tag": "#LP89U9P0C",
-    "name": "Shisui Uchiha",
+    "tag": "#QCY8YQGP8",
+    "name": "IRFANz",
     "pos": 27,
     "a": []
    },
@@ -334,31 +184,13 @@
     "tag": "#GRR0CG22V",
     "name": "los mega",
     "pos": 28,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#2C92YCLYL",
     "name": "HENBA ELANGBAM",
     "pos": 29,
-    "a": [
-     [
-      3,
-      100
-     ],
-     [
-      3,
-      100
-     ]
-    ]
+    "a": []
    },
    {
     "tag": "#Q90C8P00V",
@@ -368,8 +200,8 @@
    }
   ],
   "teamSize": 30,
-  "opponent": "⭐萌新之友⭐",
-  "endTime": "20261230T055853.000Z"
+  "opponent": "وایکینگ ها",
+  "endTime": "20270101T052923.000Z"
  },
  "players": [
   {
@@ -827,29 +659,6 @@
    "seen": true
   },
   {
-   "tag": "#PJCRRUPLJ",
-   "name": "Emperor ABHINAV",
-   "role": "Member",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 88,
-    "queen": 100,
-    "warden": 75,
-    "champion": 50,
-    "prince": 55,
-    "duke": 12
-   },
-   "wn": 1,
-   "wa": 2,
-   "wm": 2,
-   "active": "2026-12-28T13:31:16.925Z",
-   "seen": true
-  },
-  {
    "tag": "#QURLVQY8L",
    "name": "SAYED 412",
    "role": "Co-Leader",
@@ -1094,7 +903,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T05:01:20.241Z",
+   "active": "2026-12-30T06:31:07.399Z",
    "seen": true
   },
   {
