@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:01:20.724Z",
+ "updated": "2026-12-30T03:31:21.977Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 90,
   "ostars": 77,
-  "at": "2026-12-30T03:01:20.708Z",
+  "at": "2026-12-30T03:31:21.963Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -334,7 +334,16 @@
     "tag": "#GRR0CG22V",
     "name": "los mega",
     "pos": 28,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#2C92YCLYL",
@@ -392,7 +401,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 127,
-   "donated": 599,
+   "donated": 849,
    "received": 274,
    "league": "Legend League III",
    "heroes": {
@@ -406,7 +415,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T14:31:12.822Z",
+   "active": "2026-12-30T03:31:21.964Z",
    "seen": true
   },
   {
@@ -416,7 +425,7 @@
    "th": 19,
    "trophies": 254,
    "donated": 67,
-   "received": 574,
+   "received": 622,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -452,7 +461,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 1,
-   "active": "2026-12-29T17:01:19.845Z",
+   "active": "2026-12-30T03:31:21.964Z",
    "seen": true
   },
   {
@@ -712,7 +721,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 0,
-   "received": 119,
+   "received": 238,
    "league": "Titan League 27",
    "heroes": {
     "king": 53,
@@ -725,7 +734,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 2,
-   "active": "2026-12-28T12:31:10.219Z",
+   "active": "2026-12-30T03:31:21.964Z",
    "seen": true
   },
   {
@@ -1026,9 +1035,9 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 69,
+   "trophies": 139,
    "donated": 0,
-   "received": 165,
+   "received": 248,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -1040,7 +1049,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 4,
-   "active": "2026-12-28T12:31:10.219Z",
+   "active": "2026-12-30T03:31:21.964Z",
    "seen": true
   },
   {

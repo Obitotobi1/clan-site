@@ -1,4 +1,7 @@
-{"updated":"2026-12-30T03:01:20.710Z","events":[{"t":"2026-12-30T02:31:08.550Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"troop","v":"home","i":"Spirit Fox","k":"up","f":6,"l":7},
+{"updated":"2026-12-30T03:31:21.964Z","events":[{"t":"2026-12-30T03:31:21.964Z","tag":"#QPGQCCYCQ","n":"let me win","c":"troop","v":"home","i":"Minion","k":"up","f":12,"l":13},
+{"t":"2026-12-30T03:31:21.964Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"bb","i":"Sneaky Archer","k":"up","f":7,"l":8},
+{"t":"2026-12-30T03:31:21.964Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":6,"l":7},
+{"t":"2026-12-30T02:31:08.550Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"troop","v":"home","i":"Spirit Fox","k":"up","f":6,"l":7},
 {"t":"2026-12-29T21:01:19.518Z","tag":"#QURLVQY8L","n":"SAYED 412","c":"troop","v":"home","i":"Sneezy","k":"up","f":1,"l":2},
 {"t":"2026-12-29T19:31:08.750Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Unicorn","k":"up","f":11,"l":12},
 {"t":"2026-12-29T19:31:08.750Z","tag":"#Q009820CG","n":"ἶω ᵂᵒˡᶠ 亗","c":"troop","v":"home","i":"Golem Witch Squad","k":"new","l":1},
@@ -394,7 +397,4 @@
 {"t":"2026-12-19T06:01:19.135Z","tag":"#LP89U9P0C","n":"Shisui Uchiha","c":"spell","v":"home","i":"Clone Spell","k":"up","f":7,"l":8},
 {"t":"2026-12-19T05:31:12.293Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":8,"l":9},
 {"t":"2026-12-19T04:31:02.894Z","tag":"#2PQR0YR8Q","n":"Itachi Uchiha","c":"troop","v":"home","i":"Ruin Witch","k":"up","f":4,"l":5},
-{"t":"2026-12-19T04:31:02.894Z","tag":"#YVUGJ9CLP","n":"Super star","c":"equip","v":"home","i":"Electro Fangs","k":"new","l":1},
-{"t":"2026-12-19T03:31:08.028Z","tag":"#P2202G89R","n":"Iron fist","c":"troop","v":"home","i":"Healer","k":"up","f":9,"l":10},
-{"t":"2026-12-19T03:01:20.728Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"home","i":"Grand Warden","k":"up","f":24,"l":25},
-{"t":"2026-12-19T03:01:20.728Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"equip","v":"home","i":"Electro Boots","k":"up","f":6,"l":7}]}
+{"t":"2026-12-19T04:31:02.894Z","tag":"#YVUGJ9CLP","n":"Super star","c":"equip","v":"home","i":"Electro Fangs","k":"new","l":1}]}
