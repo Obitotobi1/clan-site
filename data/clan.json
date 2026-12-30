@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:01:20.256Z",
+ "updated": "2026-12-30T05:31:05.050Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-29T05:58:53Z",
   "end": "2026-12-30T05:58:53Z",
   "stars": 90,
-  "ostars": 79,
-  "at": "2026-12-30T05:01:20.240Z",
+  "ostars": 81,
+  "at": "2026-12-30T05:31:05.040Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -378,7 +378,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 582,
-   "donated": 809,
+   "donated": 864,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -392,7 +392,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-29T17:01:19.845Z",
+   "active": "2026-12-30T05:31:05.041Z",
    "seen": true
   },
   {
@@ -563,7 +563,7 @@
    "th": 17,
    "trophies": 286,
    "donated": 5,
-   "received": 508,
+   "received": 563,
    "league": "Dragon League 28",
    "heroes": {
     "king": 74,
@@ -576,7 +576,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-30T02:31:08.550Z",
+   "active": "2026-12-30T05:31:05.041Z",
    "seen": true
   },
   {
@@ -626,6 +626,26 @@
    "seen": true
   },
   {
+   "tag": "#2P0JVU8JV",
+   "name": "UMER 777",
+   "role": "Member",
+   "th": 17,
+   "trophies": 120,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 100,
+    "queen": 100,
+    "warden": 75,
+    "champion": 50,
+    "prince": 85,
+    "duke": 20
+   },
+   "active": "2026-12-29T18:01:21.762Z",
+   "seen": true
+  },
+  {
    "tag": "#2RUGCLRV9",
    "name": "heikak",
    "role": "Co-Leader",
@@ -646,26 +666,6 @@
    "wa": 10,
    "wm": 4,
    "active": "2026-12-29T13:31:07.534Z",
-   "seen": true
-  },
-  {
-   "tag": "#2P0JVU8JV",
-   "name": "UMER 777",
-   "role": "Member",
-   "th": 17,
-   "trophies": 96,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 100,
-    "queen": 100,
-    "warden": 75,
-    "champion": 50,
-    "prince": 85,
-    "duke": 20
-   },
-   "active": "2026-12-29T18:01:21.762Z",
    "seen": true
   },
   {
