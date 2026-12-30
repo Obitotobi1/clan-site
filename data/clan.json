@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:31:18.548Z",
+ "updated": "2026-12-30T05:01:20.256Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2026-12-30T05:58:53Z",
   "stars": 90,
   "ostars": 79,
-  "at": "2026-12-30T04:31:18.534Z",
+  "at": "2026-12-30T05:01:20.240Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -1008,6 +1008,29 @@
    "seen": true
   },
   {
+   "tag": "#LU2C90LR0",
+   "name": "Nagato",
+   "role": "Elder",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "P.E.K.K.A League 23",
+   "heroes": {
+    "king": 56,
+    "queen": 61,
+    "warden": 34,
+    "champion": 18,
+    "prince": 49,
+    "duke": 3
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 1,
+   "active": "2026-12-30T05:01:20.241Z",
+   "seen": true
+  },
+  {
    "tag": "#QURRVYL8U",
    "name": "SONU YADAV | IW",
    "role": "Member",
@@ -1071,7 +1094,29 @@
    "wn": 5,
    "wa": 10,
    "wm": 0,
-   "active": "2026-12-30T02:01:16.248Z",
+   "active": "2026-12-30T05:01:20.241Z",
+   "seen": true
+  },
+  {
+   "tag": "#Q90C8P00V",
+   "name": "Shikamaru Nara",
+   "role": "Elder",
+   "th": 13,
+   "trophies": 40,
+   "donated": 0,
+   "received": 0,
+   "league": "Wizard League 11",
+   "heroes": {
+    "king": 50,
+    "queen": 59,
+    "warden": 24,
+    "champion": 12,
+    "prince": 46
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 3,
+   "active": "2026-12-30T05:01:20.241Z",
    "seen": true
   },
   {
@@ -1141,29 +1186,6 @@
    "seen": false
   },
   {
-   "tag": "#LU2C90LR0",
-   "name": "Nagato",
-   "role": "Elder",
-   "th": 17,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 56,
-    "queen": 61,
-    "warden": 34,
-    "champion": 18,
-    "prince": 49,
-    "duke": 3
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 1,
-   "active": "2026-12-28T12:31:10.219Z",
-   "seen": true
-  },
-  {
    "tag": "#L9G8RY9GP",
    "name": "Sumitnyol7",
    "role": "Member",
@@ -1182,28 +1204,6 @@
    },
    "active": "2026-12-16T06:03:57.761Z",
    "seen": false
-  },
-  {
-   "tag": "#Q90C8P00V",
-   "name": "Shikamaru Nara",
-   "role": "Elder",
-   "th": 13,
-   "trophies": 0,
-   "donated": 0,
-   "received": 0,
-   "league": "Unranked",
-   "heroes": {
-    "king": 50,
-    "queen": 59,
-    "warden": 24,
-    "champion": 12,
-    "prince": 46
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 3,
-   "active": "2026-12-27T16:01:32.860Z",
-   "seen": true
   },
   {
    "tag": "#289CQPC2Q",
