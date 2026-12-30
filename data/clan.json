@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T12:01:39.721Z",
+ "updated": "2026-12-30T12:31:28.586Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 43
+  "members": 44
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T12:01:39.709Z",
+  "at": "2026-12-30T12:31:28.573Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -233,7 +233,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 187,
-   "donated": 1087,
+   "donated": 1294,
    "received": 398,
    "league": "Legend League III",
    "heroes": {
@@ -247,7 +247,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T07:31:20.357Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
@@ -255,9 +255,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 254,
-   "donated": 287,
-   "received": 622,
+   "trophies": 294,
+   "donated": 370,
+   "received": 741,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -270,7 +270,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T11:31:08.789Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
@@ -462,9 +462,9 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 132,
+   "trophies": 164,
    "donated": 168,
-   "received": 527,
+   "received": 615,
    "league": "Titan League 27",
    "heroes": {
     "king": 95,
@@ -477,7 +477,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 4,
-   "active": "2026-12-30T07:01:28.800Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
@@ -599,14 +599,14 @@
    "received": 145,
    "league": "Titan League 26",
    "heroes": {
-    "king": 87,
+    "king": 88,
     "queen": 95,
     "warden": 70,
     "champion": 38,
     "prince": 45,
     "duke": 15
    },
-   "active": "2026-12-29T18:31:11.096Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
@@ -742,6 +742,26 @@
    "seen": true
   },
   {
+   "tag": "#GPP08PYYU",
+   "name": "क्षितिज मगर",
+   "role": "Member",
+   "th": 17,
+   "trophies": 59,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 100,
+    "queen": 100,
+    "warden": 75,
+    "champion": 48,
+    "prince": 77,
+    "duke": 15
+   },
+   "active": "2026-12-30T12:31:28.574Z",
+   "seen": false
+  },
+  {
    "tag": "#QCY8YQGP8",
    "name": "IRFANz",
    "role": "Member",
@@ -769,9 +789,9 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 258,
+   "trophies": 307,
    "donated": 108,
-   "received": 331,
+   "received": 414,
    "league": "P.E.K.K.A League 24",
    "heroes": {
     "king": 86,
@@ -784,7 +804,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 4,
-   "active": "2026-12-30T07:01:28.800Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
@@ -807,7 +827,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-30T12:01:39.710Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
@@ -985,7 +1005,7 @@
     "prince": 44,
     "duke": 3
    },
-   "active": "2026-12-30T08:01:22.512Z",
+   "active": "2026-12-30T12:31:28.574Z",
    "seen": true
   },
   {
