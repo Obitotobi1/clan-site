@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:31:20.369Z",
+ "updated": "2026-12-30T08:01:22.526Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-30T07:31:20.356Z",
+  "at": "2026-12-30T08:01:22.511Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -234,7 +234,7 @@
    "th": 19,
    "trophies": 173,
    "donated": 1087,
-   "received": 373,
+   "received": 393,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -618,7 +618,7 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 203,
+   "donated": 253,
    "received": 89,
    "league": "Titan League 26",
    "heroes": {
@@ -632,7 +632,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-29T22:01:16.794Z",
+   "active": "2026-12-30T08:01:22.512Z",
    "seen": true
   },
   {
@@ -821,7 +821,7 @@
    "name": "Nagato",
    "role": "Elder",
    "th": 17,
-   "trophies": 0,
+   "trophies": 9,
    "donated": 0,
    "received": 0,
    "league": "P.E.K.K.A League 23",
@@ -935,7 +935,7 @@
    "th": 15,
    "trophies": 0,
    "donated": 0,
-   "received": 0,
+   "received": 30,
    "league": "Unranked",
    "heroes": {
     "king": 70,
@@ -945,8 +945,8 @@
     "prince": 44,
     "duke": 3
    },
-   "active": "2026-12-16T06:03:57.761Z",
-   "seen": false
+   "active": "2026-12-30T08:01:22.512Z",
+   "seen": true
   },
   {
    "tag": "#LP89U9P0C",
