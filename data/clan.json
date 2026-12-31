@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:01:23.721Z",
+ "updated": "2026-12-31T08:31:11.741Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 10,
-  "ostars": 26,
-  "at": "2026-12-31T08:01:23.701Z",
+  "stars": 12,
+  "ostars": 29,
+  "at": "2026-12-31T08:31:11.726Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -46,7 +46,12 @@
     "tag": "#G8YRVQ8UR",
     "name": "Soumya 2008",
     "pos": 5,
-    "a": []
+    "a": [
+     [
+      2,
+      93
+     ]
+    ]
    },
    {
     "tag": "#Q09URL09Q",
@@ -228,7 +233,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 796,
+   "trophies": 818,
    "donated": 1893,
    "received": 78,
    "league": "Legend League III",
@@ -276,7 +281,7 @@
    "th": 19,
    "trophies": 383,
    "donated": 572,
-   "received": 919,
+   "received": 989,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -289,7 +294,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T06:31:23.801Z",
+   "active": "2026-12-31T08:31:11.727Z",
    "seen": true
   },
   {
@@ -432,7 +437,7 @@
    "name": "MD FORHAD",
    "role": "Elder",
    "th": 17,
-   "trophies": 300,
+   "trophies": 310,
    "donated": 127,
    "received": 736,
    "league": "Dragon League 28",
@@ -456,7 +461,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 0,
-   "donated": 233,
+   "donated": 303,
    "received": 0,
    "league": "Dragon League 28",
    "heroes": {
@@ -470,7 +475,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-31T05:01:16.305Z",
+   "active": "2026-12-31T08:31:11.727Z",
    "seen": true
   },
   {
@@ -560,6 +565,29 @@
    "seen": true
   },
   {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 127,
+   "donated": 118,
+   "received": 206,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 93,
+    "queen": 93,
+    "warden": 75,
+    "champion": 50,
+    "prince": 57,
+    "duke": 20
+   },
+   "wn": 4,
+   "wa": 8,
+   "wm": 0,
+   "active": "2026-12-31T06:31:23.801Z",
+   "seen": true
+  },
+  {
    "tag": "#2RUGCLRV9",
    "name": "heikak",
    "role": "Co-Leader",
@@ -579,30 +607,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2026-12-31T06:01:25.653Z",
-   "seen": true
-  },
-  {
-   "tag": "#LCJ9R8RVL",
-   "name": "Arijit",
-   "role": "Member",
-   "th": 17,
-   "trophies": 87,
-   "donated": 118,
-   "received": 206,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 93,
-    "queen": 93,
-    "warden": 75,
-    "champion": 50,
-    "prince": 57,
-    "duke": 20
-   },
-   "wn": 4,
-   "wa": 8,
-   "wm": 0,
-   "active": "2026-12-31T06:31:23.801Z",
+   "active": "2026-12-31T08:31:11.727Z",
    "seen": true
   },
   {
