@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:31:11.569Z",
+ "updated": "2026-12-31T02:01:23.429Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-31T01:31:11.552Z",
+  "at": "2026-12-31T02:01:23.415Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -405,8 +405,8 @@
     "prince": 51,
     "duke": 17
    },
-   "active": "2026-12-31T01:31:11.553Z",
-   "seen": false
+   "active": "2026-12-31T02:01:23.416Z",
+   "seen": true
   },
   {
    "tag": "#LRQYLCGYJ",
@@ -459,7 +459,7 @@
    "name": "Ab Hi",
    "role": "Elder",
    "th": 17,
-   "trophies": 266,
+   "trophies": 376,
    "donated": 367,
    "received": 83,
    "league": "Titan League 27",
@@ -474,7 +474,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 2,
-   "active": "2026-12-30T16:31:06.741Z",
+   "active": "2026-12-31T02:01:23.416Z",
    "seen": true
   },
   {
@@ -610,6 +610,29 @@
    "seen": false
   },
   {
+   "tag": "#LJP9L8VCQ",
+   "name": "Pixel",
+   "role": "Member",
+   "th": 17,
+   "trophies": 247,
+   "donated": 41,
+   "received": 0,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 61,
+    "queen": 69,
+    "warden": 59,
+    "champion": 43,
+    "prince": 61,
+    "duke": 15
+   },
+   "wn": 2,
+   "wa": 4,
+   "wm": 0,
+   "active": "2026-12-31T02:01:23.416Z",
+   "seen": true
+  },
+  {
    "tag": "#Y2VU2R0QQ",
    "name": "Kakashi Hatake",
    "role": "Elder",
@@ -650,29 +673,6 @@
     "duke": 15
    },
    "active": "2026-12-30T19:31:10.341Z",
-   "seen": true
-  },
-  {
-   "tag": "#LJP9L8VCQ",
-   "name": "Pixel",
-   "role": "Member",
-   "th": 17,
-   "trophies": 162,
-   "donated": 41,
-   "received": 0,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 61,
-    "queen": 69,
-    "warden": 59,
-    "champion": 43,
-    "prince": 61,
-    "duke": 15
-   },
-   "wn": 2,
-   "wa": 4,
-   "wm": 0,
-   "active": "2026-12-30T10:31:12.707Z",
    "seen": true
   },
   {
@@ -1006,7 +1006,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T15:01:24.249Z",
+   "active": "2026-12-31T02:01:23.416Z",
    "seen": true
   },
   {
