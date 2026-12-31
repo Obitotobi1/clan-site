@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:31:10.142Z",
+ "updated": "2026-12-31T13:01:19.663Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 17,
-  "ostars": 44,
-  "at": "2026-12-31T11:31:10.123Z",
+  "stars": 27,
+  "ostars": 65,
+  "at": "2026-12-31T13:01:19.646Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -63,7 +63,12 @@
     "tag": "#8QGC2QCR",
     "name": "Obito Uchiha",
     "pos": 7,
-    "a": []
+    "a": [
+     [
+      2,
+      91
+     ]
+    ]
    },
    {
     "tag": "#2RUGCLRV9",
@@ -139,7 +144,16 @@
     "tag": "#Y22QYC9CL",
     "name": "Lord Tachanka",
     "pos": 18,
-    "a": []
+    "a": [
+     [
+      2,
+      99
+     ],
+     [
+      1,
+      74
+     ]
+    ]
    },
    {
     "tag": "#P2202G89R",
@@ -151,7 +165,16 @@
     "tag": "#2P90JQCQL",
     "name": "Des1gner",
     "pos": 20,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#GQ2U8UG08",
@@ -242,7 +265,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 818,
+   "trophies": 841,
    "donated": 1893,
    "received": 78,
    "league": "Legend League III",
@@ -290,7 +313,7 @@
    "th": 19,
    "trophies": 423,
    "donated": 607,
-   "received": 1063,
+   "received": 1064,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -357,8 +380,8 @@
    "name": "Obito Uchiha",
    "role": "Leader",
    "th": 19,
-   "trophies": 513,
-   "donated": 658,
+   "trophies": 598,
+   "donated": 659,
    "received": 0,
    "league": "Electro League 32",
    "heroes": {
@@ -372,7 +395,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 5,
-   "active": "2026-12-31T05:01:16.305Z",
+   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
@@ -403,9 +426,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 211,
+   "trophies": 251,
    "donated": 1,
-   "received": 176,
+   "received": 258,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -418,7 +441,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2026-12-31T07:01:24.929Z",
+   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
@@ -593,7 +616,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 0,
-   "active": "2026-12-31T06:31:23.801Z",
+   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
@@ -772,6 +795,29 @@
    "seen": true
   },
   {
+   "tag": "#QURLVQY8L",
+   "name": "SAYED 412",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 16,
+   "donated": 75,
+   "received": 118,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 85,
+    "queen": 85,
+    "warden": 62,
+    "champion": 35,
+    "prince": 56,
+    "duke": 13
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 2,
+   "active": "2026-12-30T19:01:26.334Z",
+   "seen": true
+  },
+  {
    "tag": "#2UPJQLUQL",
    "name": "matalu",
    "role": "Co-Leader",
@@ -795,35 +841,12 @@
    "seen": true
   },
   {
-   "tag": "#QURLVQY8L",
-   "name": "SAYED 412",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 0,
-   "donated": 75,
-   "received": 118,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 85,
-    "queen": 85,
-    "warden": 62,
-    "champion": 35,
-    "prince": 56,
-    "duke": 13
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 2,
-   "active": "2026-12-30T19:01:26.334Z",
-   "seen": true
-  },
-  {
    "tag": "#2P90JQCQL",
    "name": "Des1gner",
    "role": "Member",
    "th": 17,
    "trophies": 150,
-   "donated": 0,
+   "donated": 82,
    "received": 118,
    "league": "Titan League 25",
    "heroes": {
@@ -834,7 +857,7 @@
     "prince": 50,
     "duke": 10
    },
-   "active": "2026-12-31T11:31:10.125Z",
+   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
@@ -923,7 +946,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 2,
-   "active": "2026-12-30T21:38:09.980Z",
+   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
@@ -977,7 +1000,7 @@
    "name": "MD FORHAD",
    "role": "Member",
    "th": 17,
-   "trophies": 27,
+   "trophies": 46,
    "donated": 0,
    "received": 55,
    "league": "P.E.K.K.A League 23",
@@ -1057,7 +1080,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2026-12-30T16:01:24.577Z",
+   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
