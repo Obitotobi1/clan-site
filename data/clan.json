@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T01:01:21.222Z",
+ "updated": "2026-12-31T01:31:11.569Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 44
+  "members": 45
  },
  "war": {
   "state": "preparation",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-31T01:01:21.202Z",
+  "at": "2026-12-31T01:31:11.552Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -389,6 +389,26 @@
    "seen": true
   },
   {
+   "tag": "#G22P88VJ2",
+   "name": "adwaith",
+   "role": "Member",
+   "th": 17,
+   "trophies": 186,
+   "donated": 0,
+   "received": 0,
+   "league": "Dragon League 29",
+   "heroes": {
+    "king": 86,
+    "queen": 87,
+    "warden": 56,
+    "champion": 43,
+    "prince": 51,
+    "duke": 17
+   },
+   "active": "2026-12-31T01:31:11.553Z",
+   "seen": false
+  },
+  {
    "tag": "#LRQYLCGYJ",
    "name": "MD FORHAD",
    "role": "Elder",
@@ -637,7 +657,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 134,
+   "trophies": 162,
    "donated": 41,
    "received": 0,
    "league": "Titan League 26",
