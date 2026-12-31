@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:01:39.411Z",
+ "updated": "2026-12-31T17:31:03.976Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
   "stars": 58,
-  "ostars": 87,
-  "at": "2026-12-31T17:01:39.398Z",
+  "ostars": 88,
+  "at": "2026-12-31T17:31:03.935Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -466,7 +466,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 510,
+   "trophies": 539,
    "donated": 317,
    "received": 124,
    "league": "Electro League 31",
@@ -570,7 +570,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-31T13:31:08.803Z",
+   "active": "2026-12-31T17:31:03.947Z",
    "seen": true
   },
   {
@@ -753,7 +753,7 @@
    "name": "Pixel",
    "role": "Member",
    "th": 17,
-   "trophies": 247,
+   "trophies": 305,
    "donated": 41,
    "received": 0,
    "league": "Titan League 26",
@@ -768,7 +768,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-31T14:31:13.513Z",
+   "active": "2026-12-31T17:31:03.947Z",
    "seen": true
   },
   {
