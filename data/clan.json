@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:01:24.838Z",
+ "updated": "2026-12-31T09:31:25.911Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 12,
   "ostars": 40,
-  "at": "2026-12-31T09:01:24.824Z",
+  "at": "2026-12-31T09:31:25.898Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -281,7 +281,7 @@
    "th": 19,
    "trophies": 423,
    "donated": 607,
-   "received": 992,
+   "received": 1032,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -340,7 +340,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T08:01:23.702Z",
+   "active": "2026-12-31T09:31:25.900Z",
    "seen": true
   },
   {
@@ -769,7 +769,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 587,
-   "received": 357,
+   "received": 377,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -834,7 +834,7 @@
    "role": "Member",
    "th": 17,
    "trophies": 59,
-   "donated": 0,
+   "donated": 40,
    "received": 0,
    "league": "Titan League 25",
    "heroes": {
@@ -845,8 +845,8 @@
     "prince": 77,
     "duke": 15
    },
-   "active": "2026-12-30T12:31:28.574Z",
-   "seen": false
+   "active": "2026-12-31T09:31:25.900Z",
+   "seen": true
   },
   {
    "tag": "#QCY8YQGP8",
@@ -876,7 +876,7 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 477,
+   "trophies": 505,
    "donated": 108,
    "received": 580,
    "league": "P.E.K.K.A League 24",
@@ -891,7 +891,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 4,
-   "active": "2026-12-30T19:01:26.334Z",
+   "active": "2026-12-31T09:31:25.900Z",
    "seen": true
   },
   {
@@ -945,8 +945,8 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 56,
-   "donated": 35,
+   "trophies": 96,
+   "donated": 55,
    "received": 0,
    "league": "P.E.K.K.A League 23",
    "heroes": {
@@ -960,7 +960,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 3,
-   "active": "2026-12-31T07:31:06.010Z",
+   "active": "2026-12-31T09:31:25.900Z",
    "seen": true
   },
   {
@@ -1056,7 +1056,7 @@
    "name": "HENBA ELANGBAM",
    "role": "Elder",
    "th": 14,
-   "trophies": 19,
+   "trophies": 37,
    "donated": 298,
    "received": 60,
    "league": "Valkyrie League 15",
