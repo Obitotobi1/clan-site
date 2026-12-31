@@ -1,4 +1,6 @@
-{"updated":"2026-12-31T19:31:17.914Z","events":[{"t":"2026-12-31T16:31:02.394Z","tag":"#2P90JQCQL","n":"Des1gner","c":"troop","v":"home","i":"Giant Wizard Squad","k":"new","l":1},
+{"updated":"2026-12-31T20:01:37.738Z","events":[{"t":"2026-12-31T20:01:37.738Z","tag":"#2RUGCLRV9","n":"heikak","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":7,"l":8},
+{"t":"2026-12-31T20:01:37.738Z","tag":"#GQ2U8UG08","n":"Dominic Toretto","c":"troop","v":"home","i":"Apprentice Warden","k":"up","f":2,"l":3},
+{"t":"2026-12-31T16:31:02.394Z","tag":"#2P90JQCQL","n":"Des1gner","c":"troop","v":"home","i":"Giant Wizard Squad","k":"new","l":1},
 {"t":"2026-12-31T15:31:04.214Z","tag":"#G0QV9VRRQ","n":"ἶω ᵂᵒˡᶠ 亗 2.ø","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":3,"l":4},
 {"t":"2026-12-31T15:01:35.350Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"hero","v":"bb","i":"Battle Copter","k":"up","f":29,"l":30},
 {"t":"2026-12-31T14:31:13.513Z","tag":"#LJP9L8VCQ","n":"Pixel","c":"troop","v":"home","i":"Balloon Squad","k":"new","l":1},
@@ -395,6 +397,4 @@
 {"t":"2026-12-21T12:01:24.685Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"boost","v":"home","i":"Super Wall Breaker","k":"boost"},
 {"t":"2026-12-21T11:01:24.336Z","tag":"#P0GGCQL0P","n":"ÏRŌN FÎ$T4555","c":"troop","v":"home","i":"Ruin Witch","k":"new","l":1},
 {"t":"2026-12-21T10:31:08.994Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"equip","v":"home","i":"Revenge Deck","k":"up","f":8,"l":11},
-{"t":"2026-12-21T10:31:08.994Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"equip","v":"home","i":"Flame Blower","k":"up","f":10,"l":14},
-{"t":"2026-12-21T09:31:13.532Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"equip","v":"home","i":"Healer Puppet","k":"up","f":11,"l":18},
-{"t":"2026-12-21T09:31:13.532Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"troop","v":"home","i":"Electro Owl","k":"up","f":4,"l":5}]}
+{"t":"2026-12-21T10:31:08.994Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"equip","v":"home","i":"Flame Blower","k":"up","f":10,"l":14}]}
