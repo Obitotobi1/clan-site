@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:01:23.561Z",
+ "updated": "2026-12-31T16:31:02.415Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 55,
-  "ostars": 86,
-  "at": "2026-12-31T16:01:23.543Z",
+  "stars": 58,
+  "ostars": 87,
+  "at": "2026-12-31T16:31:02.389Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -203,6 +203,10 @@
      [
       2,
       94
+     ],
+     [
+      3,
+      100
      ]
     ]
    },
@@ -324,7 +328,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 841,
+   "trophies": 857,
    "donated": 1983,
    "received": 78,
    "league": "Legend League III",
@@ -347,7 +351,7 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 352,
+   "trophies": 367,
    "donated": 1423,
    "received": 577,
    "league": "Legend League III",
@@ -612,7 +616,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 4,
-   "active": "2026-12-31T16:01:23.545Z",
+   "active": "2026-12-31T16:31:02.394Z",
    "seen": true
   },
   {
@@ -916,7 +920,7 @@
     "prince": 50,
     "duke": 10
    },
-   "active": "2026-12-31T13:01:19.647Z",
+   "active": "2026-12-31T16:31:02.394Z",
    "seen": true
   },
   {
