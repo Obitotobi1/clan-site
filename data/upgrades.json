@@ -1,4 +1,6 @@
-{"updated":"2026-12-31T03:31:07.822Z","events":[{"t":"2026-12-31T02:27:56.924Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":14,"l":18},
+{"updated":"2026-12-31T04:01:24.137Z","events":[{"t":"2026-12-31T04:01:24.137Z","tag":"#2RLP9R8R0","n":"Naruto Uzumaki","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":12,"l":13},
+{"t":"2026-12-31T04:01:24.137Z","tag":"#P2202G89R","n":"Iron fist","c":"hero","v":"home","i":"Barbarian King","k":"up","f":95,"l":96},
+{"t":"2026-12-31T02:27:56.924Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":14,"l":18},
 {"t":"2026-12-31T02:01:23.416Z","tag":"#G22P88VJ2","n":"adwaith","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":14,"l":17},
 {"t":"2026-12-31T02:01:23.416Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"home","i":"Frosty","k":"up","f":3,"l":4},
 {"t":"2026-12-30T23:31:16.233Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Healer","k":"up","f":10,"l":11},
@@ -395,6 +397,4 @@
 {"t":"2026-12-20T18:31:11.402Z","tag":"#G8YRVQ8UR","n":"Soumya 2008","c":"troop","v":"home","i":"Angry Jelly","k":"up","f":10,"l":11},
 {"t":"2026-12-20T17:31:08.098Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"home","i":"Balloon Squad","k":"new","l":1},
 {"t":"2026-12-20T17:01:21.696Z","tag":"#9Q0RQ90P9","n":"KARAN","c":"equip","v":"home","i":"Blizzard Axe","k":"new","l":1},
-{"t":"2026-12-20T15:31:06.717Z","tag":"#QVVJCVYVC","n":"Tʜɘ Dʌʀĸ Hʋŋtɘʀ","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1},
-{"t":"2026-12-20T15:11:55.125Z","tag":"#9Q0RQ90P9","n":"KARAN","c":"equip","v":"home","i":"Revenge Deck","k":"up","f":23,"l":26},
-{"t":"2026-12-20T15:01:31.755Z","tag":"#QURRVYL8U","n":"SONU YADAV | IW","c":"troop","v":"home","i":"Mighty Yak","k":"up","f":2,"l":3}]}
+{"t":"2026-12-20T15:31:06.717Z","tag":"#QVVJCVYVC","n":"Tʜɘ Dʌʀĸ Hʋŋtɘʀ","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1}]}
