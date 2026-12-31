@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:31:06.026Z",
+ "updated": "2026-12-31T08:01:23.721Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
   "stars": 10,
-  "ostars": 17,
-  "at": "2026-12-31T07:31:06.009Z",
+  "ostars": 26,
+  "at": "2026-12-31T08:01:23.701Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -229,7 +229,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 796,
-   "donated": 1799,
+   "donated": 1893,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -243,7 +243,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T07:31:06.010Z",
+   "active": "2026-12-31T08:01:23.702Z",
    "seen": true
   },
   {
@@ -320,9 +320,9 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 633,
+   "trophies": 714,
    "donated": 48,
-   "received": 1014,
+   "received": 1108,
    "league": "Electro League 32",
    "heroes": {
     "king": 61,
@@ -335,7 +335,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T19:31:10.341Z",
+   "active": "2026-12-31T08:01:23.702Z",
    "seen": true
   },
   {
@@ -493,7 +493,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 2,
-   "active": "2026-12-31T02:01:23.416Z",
+   "active": "2026-12-31T08:01:23.702Z",
    "seen": true
   },
   {
