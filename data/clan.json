@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:31:11.741Z",
+ "updated": "2026-12-31T09:01:24.838Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
   "stars": 12,
-  "ostars": 29,
-  "at": "2026-12-31T08:31:11.726Z",
+  "ostars": 40,
+  "at": "2026-12-31T09:01:24.824Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -279,9 +279,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 383,
-   "donated": 572,
-   "received": 989,
+   "trophies": 423,
+   "donated": 607,
+   "received": 992,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -294,7 +294,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T08:31:11.727Z",
+   "active": "2026-12-31T09:01:24.825Z",
    "seen": true
   },
   {
@@ -768,8 +768,8 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 584,
-   "received": 322,
+   "donated": 587,
+   "received": 357,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -782,7 +782,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T01:01:21.203Z",
+   "active": "2026-12-31T09:01:24.825Z",
    "seen": true
   },
   {
@@ -1026,7 +1026,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-30T12:01:39.710Z",
+   "active": "2026-12-31T09:01:24.825Z",
    "seen": true
   },
   {
