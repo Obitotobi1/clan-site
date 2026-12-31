@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:01:19.663Z",
+ "updated": "2026-12-31T13:31:08.816Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
   "stars": 27,
-  "ostars": 65,
-  "at": "2026-12-31T13:01:19.646Z",
+  "ostars": 68,
+  "at": "2026-12-31T13:31:08.802Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -428,7 +428,7 @@
    "th": 17,
    "trophies": 251,
    "donated": 1,
-   "received": 258,
+   "received": 263,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -507,7 +507,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-31T11:31:10.125Z",
+   "active": "2026-12-31T13:31:08.803Z",
    "seen": true
   },
   {
@@ -647,7 +647,7 @@
    "name": "Dominic Toretto",
    "role": "Member",
    "th": 18,
-   "trophies": 63,
+   "trophies": 72,
    "donated": 0,
    "received": 476,
    "league": "Titan League 27",
@@ -823,7 +823,7 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 587,
+   "donated": 648,
    "received": 377,
    "league": "Titan League 26",
    "heroes": {
@@ -837,7 +837,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T09:01:24.825Z",
+   "active": "2026-12-31T13:31:08.803Z",
    "seen": true
   },
   {
@@ -847,7 +847,7 @@
    "th": 17,
    "trophies": 150,
    "donated": 82,
-   "received": 118,
+   "received": 174,
    "league": "Titan League 25",
    "heroes": {
     "king": 71,
