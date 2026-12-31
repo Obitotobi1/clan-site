@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:31:08.816Z",
+ "updated": "2026-12-31T14:01:32.061Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 27,
+  "stars": 37,
   "ostars": 68,
-  "at": "2026-12-31T13:31:08.802Z",
+  "at": "2026-12-31T14:01:32.048Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -34,7 +34,16 @@
     "tag": "#2RLP9R8R0",
     "name": "Naruto Uzumaki",
     "pos": 3,
-    "a": []
+    "a": [
+     [
+      2,
+      82
+     ],
+     [
+      2,
+      89
+     ]
+    ]
    },
    {
     "tag": "#QPGQCCYCQ",
@@ -80,7 +89,16 @@
     "tag": "#2UPJQLUQL",
     "name": "matalu",
     "pos": 9,
-    "a": []
+    "a": [
+     [
+      2,
+      71
+     ],
+     [
+      2,
+      87
+     ]
+    ]
    },
    {
     "tag": "#9P9U2LUQC",
@@ -186,7 +204,16 @@
     "tag": "#8JGLG88L9",
     "name": "Ab Hi",
     "pos": 22,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#P0GGCQL0P",
@@ -313,7 +340,7 @@
    "th": 19,
    "trophies": 423,
    "donated": 607,
-   "received": 1064,
+   "received": 1079,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -403,8 +430,8 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 470,
-   "donated": 302,
+   "trophies": 510,
+   "donated": 317,
    "received": 124,
    "league": "Electro League 31",
    "heroes": {
@@ -418,7 +445,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T04:01:24.137Z",
+   "active": "2026-12-31T14:01:32.049Z",
    "seen": true
   },
   {
@@ -516,7 +543,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 376,
-   "donated": 367,
+   "donated": 397,
    "received": 83,
    "league": "Titan League 27",
    "heroes": {
@@ -530,7 +557,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 2,
-   "active": "2026-12-31T08:01:23.702Z",
+   "active": "2026-12-31T14:01:32.049Z",
    "seen": true
   },
   {
@@ -577,6 +604,29 @@
    "seen": true
   },
   {
+   "tag": "#2RUGCLRV9",
+   "name": "heikak",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 154,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 84,
+    "queen": 96,
+    "warden": 64,
+    "champion": 37,
+    "prince": 65,
+    "duke": 24
+   },
+   "wn": 6,
+   "wa": 12,
+   "wm": 6,
+   "active": "2026-12-31T08:31:11.727Z",
+   "seen": true
+  },
+  {
    "tag": "#2P0JVU8JV",
    "name": "UMER 777",
    "role": "Member",
@@ -617,29 +667,6 @@
    "wa": 8,
    "wm": 0,
    "active": "2026-12-31T13:01:19.647Z",
-   "seen": true
-  },
-  {
-   "tag": "#2RUGCLRV9",
-   "name": "heikak",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 125,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 84,
-    "queen": 96,
-    "warden": 64,
-    "champion": 37,
-    "prince": 65,
-    "duke": 24
-   },
-   "wn": 6,
-   "wa": 12,
-   "wm": 6,
-   "active": "2026-12-31T08:31:11.727Z",
    "seen": true
   },
   {
@@ -837,7 +864,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T13:31:08.803Z",
+   "active": "2026-12-31T14:01:32.049Z",
    "seen": true
   },
   {
@@ -847,7 +874,7 @@
    "th": 17,
    "trophies": 150,
    "donated": 82,
-   "received": 174,
+   "received": 204,
    "league": "Titan League 25",
    "heroes": {
     "king": 71,
@@ -1035,7 +1062,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 3,
-   "active": "2026-12-30T05:01:20.241Z",
+   "active": "2026-12-31T14:01:32.049Z",
    "seen": true
   },
   {
