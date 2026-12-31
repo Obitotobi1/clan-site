@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:01:28.557Z",
+ "updated": "2026-12-31T11:31:10.142Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 15,
+  "stars": 17,
   "ostars": 44,
-  "at": "2026-12-31T11:01:28.545Z",
+  "at": "2026-12-31T11:31:10.123Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -81,7 +81,12 @@
     "tag": "#9P9U2LUQC",
     "name": "N0TIMEFORLOSERS",
     "pos": 10,
-    "a": []
+    "a": [
+     [
+      2,
+      85
+     ]
+    ]
    },
    {
     "tag": "#2P0JVU8JV",
@@ -329,7 +334,7 @@
    "name": "Pain Tendo",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 714,
+   "trophies": 730,
    "donated": 48,
    "received": 1108,
    "league": "Electro League 32",
@@ -479,7 +484,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 1,
-   "active": "2026-12-31T08:31:11.727Z",
+   "active": "2026-12-31T11:31:10.125Z",
    "seen": true
   },
   {
@@ -829,7 +834,7 @@
     "prince": 50,
     "duke": 10
    },
-   "active": "2026-12-30T21:31:06.956Z",
+   "active": "2026-12-31T11:31:10.125Z",
    "seen": true
   },
   {
