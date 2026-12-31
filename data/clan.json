@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:01:35.361Z",
+ "updated": "2026-12-31T15:31:04.230Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -15,8 +15,8 @@
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
   "stars": 50,
-  "ostars": 72,
-  "at": "2026-12-31T15:01:35.349Z",
+  "ostars": 80,
+  "at": "2026-12-31T15:31:04.213Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -360,7 +360,7 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 423,
+   "trophies": 463,
    "donated": 666,
    "received": 1168,
    "league": "Electro League 33",
@@ -375,7 +375,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T14:31:13.513Z",
+   "active": "2026-12-31T15:31:04.214Z",
    "seen": true
   },
   {
@@ -498,7 +498,7 @@
    "name": "adwaith",
    "role": "Member",
    "th": 17,
-   "trophies": 186,
+   "trophies": 476,
    "donated": 0,
    "received": 0,
    "league": "Dragon League 29",
@@ -510,7 +510,7 @@
     "prince": 51,
     "duke": 17
    },
-   "active": "2026-12-31T02:01:23.416Z",
+   "active": "2026-12-31T15:31:04.214Z",
    "seen": true
   },
   {
@@ -949,7 +949,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-31T15:01:35.350Z",
+   "active": "2026-12-31T15:31:04.214Z",
    "seen": true
   },
   {
@@ -1191,9 +1191,9 @@
     "warden": 51,
     "champion": 30,
     "prince": 44,
-    "duke": 3
+    "duke": 4
    },
-   "active": "2026-12-30T12:31:28.574Z",
+   "active": "2026-12-31T15:31:04.214Z",
    "seen": true
   },
   {
