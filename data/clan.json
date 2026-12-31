@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T18:01:20.219Z",
+ "updated": "2026-12-31T18:31:05.174Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 47
+  "members": 46
  },
  "war": {
   "state": "inWar",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 58,
   "ostars": 88,
-  "at": "2026-12-31T18:01:20.205Z",
+  "at": "2026-12-31T18:31:05.160Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -444,7 +444,7 @@
    "role": "Leader",
    "th": 19,
    "trophies": 598,
-   "donated": 659,
+   "donated": 801,
    "received": 0,
    "league": "Electro League 32",
    "heroes": {
@@ -458,7 +458,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 5,
-   "active": "2026-12-31T13:01:19.647Z",
+   "active": "2026-12-31T18:31:05.161Z",
    "seen": true
   },
   {
@@ -489,9 +489,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 251,
+   "trophies": 280,
    "donated": 5,
-   "received": 264,
+   "received": 351,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -504,7 +504,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2026-12-31T18:01:20.207Z",
+   "active": "2026-12-31T18:31:05.161Z",
    "seen": true
   },
   {
@@ -617,26 +617,6 @@
    "wa": 12,
    "wm": 4,
    "active": "2026-12-31T16:31:02.394Z",
-   "seen": true
-  },
-  {
-   "tag": "#9L90YL880",
-   "name": "mad titan",
-   "role": "Member",
-   "th": 17,
-   "trophies": 238,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 81,
-    "queen": 80,
-    "warden": 51,
-    "champion": 27,
-    "prince": 49,
-    "duke": 12
-   },
-   "active": "2026-12-31T06:31:23.801Z",
    "seen": true
   },
   {
@@ -887,7 +867,7 @@
    "th": 18,
    "trophies": 0,
    "donated": 648,
-   "received": 411,
+   "received": 466,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
