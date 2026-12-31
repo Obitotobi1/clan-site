@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:01:24.944Z",
+ "updated": "2026-12-31T07:31:06.026Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 5,
-  "ostars": 12,
-  "at": "2026-12-31T07:01:24.927Z",
+  "stars": 10,
+  "ostars": 17,
+  "at": "2026-12-31T07:31:06.009Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -165,7 +165,16 @@
     "tag": "#LUPY8RJGG",
     "name": "Minato Namikaze",
     "pos": 24,
-    "a": []
+    "a": [
+     [
+      2,
+      81
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#LU2C90LR0",
@@ -219,8 +228,8 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 721,
-   "donated": 1548,
+   "trophies": 796,
+   "donated": 1799,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -234,7 +243,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T07:01:24.929Z",
+   "active": "2026-12-31T07:31:06.010Z",
    "seen": true
   },
   {
@@ -307,6 +316,29 @@
    "seen": true
   },
   {
+   "tag": "#Q09URL09Q",
+   "name": "Pain Tendo",
+   "role": "Co-Leader",
+   "th": 19,
+   "trophies": 633,
+   "donated": 48,
+   "received": 1014,
+   "league": "Electro League 32",
+   "heroes": {
+    "king": 61,
+    "queen": 75,
+    "warden": 53,
+    "champion": 20,
+    "prince": 51,
+    "duke": 19
+   },
+   "wn": 6,
+   "wa": 12,
+   "wm": 0,
+   "active": "2026-12-30T19:31:10.341Z",
+   "seen": true
+  },
+  {
    "tag": "#8QGC2QCR",
    "name": "Obito Uchiha",
    "role": "Leader",
@@ -327,29 +359,6 @@
    "wa": 12,
    "wm": 5,
    "active": "2026-12-31T05:01:16.305Z",
-   "seen": true
-  },
-  {
-   "tag": "#Q09URL09Q",
-   "name": "Pain Tendo",
-   "role": "Co-Leader",
-   "th": 19,
-   "trophies": 364,
-   "donated": 48,
-   "received": 798,
-   "league": "Electro League 32",
-   "heroes": {
-    "king": 61,
-    "queen": 75,
-    "warden": 53,
-    "champion": 20,
-    "prince": 51,
-    "duke": 19
-   },
-   "wn": 6,
-   "wa": 12,
-   "wm": 0,
-   "active": "2026-12-30T19:31:10.341Z",
    "seen": true
   },
   {
@@ -424,7 +433,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 300,
-   "donated": 107,
+   "donated": 127,
    "received": 736,
    "league": "Dragon League 28",
    "heroes": {
@@ -438,7 +447,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T07:01:24.929Z",
+   "active": "2026-12-31T07:31:06.010Z",
    "seen": true
   },
   {
@@ -946,7 +955,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 3,
-   "active": "2026-12-30T14:31:14.923Z",
+   "active": "2026-12-31T07:31:06.010Z",
    "seen": true
   },
   {
@@ -956,7 +965,7 @@
    "th": 17,
    "trophies": 27,
    "donated": 0,
-   "received": 0,
+   "received": 55,
    "league": "P.E.K.K.A League 23",
    "heroes": {
     "king": 66,
@@ -966,8 +975,8 @@
     "prince": 63,
     "duke": 2
    },
-   "active": "2026-12-31T07:01:24.929Z",
-   "seen": false
+   "active": "2026-12-31T07:31:06.010Z",
+   "seen": true
   },
   {
    "tag": "#LU2C90LR0",
