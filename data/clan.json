@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:01:32.061Z",
+ "updated": "2026-12-31T14:31:13.526Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 37,
-  "ostars": 68,
-  "at": "2026-12-31T14:01:32.048Z",
+  "stars": 50,
+  "ostars": 69,
+  "at": "2026-12-31T14:31:13.511Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -49,7 +49,16 @@
     "tag": "#QPGQCCYCQ",
     "name": "let me win",
     "pos": 4,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      2,
+      79
+     ]
+    ]
    },
    {
     "tag": "#G8YRVQ8UR",
@@ -59,6 +68,10 @@
      [
       2,
       93
+     ],
+     [
+      3,
+      100
      ]
     ]
    },
@@ -156,7 +169,16 @@
     "tag": "#LJP9L8VCQ",
     "name": "Pixel",
     "pos": 17,
-    "a": []
+    "a": [
+     [
+      2,
+      98
+     ],
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Y22QYC9CL",
@@ -293,7 +315,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 841,
-   "donated": 1893,
+   "donated": 1983,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -307,7 +329,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T08:01:23.702Z",
+   "active": "2026-12-31T14:31:13.513Z",
    "seen": true
   },
   {
@@ -339,8 +361,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 423,
-   "donated": 607,
-   "received": 1079,
+   "donated": 666,
+   "received": 1168,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -353,7 +375,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T09:01:24.825Z",
+   "active": "2026-12-31T14:31:13.513Z",
    "seen": true
   },
   {
@@ -363,7 +385,7 @@
    "th": 19,
    "trophies": 0,
    "donated": 192,
-   "received": 0,
+   "received": 59,
    "league": "Electro League 33",
    "heroes": {
     "king": 78,
@@ -376,7 +398,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 1,
-   "active": "2026-12-31T10:01:22.971Z",
+   "active": "2026-12-31T14:31:13.513Z",
    "seen": true
   },
   {
@@ -455,7 +477,7 @@
    "th": 17,
    "trophies": 251,
    "donated": 1,
-   "received": 263,
+   "received": 264,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -732,7 +754,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 0,
-   "active": "2026-12-31T02:01:23.416Z",
+   "active": "2026-12-31T14:31:13.513Z",
    "seen": true
   },
   {
@@ -1004,7 +1026,7 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 96,
+   "trophies": 176,
    "donated": 55,
    "received": 0,
    "league": "P.E.K.K.A League 23",
@@ -1019,7 +1041,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 3,
-   "active": "2026-12-31T09:31:25.900Z",
+   "active": "2026-12-31T14:31:13.513Z",
    "seen": true
   },
   {
