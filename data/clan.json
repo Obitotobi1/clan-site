@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:31:12.013Z",
+ "updated": "2026-12-31T01:01:21.222Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
   "ostars": 0,
-  "at": "2026-12-31T00:31:11.997Z",
+  "at": "2026-12-31T01:01:21.202Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -256,8 +256,8 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 383,
-   "donated": 449,
-   "received": 830,
+   "donated": 484,
+   "received": 903,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -270,7 +270,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T23:31:16.233Z",
+   "active": "2026-12-31T01:01:21.203Z",
    "seen": true
   },
   {
@@ -704,8 +704,8 @@
    "role": "Co-Leader",
    "th": 18,
    "trophies": 0,
-   "donated": 511,
-   "received": 267,
+   "donated": 584,
+   "received": 302,
    "league": "Titan League 26",
    "heroes": {
     "king": 95,
@@ -718,7 +718,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-30T17:01:31.494Z",
+   "active": "2026-12-31T01:01:21.203Z",
    "seen": true
   },
   {
