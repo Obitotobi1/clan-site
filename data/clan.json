@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T05:31:16.864Z",
+ "updated": "2026-12-31T06:01:25.674Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 45
+  "members": 46
  },
  "war": {
   "state": "inWar",
@@ -15,8 +15,8 @@
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
   "stars": 0,
-  "ostars": 0,
-  "at": "2026-12-31T05:31:16.852Z",
+  "ostars": 3,
+  "at": "2026-12-31T06:01:25.652Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -414,8 +414,8 @@
    "role": "Elder",
    "th": 17,
    "trophies": 300,
-   "donated": 47,
-   "received": 681,
+   "donated": 59,
+   "received": 736,
    "league": "Dragon League 28",
    "heroes": {
     "king": 75,
@@ -428,7 +428,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T05:31:16.853Z",
+   "active": "2026-12-31T06:01:25.653Z",
    "seen": true
   },
   {
@@ -476,6 +476,26 @@
    "wm": 2,
    "active": "2026-12-31T02:01:23.416Z",
    "seen": true
+  },
+  {
+   "tag": "#9L90YL880",
+   "name": "mad titan",
+   "role": "Member",
+   "th": 17,
+   "trophies": 238,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 81,
+    "queen": 80,
+    "warden": 51,
+    "champion": 27,
+    "prince": 49,
+    "duke": 12
+   },
+   "active": "2026-12-31T06:01:25.653Z",
+   "seen": false
   },
   {
    "tag": "#P2202G89R",
@@ -540,7 +560,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2026-12-31T02:27:56.924Z",
+   "active": "2026-12-31T06:01:25.653Z",
    "seen": true
   },
   {
@@ -993,8 +1013,8 @@
    "role": "Elder",
    "th": 14,
    "trophies": 19,
-   "donated": 243,
-   "received": 0,
+   "donated": 298,
+   "received": 12,
    "league": "Valkyrie League 15",
    "heroes": {
     "king": 76,
@@ -1006,7 +1026,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T02:01:23.416Z",
+   "active": "2026-12-31T06:01:25.653Z",
    "seen": true
   },
   {
