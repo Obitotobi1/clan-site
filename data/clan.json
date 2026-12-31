@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T06:31:23.813Z",
+ "updated": "2026-12-31T07:01:24.944Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 46
+  "members": 47
  },
  "war": {
   "state": "inWar",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 2,
-  "ostars": 3,
-  "at": "2026-12-31T06:31:23.800Z",
+  "stars": 5,
+  "ostars": 12,
+  "at": "2026-12-31T07:01:24.927Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -195,7 +195,12 @@
     "tag": "#2C92YCLYL",
     "name": "HENBA ELANGBAM",
     "pos": 29,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ]
+    ]
    },
    {
     "tag": "#Q90C8P00V",
@@ -214,8 +219,8 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 628,
-   "donated": 1460,
+   "trophies": 721,
+   "donated": 1548,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -229,7 +234,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-30T19:31:10.341Z",
+   "active": "2026-12-31T07:01:24.929Z",
    "seen": true
   },
   {
@@ -375,9 +380,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 179,
+   "trophies": 211,
    "donated": 1,
-   "received": 88,
+   "received": 176,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -390,7 +395,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2026-12-30T17:01:31.494Z",
+   "active": "2026-12-31T07:01:24.929Z",
    "seen": true
   },
   {
@@ -419,7 +424,7 @@
    "role": "Elder",
    "th": 17,
    "trophies": 300,
-   "donated": 59,
+   "donated": 107,
    "received": 736,
    "league": "Dragon League 28",
    "heroes": {
@@ -433,7 +438,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T06:01:25.653Z",
+   "active": "2026-12-31T07:01:24.929Z",
    "seen": true
   },
   {
@@ -857,7 +862,7 @@
    "name": "ÏRŌN FÎ$T4555",
    "role": "Member",
    "th": 16,
-   "trophies": 458,
+   "trophies": 477,
    "donated": 108,
    "received": 580,
    "league": "P.E.K.K.A League 24",
@@ -945,6 +950,26 @@
    "seen": true
   },
   {
+   "tag": "#9P9G0R8Q0",
+   "name": "MD FORHAD",
+   "role": "Member",
+   "th": 17,
+   "trophies": 27,
+   "donated": 0,
+   "received": 0,
+   "league": "P.E.K.K.A League 23",
+   "heroes": {
+    "king": 66,
+    "queen": 94,
+    "warden": 71,
+    "champion": 50,
+    "prince": 63,
+    "duke": 2
+   },
+   "active": "2026-12-31T07:01:24.929Z",
+   "seen": false
+  },
+  {
    "tag": "#LU2C90LR0",
    "name": "Nagato",
    "role": "Elder",
@@ -1019,7 +1044,7 @@
    "th": 14,
    "trophies": 19,
    "donated": 298,
-   "received": 12,
+   "received": 60,
    "league": "Valkyrie League 15",
    "heroes": {
     "king": 76,
@@ -1031,7 +1056,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 0,
-   "active": "2026-12-31T06:01:25.653Z",
+   "active": "2026-12-31T07:01:24.929Z",
    "seen": true
   },
   {
@@ -1046,14 +1071,14 @@
    "heroes": {
     "king": 50,
     "queen": 59,
-    "warden": 24,
+    "warden": 25,
     "champion": 12,
     "prince": 46
    },
    "wn": 6,
    "wa": 12,
    "wm": 5,
-   "active": "2026-12-30T05:01:20.241Z",
+   "active": "2026-12-31T07:01:24.929Z",
    "seen": true
   },
   {
