@@ -1,4 +1,6 @@
-{"updated":"2027-01-01T01:31:01.588Z","events":[{"t":"2027-01-01T01:31:01.588Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Sneezy","k":"up","f":5,"l":6},
+{"updated":"2027-01-01T02:01:14.868Z","events":[{"t":"2027-01-01T02:01:14.868Z","tag":"#9P9G0R8Q0","n":"MD FORHAD","c":"hero","v":"home","i":"Barbarian King","k":"up","f":66,"l":67},
+{"t":"2027-01-01T02:01:14.868Z","tag":"#9P9G0R8Q0","n":"MD FORHAD","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":2,"l":3},
+{"t":"2027-01-01T01:31:01.588Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Sneezy","k":"up","f":5,"l":6},
 {"t":"2027-01-01T00:31:07.408Z","tag":"#Q009820CG","n":"ἶω ᵂᵒˡᶠ 亗","c":"troop","v":"home","i":"Sky Wagon","k":"new","l":1},
 {"t":"2026-12-31T21:01:16.458Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"spell","v":"home","i":"Revive Spell","k":"up","f":2,"l":3},
 {"t":"2026-12-31T20:31:01.767Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"home","i":"Dragon","k":"up","f":9,"l":10},
@@ -395,6 +397,4 @@
 {"t":"2026-12-21T15:01:34.338Z","tag":"#LP89U9P0C","n":"Shisui Uchiha","c":"equip","v":"home","i":"Healing Tome","k":"up","f":1,"l":11},
 {"t":"2026-12-21T15:01:34.338Z","tag":"#LP89U9P0C","n":"Shisui Uchiha","c":"equip","v":"home","i":"Fire Heart","k":"up","f":1,"l":3},
 {"t":"2026-12-21T15:01:34.338Z","tag":"#289CQPC2Q","n":"vin - clawX","c":"equip","v":"home","i":"Revenge Deck","k":"up","f":10,"l":12},
-{"t":"2026-12-21T15:01:34.338Z","tag":"#289CQPC2Q","n":"vin - clawX","c":"equip","v":"home","i":"Electro Fangs","k":"up","f":7,"l":8},
-{"t":"2026-12-21T13:31:06.491Z","tag":"#GQ2U8UG08","n":"Dominic Toretto","c":"equip","v":"home","i":"Blizzard Axe","k":"new","l":1},
-{"t":"2026-12-21T12:01:24.685Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"boost","v":"home","i":"Sneaky Goblin","k":"boost"}]}
+{"t":"2026-12-21T15:01:34.338Z","tag":"#289CQPC2Q","n":"vin - clawX","c":"equip","v":"home","i":"Electro Fangs","k":"up","f":7,"l":8}]}
