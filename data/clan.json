@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:31:01.721Z",
+ "updated": "2027-01-01T19:01:13.030Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -37,7 +37,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 584,
-   "donated": 2133,
+   "donated": 2335,
    "received": 577,
    "league": "Legend League III",
    "heroes": {
@@ -51,7 +51,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T18:01:15.092Z",
+   "active": "2027-01-01T19:01:13.011Z",
    "seen": true
   },
   {
@@ -355,9 +355,9 @@
    "name": "Dominic Toretto",
    "role": "Member",
    "th": 18,
-   "trophies": 72,
+   "trophies": 112,
    "donated": 0,
-   "received": 714,
+   "received": 833,
    "league": "Titan League 27",
    "heroes": {
     "king": 53,
@@ -370,7 +370,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 6,
-   "active": "2027-01-01T16:01:15.279Z",
+   "active": "2027-01-01T19:01:13.011Z",
    "seen": true
   },
   {
@@ -754,9 +754,9 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 208,
+   "trophies": 229,
    "donated": 0,
-   "received": 414,
+   "received": 497,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -768,7 +768,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2027-01-01T16:01:15.279Z",
+   "active": "2027-01-01T19:01:13.011Z",
    "seen": true
   },
   {
