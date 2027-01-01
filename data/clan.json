@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:31:01.381Z",
+ "updated": "2027-01-01T16:01:15.291Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -37,7 +37,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 486,
-   "donated": 1635,
+   "donated": 2133,
    "received": 577,
    "league": "Legend League III",
    "heroes": {
@@ -51,7 +51,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T13:31:05.030Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
@@ -59,9 +59,9 @@
    "name": "Soumya 2008",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 607,
+   "trophies": 631,
    "donated": 666,
-   "received": 1287,
+   "received": 1376,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -74,7 +74,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-01T08:31:03.327Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
@@ -97,7 +97,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2027-01-01T10:30:59.721Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
@@ -151,7 +151,7 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 782,
+   "trophies": 806,
    "donated": 317,
    "received": 342,
    "league": "Electro League 31",
@@ -174,9 +174,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 462,
+   "trophies": 488,
    "donated": 5,
-   "received": 440,
+   "received": 528,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -189,7 +189,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2027-01-01T13:31:05.030Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
@@ -232,7 +232,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 2,
-   "active": "2027-01-01T14:31:04.763Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
@@ -357,7 +357,7 @@
    "th": 18,
    "trophies": 72,
    "donated": 0,
-   "received": 476,
+   "received": 714,
    "league": "Titan League 27",
    "heroes": {
     "king": 53,
@@ -370,7 +370,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 6,
-   "active": "2026-12-31T20:01:37.738Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
@@ -759,7 +759,7 @@
    "th": 15,
    "trophies": 208,
    "donated": 0,
-   "received": 331,
+   "received": 414,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -771,7 +771,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2027-01-01T13:31:05.030Z",
+   "active": "2027-01-01T16:01:15.279Z",
    "seen": true
   },
   {
