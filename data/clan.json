@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:31:07.423Z",
+ "updated": "2027-01-01T01:01:25.108Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -14,9 +14,9 @@
   "prep": "2026-12-30T06:29:23Z",
   "start": "2026-12-31T05:29:23Z",
   "end": "2027-01-01T05:29:23Z",
-  "stars": 58,
+  "stars": 62,
   "ostars": 90,
-  "at": "2027-01-01T00:31:07.407Z",
+  "at": "2027-01-01T01:01:25.094Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -134,7 +134,16 @@
     "tag": "#QURLVQY8L",
     "name": "SAYED 412",
     "pos": 12,
-    "a": []
+    "a": [
+     [
+      3,
+      100
+     ],
+     [
+      1,
+      77
+     ]
+    ]
    },
    {
     "tag": "#LRQYLCGYJ",
@@ -857,7 +866,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 2,
-   "active": "2027-01-01T00:31:07.408Z",
+   "active": "2027-01-01T01:01:25.095Z",
    "seen": true
   },
   {
@@ -1153,7 +1162,7 @@
    "name": "Shikamaru Nara",
    "role": "Elder",
    "th": 13,
-   "trophies": 59,
+   "trophies": 74,
    "donated": 0,
    "received": 0,
    "league": "Wizard League 11",
