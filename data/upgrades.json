@@ -1,4 +1,6 @@
-{"updated":"2027-01-01T07:31:03.744Z","events":[{"t":"2027-01-01T07:01:16.667Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Electro Owl","k":"up","f":3,"l":4},
+{"updated":"2027-01-01T08:01:17.134Z","events":[{"t":"2027-01-01T08:01:17.134Z","tag":"#QPGQCCYCQ","n":"let me win","c":"troop","v":"home","i":"Balloon Squad","k":"new","l":1},
+{"t":"2027-01-01T08:01:17.134Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"hero","v":"home","i":"Grand Warden","k":"up","f":56,"l":57},
+{"t":"2027-01-01T07:01:16.667Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"troop","v":"home","i":"Electro Owl","k":"up","f":3,"l":4},
 {"t":"2027-01-01T06:31:07.889Z","tag":"#QURRVYL8U","n":"SONU YADAV | IW","c":"troop","v":"home","i":"Minion Squad","k":"new","l":1},
 {"t":"2027-01-01T06:01:15.506Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"troop","v":"bb","i":"Night Witch","k":"up","f":17,"l":18},
 {"t":"2027-01-01T05:01:12.332Z","tag":"#9P9G0R8Q0","n":"MD FORHAD","c":"spell","v":"home","i":"Lightning Spell","k":"up","f":9,"l":10},
@@ -395,6 +397,4 @@
 {"t":"2026-12-21T18:01:22.603Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"equip","v":"home","i":"Vampstache","k":"up","f":10,"l":11},
 {"t":"2026-12-21T18:01:22.603Z","tag":"#8QGC2QCR","n":"Obito Uchiha","c":"equip","v":"home","i":"Noble Iron","k":"up","f":6,"l":8},
 {"t":"2026-12-21T18:01:22.603Z","tag":"#P082Q990G","n":"MR RAFI","c":"equip","v":"home","i":"Blizzard Axe","k":"new","l":1},
-{"t":"2026-12-21T18:01:22.603Z","tag":"#P082Q990G","n":"MR RAFI","c":"troop","v":"bb","i":"Beta Minion","k":"up","f":12,"l":13},
-{"t":"2026-12-21T16:31:11.550Z","tag":"#Q09URL09Q","n":"Pain Tendo","c":"troop","v":"home","i":"Lava Hound","k":"up","f":8,"l":9},
-{"t":"2026-12-21T16:01:21.203Z","tag":"#2RUGCLRV9","n":"heikak","c":"equip","v":"home","i":"Healing Tome","k":"up","f":11,"l":13}]}
+{"t":"2026-12-21T18:01:22.603Z","tag":"#P082Q990G","n":"MR RAFI","c":"troop","v":"bb","i":"Beta Minion","k":"up","f":12,"l":13}]}
