@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:01:15.518Z",
+ "updated": "2027-01-01T06:31:07.904Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 72,
   "ostars": 90,
-  "at": "2027-01-01T06:01:15.505Z",
+  "at": "2027-01-01T06:31:07.888Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -478,7 +478,7 @@
    "name": "Obito Uchiha",
    "role": "Leader",
    "th": 19,
-   "trophies": 598,
+   "trophies": 625,
    "donated": 905,
    "received": 0,
    "league": "Electro League 32",
@@ -524,7 +524,7 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 300,
+   "trophies": 380,
    "donated": 5,
    "received": 352,
    "league": "Electro League 31",
@@ -539,7 +539,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2027-01-01T00:31:07.408Z",
+   "active": "2027-01-01T06:31:07.889Z",
    "seen": true
   },
   {
@@ -1099,7 +1099,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2026-12-31T09:01:24.825Z",
+   "active": "2027-01-01T06:31:07.889Z",
    "seen": true
   },
   {
