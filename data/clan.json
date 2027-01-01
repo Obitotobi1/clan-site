@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:01:13.637Z",
+ "updated": "2027-01-01T10:30:59.737Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 72,
   "ostars": 90,
-  "at": "2027-01-01T10:01:13.619Z",
+  "at": "2027-01-01T10:30:59.720Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -447,7 +447,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2027-01-01T10:01:13.620Z",
+   "active": "2027-01-01T10:30:59.721Z",
    "seen": true
   },
   {
@@ -605,7 +605,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T09:01:34.180Z",
+   "active": "2027-01-01T10:30:59.721Z",
    "seen": true
   },
   {
@@ -794,7 +794,7 @@
    "name": "wasim",
    "role": "Member",
    "th": 19,
-   "trophies": 80,
+   "trophies": 107,
    "donated": 1,
    "received": 0,
    "league": "Titan League 26",
