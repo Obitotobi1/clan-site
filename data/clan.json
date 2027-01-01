@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:01:12.841Z",
+ "updated": "2027-01-01T12:31:01.914Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 72,
   "ostars": 90,
-  "at": "2027-01-01T12:01:12.821Z",
+  "at": "2027-01-01T12:31:01.898Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -628,7 +628,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T09:01:34.180Z",
+   "active": "2027-01-01T12:31:01.899Z",
    "seen": true
   },
   {
@@ -636,14 +636,14 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 319,
+   "trophies": 332,
    "donated": 251,
    "received": 791,
    "league": "Titan League 27",
    "heroes": {
     "king": 96,
-    "queen": 95,
-    "warden": 71,
+    "queen": 96,
+    "warden": 72,
     "champion": 49,
     "prince": 77,
     "duke": 5
@@ -651,7 +651,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 4,
-   "active": "2027-01-01T08:01:17.134Z",
+   "active": "2027-01-01T12:31:01.899Z",
    "seen": true
   },
   {
@@ -666,15 +666,15 @@
    "heroes": {
     "king": 84,
     "queen": 96,
-    "warden": 64,
+    "warden": 65,
     "champion": 37,
     "prince": 65,
-    "duke": 24
+    "duke": 25
    },
    "wn": 7,
    "wa": 14,
    "wm": 8,
-   "active": "2026-12-31T21:31:05.081Z",
+   "active": "2027-01-01T12:31:01.899Z",
    "seen": true
   },
   {
@@ -956,7 +956,7 @@
    "heroes": {
     "king": 86,
     "queen": 95,
-    "warden": 65,
+    "warden": 66,
     "champion": 45,
     "prince": 69,
     "duke": 1
@@ -964,7 +964,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2027-01-01T08:01:17.134Z",
+   "active": "2027-01-01T12:31:01.899Z",
    "seen": true
   },
   {
@@ -1143,7 +1143,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-01T09:01:34.180Z",
+   "active": "2027-01-01T12:31:01.899Z",
    "seen": true
   },
   {
