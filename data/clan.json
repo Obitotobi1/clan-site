@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T17:31:03.845Z",
+ "updated": "2027-01-01T18:01:15.102Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 43
+  "members": 44
  },
  "war": null,
  "players": [
@@ -51,7 +51,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T17:01:13.034Z",
+   "active": "2027-01-01T18:01:15.092Z",
    "seen": true
   },
   {
@@ -570,6 +570,26 @@
    "wm": 6,
    "active": "2027-01-01T14:31:04.763Z",
    "seen": true
+  },
+  {
+   "tag": "#PLP0UVJJ8",
+   "name": "9tails RidEr",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 62,
+    "queen": 83,
+    "warden": 43,
+    "champion": 29,
+    "prince": 43,
+    "duke": 5
+   },
+   "active": "2027-01-01T18:01:15.092Z",
+   "seen": false
   },
   {
    "tag": "#P0GGCQL0P",
