@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:01:21.401Z",
+ "updated": "2027-01-01T03:31:01.716Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 65,
   "ostars": 90,
-  "at": "2027-01-01T03:01:21.387Z",
+  "at": "2027-01-01T03:31:01.694Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -532,12 +532,12 @@
    "heroes": {
     "king": 86,
     "queen": 87,
-    "warden": 56,
+    "warden": 57,
     "champion": 43,
     "prince": 51,
     "duke": 17
    },
-   "active": "2027-01-01T02:31:05.854Z",
+   "active": "2027-01-01T03:31:01.696Z",
    "seen": true
   },
   {
@@ -606,7 +606,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 2,
-   "active": "2027-01-01T03:01:21.388Z",
+   "active": "2027-01-01T03:31:01.696Z",
    "seen": true
   },
   {
@@ -656,6 +656,29 @@
    "seen": true
   },
   {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 148,
+   "donated": 118,
+   "received": 206,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 93,
+    "queen": 93,
+    "warden": 75,
+    "champion": 50,
+    "prince": 57,
+    "duke": 20
+   },
+   "wn": 4,
+   "wa": 8,
+   "wm": 0,
+   "active": "2026-12-31T13:01:19.647Z",
+   "seen": true
+  },
+  {
    "tag": "#2P0JVU8JV",
    "name": "UMER 777",
    "role": "Member",
@@ -673,29 +696,6 @@
     "duke": 20
    },
    "active": "2026-12-30T18:31:08.969Z",
-   "seen": true
-  },
-  {
-   "tag": "#LCJ9R8RVL",
-   "name": "Arijit",
-   "role": "Member",
-   "th": 17,
-   "trophies": 127,
-   "donated": 118,
-   "received": 206,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 93,
-    "queen": 93,
-    "warden": 75,
-    "champion": 50,
-    "prince": 57,
-    "duke": 20
-   },
-   "wn": 4,
-   "wa": 8,
-   "wm": 0,
-   "active": "2026-12-31T13:01:19.647Z",
    "seen": true
   },
   {
