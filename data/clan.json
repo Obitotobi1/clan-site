@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:01:13.378Z",
+ "updated": "2027-01-01T13:31:05.046Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 72,
   "ostars": 90,
-  "at": "2027-01-01T13:01:13.364Z",
+  "at": "2027-01-01T13:31:05.029Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -364,7 +364,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 857,
-   "donated": 2176,
+   "donated": 2270,
    "received": 78,
    "league": "Legend League III",
    "heroes": {
@@ -378,7 +378,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-01T09:31:05.079Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
@@ -387,7 +387,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 486,
-   "donated": 1547,
+   "donated": 1635,
    "received": 577,
    "league": "Legend League III",
    "heroes": {
@@ -401,7 +401,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T13:01:13.365Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
@@ -470,7 +470,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T09:31:05.079Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
@@ -501,9 +501,9 @@
    "name": "Naruto Uzumaki",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 557,
+   "trophies": 782,
    "donated": 317,
-   "received": 248,
+   "received": 342,
    "league": "Electro League 31",
    "heroes": {
     "king": 90,
@@ -516,7 +516,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-01T13:01:13.365Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
@@ -524,9 +524,9 @@
    "name": "ἶω ᵂᵒˡᶠ 亗",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 405,
+   "trophies": 431,
    "donated": 5,
-   "received": 352,
+   "received": 440,
    "league": "Electro League 31",
    "heroes": {
     "king": 99,
@@ -539,7 +539,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 6,
-   "active": "2027-01-01T10:01:13.620Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
@@ -547,7 +547,7 @@
    "name": "adwaith",
    "role": "Member",
    "th": 17,
-   "trophies": 476,
+   "trophies": 486,
    "donated": 0,
    "received": 0,
    "league": "Dragon League 29",
@@ -674,7 +674,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 8,
-   "active": "2027-01-01T12:31:01.899Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
@@ -1107,13 +1107,13 @@
    "name": "los mega",
    "role": "Member",
    "th": 15,
-   "trophies": 162,
+   "trophies": 208,
    "donated": 0,
    "received": 331,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
-    "queen": 74,
+    "queen": 75,
     "warden": 47,
     "champion": 14,
     "prince": 48
@@ -1121,7 +1121,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2026-12-31T20:31:01.767Z",
+   "active": "2027-01-01T13:31:05.030Z",
    "seen": true
   },
   {
