@@ -1,4 +1,6 @@
-{"updated":"2027-01-01T16:31:22.433Z","events":[{"t":"2027-01-01T16:01:15.279Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":1,"l":17},
+{"updated":"2027-01-01T17:01:13.034Z","events":[{"t":"2027-01-01T17:01:13.034Z","tag":"#QQP8C8JYQ","n":"NerKoTix10","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":16,"l":17},
+{"t":"2027-01-01T17:01:13.034Z","tag":"#QQP8C8JYQ","n":"NerKoTix10","c":"equip","v":"home","i":"Rocket Spear","k":"up","f":17,"l":20},
+{"t":"2027-01-01T16:01:15.279Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"equip","v":"home","i":"Blizzard Axe","k":"up","f":1,"l":17},
 {"t":"2027-01-01T16:01:15.279Z","tag":"#GQ2U8UG08","n":"Dominic Toretto","c":"troop","v":"home","i":"Apprentice Warden","k":"up","f":3,"l":4},
 {"t":"2027-01-01T15:01:18.584Z","tag":"#LJP9L8VCQ","n":"Pixel","c":"troop","v":"home","i":"Yeti","k":"up","f":4,"l":5},
 {"t":"2027-01-01T14:31:04.763Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"boost","v":"home","i":"Super Minion","k":"boost"},
@@ -395,6 +397,4 @@
 {"t":"2026-12-22T18:31:22.418Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Sneezy","k":"up","f":3,"l":4},
 {"t":"2026-12-22T17:31:11.289Z","tag":"#LRQYLCGYJ","n":"MD FORHAD","c":"troop","v":"home","i":"Wall Breaker","k":"up","f":10,"l":11},
 {"t":"2026-12-22T16:31:25.850Z","tag":"#QURRVYL8U","n":"SONU YADAV | IW","c":"equip","v":"home","i":"Stun Blaster","k":"up","f":11,"l":13},
-{"t":"2026-12-22T15:46:44.852Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"home","i":"Barbarian King","k":"up","f":70,"l":71},
-{"t":"2026-12-22T15:46:44.852Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":10,"l":11},
-{"t":"2026-12-22T13:31:12.111Z","tag":"#P2202G89R","n":"Iron fist","c":"hero","v":"home","i":"Royal Champion","k":"up","f":48,"l":49}]}
+{"t":"2026-12-22T15:46:44.852Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"hero","v":"home","i":"Barbarian King","k":"up","f":70,"l":71}]}
