@@ -1,4 +1,5 @@
-{"updated":"2027-01-01T19:01:13.011Z","events":[{"t":"2027-01-01T18:31:01.705Z","tag":"#PLP0UVJJ8","n":"9tails RidEr","c":"equip","v":"home","i":"Eternal Tome","k":"up","f":12,"l":16},
+{"updated":"2027-01-01T19:31:01.270Z","events":[{"t":"2027-01-01T19:31:01.270Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"bb","i":"Power P.E.K.K.A","k":"new","l":1},
+{"t":"2027-01-01T18:31:01.705Z","tag":"#PLP0UVJJ8","n":"9tails RidEr","c":"equip","v":"home","i":"Eternal Tome","k":"up","f":12,"l":16},
 {"t":"2027-01-01T18:31:01.705Z","tag":"#PLP0UVJJ8","n":"9tails RidEr","c":"equip","v":"home","i":"Life Gem","k":"up","f":10,"l":11},
 {"t":"2027-01-01T18:31:01.705Z","tag":"#PLP0UVJJ8","n":"9tails RidEr","c":"equip","v":"home","i":"Earthquake Boots","k":"up","f":16,"l":18},
 {"t":"2027-01-01T18:01:15.092Z","tag":"#2PR8L0LL8","n":"aakhilis","c":"troop","v":"home","i":"Wall Breaker","k":"up","f":14,"l":15},
@@ -396,5 +397,4 @@
 {"t":"2026-12-23T02:01:30.757Z","tag":"#8JGLG88L9","n":"Ab Hi","c":"troop","v":"bb","i":"Baby Dragon","k":"up","f":12,"l":13},
 {"t":"2026-12-22T23:31:11.446Z","tag":"#QCY8YQGP8","n":"IRFANz","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":2,"l":3},
 {"t":"2026-12-22T22:01:20.951Z","tag":"#9Q0RQ90P9","n":"KARAN","c":"hero","v":"home","i":"Grand Warden","k":"up","f":54,"l":55},
-{"t":"2026-12-22T21:31:05.913Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Ruin Witch","k":"new","l":1},
-{"t":"2026-12-22T20:31:12.612Z","tag":"#GRR0CG22V","n":"los mega","c":"troop","v":"home","i":"L.A.S.S.I","k":"up","f":4,"l":5}]}
+{"t":"2026-12-22T21:31:05.913Z","tag":"#Y22QYC9CL","n":"Lord Tachanka","c":"troop","v":"home","i":"Ruin Witch","k":"new","l":1}]}

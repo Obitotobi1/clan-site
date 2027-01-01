@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T19:01:13.030Z",
+ "updated": "2027-01-01T19:31:01.290Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 44
+  "members": 45
  },
  "war": null,
  "players": [
@@ -278,7 +278,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T14:31:04.763Z",
+   "active": "2027-01-01T19:31:01.270Z",
    "seen": true
   },
   {
@@ -324,7 +324,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 8,
-   "active": "2027-01-01T15:01:18.584Z",
+   "active": "2027-01-01T19:31:01.270Z",
    "seen": true
   },
   {
@@ -422,7 +422,7 @@
    "role": "Elder",
    "th": 18,
    "trophies": 219,
-   "donated": 0,
+   "donated": 55,
    "received": 0,
    "league": "Titan League 26",
    "heroes": {
@@ -436,7 +436,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 7,
-   "active": "2026-12-30T19:31:10.341Z",
+   "active": "2027-01-01T19:31:01.270Z",
    "seen": true
   },
   {
@@ -504,6 +504,26 @@
    "wm": 2,
    "active": "2027-01-01T13:01:13.365Z",
    "seen": true
+  },
+  {
+   "tag": "#PQ2PYJLVQ",
+   "name": "Vikram",
+   "role": "Member",
+   "th": 17,
+   "trophies": 0,
+   "donated": 0,
+   "received": 55,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 83,
+    "queen": 96,
+    "warden": 65,
+    "champion": 48,
+    "prince": 61,
+    "duke": 14
+   },
+   "active": "2027-01-01T19:31:01.270Z",
+   "seen": false
   },
   {
    "tag": "#2UPJQLUQL",
