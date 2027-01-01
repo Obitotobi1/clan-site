@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:31:04.781Z",
+ "updated": "2027-01-01T15:01:18.599Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -16,7 +16,7 @@
   "end": "2027-01-01T05:29:23Z",
   "stars": 72,
   "ostars": 90,
-  "at": "2027-01-01T14:31:04.761Z",
+  "at": "2027-01-01T15:01:18.582Z",
   "members": [
    {
     "tag": "#2PQR0YR8Q",
@@ -363,7 +363,7 @@
    "name": "Itachi Uchiha",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 857,
+   "trophies": 872,
    "donated": 2270,
    "received": 78,
    "league": "Legend League III",
@@ -636,9 +636,9 @@
    "name": "Iron fist",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 332,
+   "trophies": 359,
    "donated": 251,
-   "received": 791,
+   "received": 879,
    "league": "Titan League 27",
    "heroes": {
     "king": 96,
@@ -651,7 +651,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 4,
-   "active": "2027-01-01T12:31:01.899Z",
+   "active": "2027-01-01T15:01:18.584Z",
    "seen": true
   },
   {
@@ -674,7 +674,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 8,
-   "active": "2027-01-01T13:31:05.030Z",
+   "active": "2027-01-01T15:01:18.584Z",
    "seen": true
   },
   {
@@ -763,7 +763,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 0,
-   "active": "2026-12-31T17:31:03.947Z",
+   "active": "2027-01-01T15:01:18.584Z",
    "seen": true
   },
   {
@@ -837,7 +837,7 @@
    "name": "SAYED 412",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 16,
+   "trophies": 46,
    "donated": 75,
    "received": 118,
    "league": "Titan League 26",
@@ -950,7 +950,7 @@
    "role": "Member",
    "th": 16,
    "trophies": 517,
-   "donated": 108,
+   "donated": 196,
    "received": 580,
    "league": "P.E.K.K.A League 24",
    "heroes": {
@@ -964,7 +964,7 @@
    "wn": 5,
    "wa": 10,
    "wm": 4,
-   "active": "2027-01-01T12:31:01.899Z",
+   "active": "2027-01-01T15:01:18.584Z",
    "seen": true
   },
   {
