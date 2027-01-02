@@ -835,7 +835,7 @@ function hLabel(o){return MN[o.m]+" "+o.y}
 function hState(o){const n=new Date();return n>=new Date(o.y,o.m+1,1)?"done":n>=new Date(o.y,o.m,1)?"live":"soon"}
 function hDefault(){let d=HMONTHS[0];HMONTHS.forEach(o=>{if(hState(o)==="done")d=o});return d.k}
 let hSel=null;
-const HC=[["gold","Gold looted",3],["elixir","Elixir looted",3],["dark","Dark elixir looted",3],["donation","Donation",3],["wins","Attack wins",2],["trophies","Trophies",3],["builder","Builder base trophies",3],["improved","Most improved",2]];
+const HC=[["mvp","MVP of the month",3],["gold","Gold looted",3],["elixir","Elixir looted",3],["dark","Dark elixir looted",3],["donation","Donation",3],["trophies","Trophies",3],["builder","Builder base trophies",3],["games","Clan Games points",3]];
 function hData(k){S.hofm=S.hofm||{};return S.hofm[k]||(S.hofm[k]={cats:{},attacker:null,improved:null})}
 function hv(v){v=String(v);return /^[\d,]+$/.test(v)?fmt(+v.replace(/,/g,"")):v}
 function renderHof(){
@@ -843,7 +843,8 @@ function renderHof(){
   const m=S.members,med=["🥇","🥈","🥉"],srt=[...m].sort((a,b)=>a.name.localeCompare(b.name));
   const o=HMONTHS.find(x=>x.k===hSel),st=hState(o),D=(S.hofm&&S.hofm[hSel])||{cats:{}};
   let h='<div class="hofh">'+svg("trophy","",20)+'<b>Hall of Fame</b><span class="ct"> · '+hLabel(o)+'</span><select id="hSel" aria-label="Session" style="margin-left:auto;padding:4px 6px;font-size:13px">'
-    +HMONTHS.map(x=>'<option value="'+x.k+'"'+(x.k===hSel?' selected':'')+'>'+hLabel(x)+(hState(x)==="live"?' · in progress':hState(x)==="soon"?' · upcoming':'')+'</option>').join("")+'</select></div>';
+    +HMONTHS.map(x=>'<option value="'+x.k+'"'+(x.k===hSel?' selected':'')+'>'+hLabel(x)+(hState(x)==="live"?' · in progress':hState(x)==="soon"?' · upcoming':'')+'</option>').join("")+'</select></div>'
+    +(edit?'<div style="margin:0 0 10px"><button class="sm" data-hauto="1">✨ Fill from clan data</button> <span class="ct">Fills the top 3 for you. Then check it and it saves by itself.</span></div>':'');
   if(st!=="done")h+='<div class="hint" style="margin:0 0 8px">'+hLabel(o)+(st==="live"?' is not finished yet.':' has not started yet.')+' The Hall of Fame is announced after the month ends.</div>';
   if(st!=="done"&&!edit){$("hof").innerHTML=h+'<div class="empty" style="padding:14px">Not announced yet.</div>';return}
   h+='<div class="hofg">';
@@ -851,7 +852,7 @@ function renderHof(){
     const arr=(D.cats&&D.cats[c[0]])||[];let rows="";
     for(let i=0;i<c[2];i++){
       const e=arr[i]||{},x=m.find(y=>y.id===e.id),nm=x?x.name:(e.name||"");
-      if(edit)rows+='<div class="hslot"><select data-hc="'+c[0]+'" data-i="'+i+'" data-f="id"><option value="">'+(i+1)+'. — none —</option>'+srt.map(y=>'<option value="'+y.id+'"'+(y.id===e.id?' selected':'')+'>'+esc(y.name)+'</option>').join("")+'</select><input data-hc="'+c[0]+'" data-i="'+i+'" data-f="v" value="'+esc(e.v==null?"":e.v)+'" placeholder="Value" aria-label="Value"></div>';
+      if(edit)rows+='<div class="hslot"><select data-hc="'+c[0]+'" data-i="'+i+'" data-f="id"><option value="">'+(i+1)+'. — none —</option>'+srt.map(y=>'<option value="'+y.id+'"'+(y.id===e.id?' selected':'')+'>'+esc(y.name)+'</option>').join("")+'</select><input data-hc="'+c[0]+'" data-i="'+i+'" data-f="v" value="'+esc(e.v==null?"":e.v)+'" placeholder="'+(c[0]==='mvp'?'Why (optional)':'Value')+'" aria-label="Value"></div>';
       else if(nm)rows+='<div class="hr"><span>'+med[i]+' '+esc(nm)+'</span>'+(e.v!==""&&e.v!=null?'<b>'+esc(hv(e.v))+'</b>':'')+'</div>';
     }
     if(!edit&&!rows)rows='<span class="ct">Not announced yet</span>';
@@ -867,11 +868,35 @@ $("hof").addEventListener("change",e=>{
     save();render()}
 });
 $("hof").addEventListener("click",e=>{
-  const t=e.target.closest("button");if(!t||!t.dataset.hfill)return;
+  const t=e.target.closest("button");if(t&&t.dataset.hauto){hAuto(t);return}
+  if(!t||!t.dataset.hfill)return;
   if(!confirm("Fill Donation from the current roster numbers ("+S.month+")? Use this only if they match this session."))return;
   const top=[...S.members].filter(x=>x.donated>0).sort((a,b)=>b.donated-a.donated).slice(0,3);
   const D=hData(hSel);D.cats=D.cats||{};D.cats.donation=top.map(x=>({id:x.id,name:x.name,v:String(x.donated)}));save();render();
 });
+async function hAuto(btn){
+  if(!edit)return;
+  const o=HMONTHS.find(x=>x.k===hSel);
+  if(!confirm("Fill the "+hLabel(o)+" Hall of Fame from the clan's game data?\n\nDonations and trophies are the numbers right now. Gold, elixir, dark elixir and Clan Games are this month's gains (tracked from the month start). This replaces what is there for those rows."))return;
+  const old=btn.textContent;btn.disabled=true;btn.textContent="Loading…";
+  try{
+    const g=async u=>{const r=await fetch(u+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("Could not load "+u);return r.json()};
+    const cl=await g("data/clan.json");let mo=null;try{mo=await g("data/monthly.json")}catch(e){}
+    const byTag={};S.members.forEach(x=>{if(x.tag&&!isFormer(x))byTag[normTag(x.tag)]=x});
+    const pl=(cl.players||[]).map(p=>({x:byTag[normTag(p.tag)],p})).filter(r=>r.x);
+    const top=(key,n,val)=>pl.map(r=>({x:r.x,v:val(r.p)})).filter(r=>r.v>0).sort((a,b)=>b.v-a.v).slice(0,n).map(r=>({id:r.x.id,name:r.x.name,v:String(r.v)}));
+    const D=hData(hSel);D.cats=D.cats||{};const done=[],skip=[];
+    const set=(c,n,val,label)=>{const a=top(c,n,val);if(a.length){D.cats[c]=a;done.push(label)}else skip.push(label)};
+    set("donation",3,p=>p.donated||0,"donation");set("trophies",3,p=>p.trophies||0,"trophies");set("builder",3,p=>p.bt||0,"builder trophies");
+    const M=mo&&mo.months&&mo.months[hSel];
+    if(M){[["gold","g","gold"],["elixir","e","elixir"],["dark","d","dark elixir"],["games","c","Clan Games"]].forEach(r=>{
+      set(r[0],3,p=>{const b=M.base[p.tag],c=M.cur[p.tag];return b&&c?Math.max(0,(c[r[1]]||0)-(b[r[1]]||0)):0},r[2])})}
+    else skip.push("gold, elixir, dark elixir and Clan Games (no month data yet for "+hLabel(o)+")");
+    save();render();
+    alert("Filled: "+(done.join(", ")||"nothing")+"."+(skip.length?"\nNot filled: "+skip.join("; ")+".":""));
+  }catch(er){alert(er.message||"Something went wrong.")}
+  finally{btn.disabled=false;btn.textContent=old}
+}
 /* ---- War & CWL status ---- */
 const LSTAT=["","Preparation Day","War Live","War Ended"];
 function luCls(v){return v==="War Live"?"ok":v==="Preparation Day"?"wa":"no"}
