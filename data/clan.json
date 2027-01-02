@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:01:35.747Z",
+ "updated": "2027-01-02T03:31:11.942Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -209,7 +209,7 @@
     "prince": 51,
     "duke": 17
    },
-   "active": "2027-01-01T17:01:13.034Z",
+   "active": "2027-01-02T03:31:11.929Z",
    "seen": true
   },
   {
@@ -265,7 +265,7 @@
    "th": 17,
    "trophies": 491,
    "donated": 0,
-   "received": 0,
+   "received": 58,
    "league": "Titan League 27",
    "heroes": {
     "king": 96,
@@ -330,7 +330,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 182,
-   "donated": 0,
+   "donated": 58,
    "received": 0,
    "league": "Titan League 27",
    "heroes": {
@@ -344,7 +344,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 8,
-   "active": "2027-01-01T19:31:01.270Z",
+   "active": "2027-01-02T03:31:11.929Z",
    "seen": true
   },
   {
@@ -786,7 +786,7 @@
    "wn": 2,
    "wa": 4,
    "wm": 4,
-   "active": "2027-01-01T06:31:07.889Z",
+   "active": "2027-01-02T03:31:11.929Z",
    "seen": true
   },
   {
