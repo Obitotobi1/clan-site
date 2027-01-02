@@ -835,7 +835,7 @@ function hLabel(o){return MN[o.m]+" "+o.y}
 function hState(o){const n=new Date();return n>=new Date(o.y,o.m+1,1)?"done":n>=new Date(o.y,o.m,1)?"live":"soon"}
 function hDefault(){let d=HMONTHS[0];HMONTHS.forEach(o=>{if(hState(o)==="done")d=o});return d.k}
 let hSel=null;
-const HC=[["mvp","MVP of the month",3],["gold","Gold looted",3],["elixir","Elixir looted",3],["dark","Dark elixir looted",3],["donation","Donation",3],["trophies","Trophies",3],["builder","Builder base trophies",3],["games","Clan Games points",3]];
+const HC=[["mvp","MVP of the month",3],["gold","Gold looted",3],["elixir","Elixir looted",3],["dark","Dark elixir looted",3],["donation","Donation",3],["trophies","Trophies",3],["builder","Builder base trophies",3]];
 function hData(k){S.hofm=S.hofm||{};return S.hofm[k]||(S.hofm[k]={cats:{},attacker:null,improved:null})}
 function hv(v){v=String(v);return /^[\d,]+$/.test(v)?fmt(+v.replace(/,/g,"")):v}
 function renderHof(){
@@ -853,7 +853,7 @@ function renderHof(){
     for(let i=0;i<c[2];i++){
       const e=arr[i]||{},x=m.find(y=>y.id===e.id),nm=x?x.name:(e.name||"");
       if(edit)rows+='<div class="hslot"><select data-hc="'+c[0]+'" data-i="'+i+'" data-f="id"><option value="">'+(i+1)+'. — none —</option>'+srt.map(y=>'<option value="'+y.id+'"'+(y.id===e.id?' selected':'')+'>'+esc(y.name)+'</option>').join("")+'</select><input data-hc="'+c[0]+'" data-i="'+i+'" data-f="v" value="'+esc(e.v==null?"":e.v)+'" placeholder="'+(c[0]==='mvp'?'Why (optional)':'Value')+'" aria-label="Value"></div>';
-      else if(nm)rows+='<div class="hr"><span>'+med[i]+' '+esc(nm)+'</span>'+(e.v!==""&&e.v!=null?'<b>'+esc(hv(e.v))+'</b>':'')+'</div>';
+      else if(nm)rows+='<div class="hr"><span>'+med[i]+' '+esc(nm)+'</span>'+(e.v!==""&&e.v!=null&&!/^[\d,.\s]+$/.test(String(e.v))?'<small class="ct" style="text-align:right">'+esc(e.v)+'</small>':'')+'</div>';
     }
     if(!edit&&!rows)rows='<span class="ct">Not announced yet</span>';
     h+='<div class="hoft"><div class="hl">'+c[1]+' · top '+c[2]+'</div>'+rows+(edit&&c[0]==="donation"?'<button class="sm" data-hfill="1" style="margin-top:6px">Use current roster donations</button>':'')+'</div>';
@@ -877,7 +877,7 @@ $("hof").addEventListener("click",e=>{
 async function hAuto(btn){
   if(!edit)return;
   const o=HMONTHS.find(x=>x.k===hSel);
-  if(!confirm("Fill the "+hLabel(o)+" Hall of Fame from the clan's game data?\n\nDonations and trophies are the numbers right now. Gold, elixir, dark elixir and Clan Games are this month's gains (tracked from the month start). This replaces what is there for those rows."))return;
+  if(!confirm("Fill the "+hLabel(o)+" Hall of Fame from the clan's game data?\n\nDonations and trophies are the numbers right now. Gold, elixir and dark elixir are this month's gains (tracked from the month start). This replaces what is there for those rows."))return;
   const old=btn.textContent;btn.disabled=true;btn.textContent="Loading…";
   try{
     const g=async u=>{const r=await fetch(u+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("Could not load "+u);return r.json()};
@@ -889,9 +889,9 @@ async function hAuto(btn){
     const set=(c,n,val,label)=>{const a=top(c,n,val);if(a.length){D.cats[c]=a;done.push(label)}else skip.push(label)};
     set("donation",3,p=>p.donated||0,"donation");set("trophies",3,p=>p.trophies||0,"trophies");set("builder",3,p=>p.bt||0,"builder trophies");
     const M=mo&&mo.months&&mo.months[hSel];
-    if(M){[["gold","g","gold"],["elixir","e","elixir"],["dark","d","dark elixir"],["games","c","Clan Games"]].forEach(r=>{
+    if(M){[["gold","g","gold"],["elixir","e","elixir"],["dark","d","dark elixir"]].forEach(r=>{
       set(r[0],3,p=>{const b=M.base[p.tag],c=M.cur[p.tag];return b&&c?Math.max(0,(c[r[1]]||0)-(b[r[1]]||0)):0},r[2])})}
-    else skip.push("gold, elixir, dark elixir and Clan Games (no month data yet for "+hLabel(o)+")");
+    else skip.push("gold, elixir and dark elixir (no month data yet for "+hLabel(o)+")");
     save();render();
     alert("Filled: "+(done.join(", ")||"nothing")+"."+(skip.length?"\nNot filled: "+skip.join("; ")+".":""));
   }catch(er){alert(er.message||"Something went wrong.")}
