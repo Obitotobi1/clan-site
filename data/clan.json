@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:31:12.836Z",
+ "updated": "2027-01-02T09:01:14.225Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -275,7 +275,7 @@
     "prince": 83,
     "duke": 18
    },
-   "active": "2027-01-02T06:31:04.008Z",
+   "active": "2027-01-02T09:01:14.213Z",
    "seen": true
   },
   {
@@ -414,6 +414,29 @@
    "seen": false
   },
   {
+   "tag": "#QURLVQY8L",
+   "name": "SAYED 412",
+   "role": "Co-Leader",
+   "th": 17,
+   "trophies": 331,
+   "donated": 75,
+   "received": 118,
+   "league": "Titan League 26",
+   "heroes": {
+    "king": 85,
+    "queen": 85,
+    "warden": 62,
+    "champion": 35,
+    "prince": 56,
+    "duke": 13
+   },
+   "wn": 4,
+   "wa": 8,
+   "wm": 2,
+   "active": "2027-01-02T09:01:14.213Z",
+   "seen": true
+  },
+  {
    "tag": "#LJP9L8VCQ",
    "name": "Pixel",
    "role": "Member",
@@ -500,29 +523,6 @@
     "duke": 17
    },
    "active": "2027-01-02T04:31:04.408Z",
-   "seen": true
-  },
-  {
-   "tag": "#QURLVQY8L",
-   "name": "SAYED 412",
-   "role": "Co-Leader",
-   "th": 17,
-   "trophies": 46,
-   "donated": 75,
-   "received": 118,
-   "league": "Titan League 26",
-   "heroes": {
-    "king": 85,
-    "queen": 85,
-    "warden": 62,
-    "champion": 35,
-    "prince": 56,
-    "duke": 13
-   },
-   "wn": 4,
-   "wa": 8,
-   "wm": 2,
-   "active": "2027-01-01T13:01:13.365Z",
    "seen": true
   },
   {
@@ -830,7 +830,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-02T06:31:04.008Z",
+   "active": "2027-01-02T09:01:14.213Z",
    "seen": true
   },
   {
