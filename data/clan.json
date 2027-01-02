@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T02:31:03.777Z",
+ "updated": "2027-01-02T03:01:35.747Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
   "level": 20,
-  "members": 45
+  "members": 46
  },
  "war": null,
  "players": [
@@ -257,6 +257,26 @@
    "wm": 2,
    "active": "2027-01-01T13:01:13.365Z",
    "seen": true
+  },
+  {
+   "tag": "#89QU8G2CC",
+   "name": "GTO",
+   "role": "Member",
+   "th": 17,
+   "trophies": 491,
+   "donated": 0,
+   "received": 0,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 96,
+    "queen": 96,
+    "warden": 70,
+    "champion": 48,
+    "prince": 83,
+    "duke": 18
+   },
+   "active": "2027-01-02T03:01:35.734Z",
+   "seen": false
   },
   {
    "tag": "#8JGLG88L9",
@@ -810,7 +830,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-01T14:01:15.816Z",
+   "active": "2027-01-02T03:01:35.734Z",
    "seen": true
   },
   {
