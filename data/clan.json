@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:31:02.462Z",
+ "updated": "2027-01-02T08:01:14.309Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -37,7 +37,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 686,
-   "donated": 2739,
+   "donated": 2941,
    "received": 660,
    "league": "Legend League III",
    "heroes": {
@@ -51,7 +51,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-02T07:31:02.447Z",
+   "active": "2027-01-02T08:01:14.291Z",
    "seen": true
   },
   {
@@ -377,7 +377,7 @@
    "th": 18,
    "trophies": 152,
    "donated": 0,
-   "received": 1071,
+   "received": 1190,
    "league": "Titan League 27",
    "heroes": {
     "king": 53,
@@ -573,7 +573,7 @@
    "name": "क्षितिज मगर",
    "role": "Member",
    "th": 17,
-   "trophies": 59,
+   "trophies": 74,
    "donated": 40,
    "received": 0,
    "league": "Titan League 25",
@@ -796,7 +796,7 @@
    "th": 15,
    "trophies": 229,
    "donated": 0,
-   "received": 663,
+   "received": 746,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -808,7 +808,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2027-01-02T06:01:12.693Z",
+   "active": "2027-01-02T08:01:14.291Z",
    "seen": true
   },
   {
@@ -844,15 +844,15 @@
    "league": "Wizard League 11",
    "heroes": {
     "king": 50,
-    "queen": 59,
+    "queen": 60,
     "warden": 25,
     "champion": 12,
-    "prince": 46
+    "prince": 47
    },
    "wn": 7,
    "wa": 14,
    "wm": 7,
-   "active": "2027-01-01T23:31:02.135Z",
+   "active": "2027-01-02T08:01:14.291Z",
    "seen": true
   },
   {
