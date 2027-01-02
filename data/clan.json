@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:01:11.054Z",
+ "updated": "2027-01-02T05:31:04.794Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -37,7 +37,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 594,
-   "donated": 2335,
+   "donated": 2537,
    "received": 577,
    "league": "Legend League III",
    "heroes": {
@@ -51,7 +51,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T19:01:13.011Z",
+   "active": "2027-01-02T05:31:04.778Z",
    "seen": true
   },
   {
@@ -348,6 +348,29 @@
    "seen": true
   },
   {
+   "tag": "#GQ2U8UG08",
+   "name": "Dominic Toretto",
+   "role": "Member",
+   "th": 18,
+   "trophies": 152,
+   "donated": 0,
+   "received": 952,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 53,
+    "queen": 34,
+    "warden": 7,
+    "champion": 7,
+    "prince": 41,
+    "duke": 6
+   },
+   "wn": 7,
+   "wa": 14,
+   "wm": 6,
+   "active": "2027-01-02T05:31:04.778Z",
+   "seen": true
+  },
+  {
    "tag": "#LCJ9R8RVL",
    "name": "Arijit",
    "role": "Member",
@@ -368,29 +391,6 @@
    "wa": 10,
    "wm": 1,
    "active": "2027-01-02T05:01:11.041Z",
-   "seen": true
-  },
-  {
-   "tag": "#GQ2U8UG08",
-   "name": "Dominic Toretto",
-   "role": "Member",
-   "th": 18,
-   "trophies": 112,
-   "donated": 0,
-   "received": 833,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 53,
-    "queen": 34,
-    "warden": 7,
-    "champion": 7,
-    "prince": 41,
-    "duke": 6
-   },
-   "wn": 7,
-   "wa": 14,
-   "wm": 6,
-   "active": "2027-01-01T19:01:13.011Z",
    "seen": true
   },
   {
@@ -796,7 +796,7 @@
    "th": 15,
    "trophies": 229,
    "donated": 0,
-   "received": 497,
+   "received": 580,
    "league": "Golem League 19",
    "heroes": {
     "king": 74,
@@ -808,7 +808,7 @@
    "wn": 6,
    "wa": 12,
    "wm": 6,
-   "active": "2027-01-01T19:01:13.011Z",
+   "active": "2027-01-02T05:31:04.778Z",
    "seen": true
   },
   {
