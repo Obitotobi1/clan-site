@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:31:02.005Z",
+ "updated": "2027-01-02T10:01:12.470Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -60,7 +60,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 631,
-   "donated": 666,
+   "donated": 719,
    "received": 1376,
    "league": "Electro League 33",
    "heroes": {
@@ -74,7 +74,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-02T04:01:31.786Z",
+   "active": "2027-01-02T10:01:12.453Z",
    "seen": true
   },
   {
@@ -209,7 +209,7 @@
     "prince": 51,
     "duke": 17
    },
-   "active": "2027-01-02T03:31:11.929Z",
+   "active": "2027-01-02T10:01:12.453Z",
    "seen": true
   },
   {
@@ -263,7 +263,7 @@
    "name": "GTO",
    "role": "Member",
    "th": 17,
-   "trophies": 491,
+   "trophies": 509,
    "donated": 0,
    "received": 58,
    "league": "Titan League 27",
@@ -275,7 +275,7 @@
     "prince": 83,
     "duke": 18
    },
-   "active": "2027-01-02T09:31:01.989Z",
+   "active": "2027-01-02T10:01:12.453Z",
    "seen": true
   },
   {
@@ -321,7 +321,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-02T09:31:01.989Z",
+   "active": "2027-01-02T10:01:12.453Z",
    "seen": true
   },
   {
@@ -569,6 +569,29 @@
    "seen": true
   },
   {
+   "tag": "#QCY8YQGP8",
+   "name": "IRFANz",
+   "role": "Member",
+   "th": 15,
+   "trophies": 145,
+   "donated": 0,
+   "received": 53,
+   "league": "Titan League 25",
+   "heroes": {
+    "king": 85,
+    "queen": 85,
+    "warden": 60,
+    "champion": 32,
+    "prince": 50,
+    "duke": 5
+   },
+   "wn": 3,
+   "wa": 6,
+   "wm": 6,
+   "active": "2027-01-02T10:01:12.453Z",
+   "seen": true
+  },
+  {
    "tag": "#GPP08PYYU",
    "name": "क्षितिज मगर",
    "role": "Member",
@@ -586,29 +609,6 @@
     "duke": 15
    },
    "active": "2027-01-01T11:31:01.662Z",
-   "seen": true
-  },
-  {
-   "tag": "#QCY8YQGP8",
-   "name": "IRFANz",
-   "role": "Member",
-   "th": 15,
-   "trophies": 36,
-   "donated": 0,
-   "received": 0,
-   "league": "Titan League 25",
-   "heroes": {
-    "king": 85,
-    "queen": 85,
-    "warden": 60,
-    "champion": 32,
-    "prince": 50,
-    "duke": 5
-   },
-   "wn": 3,
-   "wa": 6,
-   "wm": 6,
-   "active": "2027-01-02T07:31:02.447Z",
    "seen": true
   },
   {
