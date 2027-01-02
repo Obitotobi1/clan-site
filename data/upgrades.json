@@ -1,4 +1,5 @@
-{"updated":"2027-01-02T00:31:02.067Z","events":[{"t":"2027-01-01T23:31:02.135Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"spell","v":"home","i":"Skeleton Spell","k":"up","f":4,"l":5},
+{"updated":"2027-01-02T01:01:14.895Z","events":[{"t":"2027-01-02T01:01:14.895Z","tag":"#2UPJQLUQL","n":"matalu","c":"troop","v":"home","i":"Electro Owl","k":"up","f":12,"l":13},
+{"t":"2027-01-01T23:31:02.135Z","tag":"#Q90C8P00V","n":"Shikamaru Nara","c":"spell","v":"home","i":"Skeleton Spell","k":"up","f":4,"l":5},
 {"t":"2027-01-01T20:31:01.616Z","tag":"#9Q0RQ90P9","n":"KARAN","c":"hero","v":"home","i":"Dragon Duke","k":"up","f":18,"l":19},
 {"t":"2027-01-01T20:31:01.616Z","tag":"#9Q0RQ90P9","n":"KARAN","c":"troop","v":"home","i":"Balloon Squad","k":"new","l":1},
 {"t":"2027-01-01T20:27:30.316Z","tag":"#LUPY8RJGG","n":"Minato Namikaze","c":"spell","v":"home","i":"Healing Spell","k":"up","f":8,"l":9},
@@ -396,5 +397,4 @@
 {"t":"2026-12-23T05:31:04.766Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Fireball","k":"up","f":14,"l":15},
 {"t":"2026-12-23T05:31:04.766Z","tag":"#2C92YCLYL","n":"HENBA ELANGBAM","c":"equip","v":"home","i":"Giant Arrow","k":"up","f":8,"l":10},
 {"t":"2026-12-23T05:01:23.836Z","tag":"#PJCRRUPLJ","n":"Emperor ABHINAV","c":"troop","v":"home","i":"Barch Squad","k":"new","l":1},
-{"t":"2026-12-23T04:31:10.323Z","tag":"#P2202G89R","n":"Iron fist","c":"troop","v":"home","i":"Minion Squad","k":"new","l":1},
-{"t":"2026-12-23T03:31:11.066Z","tag":"#2RUGCLRV9","n":"heikak","c":"troop","v":"home","i":"Dragon Rider","k":"up","f":4,"l":5}]}
+{"t":"2026-12-23T04:31:10.323Z","tag":"#P2202G89R","n":"Iron fist","c":"troop","v":"home","i":"Minion Squad","k":"new","l":1}]}
