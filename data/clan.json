@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:01:12.470Z",
+ "updated": "2027-01-02T10:31:03.433Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -61,7 +61,7 @@
    "th": 19,
    "trophies": 631,
    "donated": 719,
-   "received": 1376,
+   "received": 1378,
    "league": "Electro League 33",
    "heroes": {
     "king": 92,
@@ -74,7 +74,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-02T10:01:12.453Z",
+   "active": "2027-01-02T10:31:03.409Z",
    "seen": true
   },
   {
@@ -152,7 +152,7 @@
    "role": "Co-Leader",
    "th": 19,
    "trophies": 822,
-   "donated": 317,
+   "donated": 319,
    "received": 342,
    "league": "Electro League 31",
    "heroes": {
@@ -166,7 +166,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 0,
-   "active": "2027-01-02T06:01:12.693Z",
+   "active": "2027-01-02T10:31:03.409Z",
    "seen": true
   },
   {
@@ -255,7 +255,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-01T13:01:13.365Z",
+   "active": "2027-01-02T10:31:03.409Z",
    "seen": true
   },
   {
@@ -816,7 +816,7 @@
    "name": "HENBA ELANGBAM",
    "role": "Elder",
    "th": 14,
-   "trophies": 37,
+   "trophies": 46,
    "donated": 298,
    "received": 60,
    "league": "Valkyrie League 15",
