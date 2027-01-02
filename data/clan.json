@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:01:13.449Z",
+ "updated": "2027-01-02T07:31:02.462Z",
  "clan": {
   "name": "Bounty Hunters",
   "tag": "#2PRGQJPYJ",
@@ -36,9 +36,9 @@
    "name": "aakhilis",
    "role": "Co-Leader",
    "th": 19,
-   "trophies": 594,
+   "trophies": 686,
    "donated": 2739,
-   "received": 577,
+   "received": 660,
    "league": "Legend League III",
    "heroes": {
     "king": 110,
@@ -51,7 +51,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 2,
-   "active": "2027-01-02T06:01:12.693Z",
+   "active": "2027-01-02T07:31:02.447Z",
    "seen": true
   },
   {
@@ -83,7 +83,7 @@
    "role": "Elder",
    "th": 19,
    "trophies": 0,
-   "donated": 222,
+   "donated": 284,
    "received": 59,
    "league": "Electro League 33",
    "heroes": {
@@ -97,7 +97,7 @@
    "wn": 4,
    "wa": 8,
    "wm": 1,
-   "active": "2027-01-01T18:31:01.705Z",
+   "active": "2027-01-02T07:31:02.447Z",
    "seen": true
   },
   {
@@ -325,6 +325,29 @@
    "seen": true
   },
   {
+   "tag": "#LCJ9R8RVL",
+   "name": "Arijit",
+   "role": "Member",
+   "th": 17,
+   "trophies": 202,
+   "donated": 118,
+   "received": 206,
+   "league": "Titan League 27",
+   "heroes": {
+    "king": 93,
+    "queen": 93,
+    "warden": 75,
+    "champion": 50,
+    "prince": 57,
+    "duke": 20
+   },
+   "wn": 5,
+   "wa": 10,
+   "wm": 1,
+   "active": "2027-01-02T07:31:02.447Z",
+   "seen": true
+  },
+  {
    "tag": "#2RUGCLRV9",
    "name": "heikak",
    "role": "Co-Leader",
@@ -345,29 +368,6 @@
    "wa": 14,
    "wm": 8,
    "active": "2027-01-02T03:31:11.929Z",
-   "seen": true
-  },
-  {
-   "tag": "#LCJ9R8RVL",
-   "name": "Arijit",
-   "role": "Member",
-   "th": 17,
-   "trophies": 162,
-   "donated": 118,
-   "received": 206,
-   "league": "Titan League 27",
-   "heroes": {
-    "king": 93,
-    "queen": 93,
-    "warden": 75,
-    "champion": 50,
-    "prince": 57,
-    "duke": 20
-   },
-   "wn": 5,
-   "wa": 10,
-   "wm": 1,
-   "active": "2027-01-02T05:01:11.041Z",
    "seen": true
   },
   {
@@ -598,7 +598,7 @@
    "received": 0,
    "league": "Titan League 25",
    "heroes": {
-    "king": 84,
+    "king": 85,
     "queen": 85,
     "warden": 60,
     "champion": 32,
@@ -608,7 +608,7 @@
    "wn": 3,
    "wa": 6,
    "wm": 6,
-   "active": "2027-01-01T18:31:01.705Z",
+   "active": "2027-01-02T07:31:02.447Z",
    "seen": true
   },
   {
@@ -705,8 +705,8 @@
    "name": "Minato Namikaze",
    "role": "Co-Leader",
    "th": 17,
-   "trophies": 176,
-   "donated": 55,
+   "trophies": 305,
+   "donated": 76,
    "received": 0,
    "league": "P.E.K.K.A League 23",
    "heroes": {
@@ -720,7 +720,7 @@
    "wn": 7,
    "wa": 14,
    "wm": 3,
-   "active": "2027-01-01T20:27:30.316Z",
+   "active": "2027-01-02T07:31:02.447Z",
    "seen": true
   },
   {
